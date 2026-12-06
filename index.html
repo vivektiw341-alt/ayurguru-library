@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>आयुर्वेद ई-लाइब्रेरी</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Mukta:wght@400;600;800&display=swap">
+<style>
+/* VOICE: a quiet reading room for Ayurveda students
+   IDEA: a digital granth-shala — shelf of books → sthana → chapter → palm-leaf shloka cards
+   COLOUR+TYPE: turmeric-brown bar, warm paper ground, kumkum accent; Tiro Devanagari Sanskrit for shlokas, Mukta for UI
+   LAYOUT: sticky bar with back + search; content column max 1100px; 2-col card grids that fold to 1 on phones */
+:root{color-scheme:light dark;--bg:light-dark(#f6efdf,#15110b);--ink:light-dark(#2a1d0e,#f1e6cf);--mut:light-dark(#6e5a3d,#b9a787);--band:light-dark(#5b3a12,#2a1d0e);--leaf:light-dark(#fffaf0,#221b12);--edge:light-dark(#e3d3ac,#3d3020);--acc:light-dark(#b3261e,#ff8a7a);--soft:light-dark(#f1e3c2,#2e2416);--hl:light-dark(#ffe39a,#6b4b00)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Noto Sans Devanagari",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:#fbefd5;padding:calc(8px + env(safe-area-inset-top)) max(3vw,12px) 10px}
+.bar{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.back{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #fbefd555;background:transparent;color:#fbefd5;cursor:pointer;display:grid;place-items:center;font-size:20px}
+.back[hidden]{display:none}
+.ttl{flex:1}
+.ttl h1{margin:0;font-size:19px;line-height:1.2;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ttl p{margin:0;font-size:13px;color:#e9d6ad;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sf{max-width:1100px;margin:8px auto 0;display:flex;gap:8px}
+.sf input{flex:1;min-height:44px;border:0;border-radius:22px;padding:0 18px;background:#fffaf0;color:#2a1d0e;font-size:16px}
+.sf button{flex:none;min-height:44px;border:0;border-radius:22px;padding:0 18px;background:var(--acc);color:#fff;cursor:pointer;font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:16px max(3vw,12px) 40px}
+.lead{margin:2px 0 14px;color:var(--mut);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:14px}
+.card{display:block;text-align:left;width:100%;background:var(--leaf);border:1px solid var(--edge);border-radius:14px;padding:16px 18px;cursor:pointer;text-decoration:none;box-shadow:0 2px 0 var(--edge);transition:transform .12s}
+.card:hover{transform:translateY(-2px)}
+.card h2{margin:0;font-size:19px;font-weight:800;line-height:1.3}
+.card .sub{margin:4px 0 0;font-family:"Tiro Devanagari Sanskrit",serif;font-size:15px;color:var(--mut)}
+.card .meta{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px;font-size:13px;background:var(--soft);color:var(--ink)}
+.pill.ok{background:#2e7d32;color:#fff}.pill.pyq{background:var(--acc);color:#fff}
+.card.soon{cursor:default;opacity:.62;box-shadow:none}.card.soon:hover{transform:none}
+.hero{background:var(--soft);border:1px solid var(--edge);border-radius:14px;padding:12px 16px;margin-bottom:14px;text-align:center}
+.hero h2{margin:0;font-size:20px}.hero p{margin:2px 0 0;font-size:14px;color:var(--mut)}
+.sec{margin:22px 0 10px;font-size:15px;color:var(--mut);font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.ctl select{flex:1 1 320px;min-height:46px;border:1px solid var(--edge);border-radius:12px;background:var(--leaf);padding:0 12px;font-size:16px}
+.ctl input{flex:1 1 220px;min-height:46px;border:1px solid var(--edge);border-radius:12px;background:var(--leaf);padding:0 14px;font-size:16px}
+.chh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin:4px 0 10px}
+.chh h2{margin:0;font-size:20px}.chh small{color:var(--mut)}
+.leaf{position:relative;background:var(--leaf);border:1px solid var(--edge);border-radius:16px;padding:12px 16px 10px 38px;margin-bottom:12px}
+.leaf::before{content:"";position:absolute;left:14px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--edge)}
+.rf{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;justify-content:space-between}
+.rf strong{color:var(--acc);white-space:nowrap}.rf small{color:var(--mut);font-size:13.5px}
+.sh{font-family:"Tiro Devanagari Sanskrit",serif;font-size:clamp(18px,4.4vw,21px);line-height:1.75;margin:4px 0 8px}
+.sh span{display:block}
+.gph{font-size:1.02rem;font-weight:800;color:var(--bk);margin:.1rem 0 .25rem;padding:.3rem .55rem;border-left:4px solid var(--bk2);background:color-mix(in srgb,var(--bk2) 10%,transparent);border-radius:6px}
+.flow{display:flex;flex-direction:column;align-items:center;gap:2px;margin:.5rem 0}
+.flow .fb{display:block;width:100%;max-width:520px;text-align:center;padding:.4rem .6rem;border:1.5px solid var(--bk2);border-radius:8px;background:color-mix(in srgb,var(--bk2) 7%,transparent);font-size:.92rem}
+.flow .fa{color:var(--bk2);font-weight:800;line-height:1}
+.gpl{font-size:.8rem;font-weight:700;color:var(--bk2);margin:.2rem 0 .3rem}
+.yg{margin:8px 0 10px;border:1.5px solid var(--bk2);border-radius:12px;background:linear-gradient(180deg,#fffaf0,#fff);overflow:hidden}
+.ygh{background:var(--bk);color:#fff;font-weight:700;padding:7px 12px;font-size:16px}
+.yg dl{margin:0;padding:6px 12px 8px;display:grid;grid-template-columns:auto 1fr;gap:6px 10px}
+.yg dt{font-weight:700;color:var(--bk);font-size:14px;white-space:nowrap}
+.yg dd{margin:0;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:480px){.yg dl{grid-template-columns:1fr;gap:2px}.yg dd{margin-bottom:6px}}
+.mn{margin:0 0 8px;border-top:1px dashed var(--edge);padding-top:8px}
+.mn p{margin:0 0 6px}.mn ul{margin:4px 0 8px;padding-left:20px}
+.mn em{font-style:normal;color:var(--mut);font-weight:600;font-size:14px;margin-right:6px}
+.tw{overflow-x:auto;margin:6px 0 8px}.tw table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+.tw th,.tw td{border:1px solid var(--edge);padding:6px 8px;text-align:left;vertical-align:top}
+.tw th{background:var(--soft);font-weight:600}
+.ex{margin:0 0 8px;font-size:14px;color:var(--mut)}.ex span{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:1px 10px;margin:2px 4px 2px 0;font-size:13px}
+.ac{display:flex;flex-wrap:wrap;gap:8px}
+.ac button,.ac a{display:inline-flex;align-items:center;min-height:36px;border:1px solid var(--edge);background:transparent;border-radius:10px;padding:0 12px;cursor:pointer;font-size:14px;text-decoration:none}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:16px}
+.nav button{min-height:46px;border-radius:12px;border:1px solid var(--acc);background:transparent;color:var(--acc);padding:0 16px;cursor:pointer;font-weight:600}
+.nav button:disabled{opacity:.35;cursor:default}
+.more{display:block;margin:6px auto 0;min-height:44px;border-radius:12px;border:1px solid var(--acc);color:var(--acc);background:transparent;padding:0 18px;cursor:pointer}
+mark{background:var(--hl);color:inherit;border-radius:3px}
+.empty{color:var(--mut);text-align:center;padding:30px 0}
+.src{margin-top:26px;font-size:12.5px;color:var(--mut);text-align:center}
+#toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(30px);opacity:0;background:var(--band);color:#fbefd5;padding:8px 16px;border-radius:12px;transition:.25s;pointer-events:none}
+#toast.s{transform:translateX(-50%);opacity:1}
+
+:root{--bk:#5b3a12;--bk2:#a16207}
+.top{background:linear-gradient(120deg,var(--bk),var(--bk2));transition:background .3s}
+.card{position:relative;overflow:hidden;padding:0;display:flex;align-items:stretch;border:0;box-shadow:0 4px 14px rgb(60 30 0/.10),0 1px 0 var(--edge)}
+.card .cv{flex:none;width:86px;display:grid;place-items:center;background:linear-gradient(160deg,var(--c1),var(--c2));color:#fff;font-family:"Tiro Devanagari Sanskrit",serif;font-size:38px;line-height:1;text-shadow:0 2px 6px rgb(0 0 0/.25)}
+.card .cv span{margin-top:6px}
+.card .bd{flex:1;padding:14px 16px}
+.card h2{color:var(--c1)}
+.card.st .cv{width:64px;font-size:26px;font-family:Mukta,sans-serif;font-weight:800}
+.card.soon{opacity:.75}.card.soon .cv{filter:saturate(.55)}
+.pill.ok{background:#15803d}.pill.pyq{background:#b91c1c}
+.hero{background:linear-gradient(120deg,var(--bk),var(--bk2));color:#fff;border:0;padding:18px 16px}
+.hero p{color:#ffffffd0}
+.leaf{border-left:4px solid var(--bk2)}
+.leaf::before{display:none}.leaf{padding-left:16px}
+.rf strong{color:var(--bk)}
+.sh{color:var(--bk)}
+@media (prefers-color-scheme:dark){.sh,.rf strong,.card h2{color:var(--bk2)}}
+.topic{margin:18px 0 8px;font-size:18px;font-weight:800;color:var(--bk);display:flex;align-items:center;gap:8px}
+.topic::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--bk2)}
+.ex{display:flex;flex-wrap:wrap;align-items:center;gap:4px;background:#fef2f2;border:1px dashed #fca5a5;border-radius:10px;padding:6px 8px;color:#7f1d1d}
+@media (prefers-color-scheme:dark){.ex{background:#3a1414;border-color:#7f1d1d;color:#fecaca}}
+.ex b{margin-right:4px}.ex span{background:#b91c1c;margin:0}
+.tgl{display:inline-flex;align-items:center;gap:6px;min-height:46px;border:1px solid var(--edge);border-radius:12px;padding:0 12px;background:var(--leaf);cursor:pointer;font-size:15px}
+.ctl .tgl input,.tgl input{flex:none;width:18px;height:18px;min-height:0;padding:0;border:0;accent-color:#b91c1c}
+.tgl{flex:none;white-space:nowrap}
+.pyq{margin:0 0 10px;background:#fff7ed;border:1px solid #fdba74;border-radius:12px;padding:8px 10px}
+@media (prefers-color-scheme:dark){.pyq{background:#2b1a0c;border-color:#9a3412}}
+.pyh{font-weight:800;color:#b91c1c;font-size:14.5px;margin-bottom:4px}
+.pqi{border-top:1px dashed #fdba74;padding:6px 0 2px}.pqi:first-of-type{border-top:0}
+.pqx{display:inline-block;background:#b91c1c;color:#fff;border-radius:999px;padding:0 9px;font-size:12.5px}
+.pqq{margin:4px 0 2px;font-weight:600;font-size:15.5px;white-space:pre-line}.pqr{display:inline-block;margin-left:6px;color:#9a3412;font-size:13px;font-weight:600}
+.pqo{margin:2px 0 2px;padding-left:24px;font-size:14.5px;columns:2;column-gap:18px}.pqo li.ok{color:#15803d;font-weight:700}
+.pqa{margin:2px 0;color:#15803d;font-size:14.5px}
+
+.sh{overflow-wrap:anywhere}
+.nav button{border-color:var(--bk2);color:var(--bk)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.bnr{background:linear-gradient(125deg,#3b1d08,#7a3a10 55%,#a8511a);color:#fff;border-radius:16px;padding:16px 16px 14px;margin:0 0 14px;box-shadow:0 6px 18px #0002}
+.bnr .br{display:flex;align-items:center;gap:8px;font-size:13px;opacity:.95}.bnr .lg{background:#f6c56b;color:#5a2a06;font-weight:800;border-radius:8px;width:30px;height:30px;display:grid;place-items:center;font-size:17px}
+.bnr .tag{display:inline-block;background:#c0392b;border-radius:20px;padding:2px 10px;font-size:12px;margin:10px 0 4px}
+.bnr h2{margin:2px 0;font-size:28px;line-height:1.2}.bnr h2 b{color:#f6c56b}
+.bnr p{margin:4px 0 8px;font-size:14px;opacity:.92}.bnr ul{list-style:none;padding:0;margin:6px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:13px}
+.bnr li:before{content:'✔ ';color:#f6c56b}.bnr .ft{margin-top:10px;font-size:12px;opacity:.8}
+
+.dd{position:relative;flex:1 1 320px;min-width:0}
+.ddb{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;border:1px solid var(--edge);border-radius:12px;background:var(--leaf);padding:6px 12px;font-size:16px;line-height:1.35;text-align:left;cursor:pointer}
+.ddt{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ddt b,.ddi b{font-weight:800;color:var(--bk)}
+@media (prefers-color-scheme:dark){.ddt b,.ddi b{color:var(--bk2);filter:brightness(1.35)}}
+.dda{flex:none;font-size:14px;opacity:.7}
+.ddl{position:absolute;z-index:30;left:0;right:0;top:calc(100% + 4px);max-height:60vh;overflow:auto;background:var(--leaf);border:1px solid var(--edge);border-radius:12px;box-shadow:0 10px 28px rgb(0 0 0/.22);padding:4px}
+.ddi{display:block;padding:10px 12px;border-radius:8px;font-size:15.5px;line-height:1.4;color:inherit;text-decoration:none}
+.ddi:hover{background:var(--soft)}
+.ddi.cur{background:var(--soft);box-shadow:inset 3px 0 0 var(--bk2)}
+.meta{align-items:center}
+.pill{display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;line-height:1.3;padding:4px 12px;min-height:26px;white-space:nowrap}
+.pqx{display:inline-flex;align-items:center;line-height:1.3;padding:2px 10px;vertical-align:middle}
+.sf button{display:inline-flex;align-items:center;justify-content:center;line-height:1;padding-top:3px}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="bar">
+  <button class="back" id="back" type="button" aria-label="पीछे" hidden>←</button>
+  <div class="ttl"><h1 id="h1">आयुर्वेद ई-लाइब्रेरी</h1><p id="h2">Ayurguru E-Library · डिजिटल आयुर्वेद ग्रन्थशाला</p></div>
+ </div>
+ <form class="sf" id="sf" autocomplete="off">
+  <input id="q" type="search" placeholder="श्लोक खोजें — शब्द, विषय या रेफरेंस (सू 1/41)" aria-label="श्लोक खोजें" enterkeyhint="search">
+  <button type="submit">खोजें</button>
+ </form>
+</header>
+<main id="main"></main>
+<div id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const main=$('#main');let LIB=null;const CACHE={};
+const nd=s=>s.normalize('NFC').replace(/़/g,'').replace(/ँ/g,'ं').replace(/[ङञणनम]्(?=[क-ह])/g,'ं').replace(/[ःऽ।॥\s\d.,;:'"()\-–—\/?!]/g,'');
+const nr=s=>s.toLowerCase().replace(/[^a-z]/g,'').replace(/([kgcjtdpbs])h/g,'$1').replace(/w/g,'v').replace(/z/g,'j').replace(/ee|ii/g,'i').replace(/oo|uu/g,'u').replace(/aa/g,'a').replace(/ri/g,'r');
+const isDev=s=>/[ऀ-ॿ]/.test(s);
+const STOP=new Set(['का','की','के','को','में','से','है','हैं','श्लोक','बताओ','क्या','और','shloka','ka','ki','ke','me','hai']);
+const book=id=>LIB.books.find(b=>b.id===id);
+const refOf=r=>r.ab+' '+(String(r.n).includes('/')?r.c+'-'+r.n:r.c+'/'+r.n);
+
+function load(b,st){
+  const k=b.id+st.s; if(CACHE[k]) return Promise.resolve(CACHE[k]);
+  return fetch(st.file).then(r=>r.json()).then(a=>{
+    const cn={};st.chapters.forEach(c=>cn[c.c]=c.cn);
+    a.forEach((r,i)=>{r.b=b.id;r.bn=b.name;r.s=st.s;r.st=st.id;r.ab=st.abbr;r.cn=cn[r.c];r.i=i;r.n=String(r.n);r._t=nd(r.t);r._m=r.m?nd(r.m):'';r._k=r.k?nd(r.k):'';r._r=nr(r.r||'');r._c=nd(r.cn||'')});
+    return CACHE[k]=a;
+  });
+}
+const loadBook=b=>Promise.all(b.sthanas.map(st=>load(b,st))).then(x=>x.flat());
+
+function hl(text,q){
+  let h=esc(text);if(!q)return h;
+  const toks=q.trim().split(/[\s,?।]+/).filter(t=>isDev(t)&&t.length>1&&!STOP.has(t)).sort((a,b)=>b.length-a.length);
+  for(const t of toks){const e=esc(t).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');h=h.replace(new RegExp(e,'g'),m=>'<mark>'+m+'</mark>')}
+  return h;
+}
+function fmt(m,q){
+  let out='',tb=[],ul=[];
+  const flush=()=>{
+    if(tb.length){out+='<div class="tw"><table>'+tb.map((row,i)=>'<tr>'+row.map(c=>i===0&&tb.length>1?`<th>${hl(c,q)}</th>`:`<td>${hl(c,q)}</td>`).join('')+'</tr>').join('')+'</table></div>';tb=[]}
+    if(ul.length){out+='<ul>'+ul.map(x=>`<li>${hl(x,q)}</li>`).join('')+'</ul>';ul=[]}
+  };
+  for(const l of m.split('\n')){const t=l.trim();if(!t)continue;
+    if(t.startsWith('|')){if(ul.length)flush();tb.push(t.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()))}
+    else if(t.startsWith('⇒')){flush();const it=t.slice(1).split('→').map(x=>x.trim()).filter(Boolean);out+='<div class="flow">'+it.map(x=>`<span class="fb">${hl(x,q)}</span>`).join('<span class="fa">↓</span>')+'</div>'}
+    else if(t.startsWith('•')){if(tb.length)flush();ul.push(t.slice(1).trim())}
+    else{flush();out+=`<p>${hl(t,q)}</p>`}}
+  flush();return out;
+}
+let SHOWN=[];
+const plain=m=>m.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>l.startsWith('⇒')?l.slice(1).trim():l.startsWith('|')?l.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()).join(' — '):l.replace(/^•\s*/,'• ')).join('\n');
+const copyText=r=>refOf(r)+'\n'+r.t+(r.m?'\n\nअर्थ:\n'+plain(r.m):'')+(r.y?r.y.map(yogaPlain).join(''):'')+(r.pq&&r.pq.length?'\n\nPYQ:\n'+r.pq.map(p=>'['+p.x+'] '+p.q+(p.a?' — उत्तर: '+p.a:'')).join('\n'):'')+'\n\n━━━━━━━━━━━━\n📚 आयुर्वेद लाइब्रेरी (Ayurveda Library)\nडॉ. विवेक तिवारी · Ayurguru';
+const YF=[['g','🌿 घटक द्रव्य'],['v','⚗️ निर्माण विधि'],['m','⚖️ मात्रा'],['a','🥛 अनुपान'],['p','🍲 पथ्य / सेवन काल'],['f','✨ फलश्रुति (लाभ)']];
+const yogaCard=y=>`<div class="yg"><div class="ygh">💊 ${esc(y.n)}</div><dl>${YF.filter(([k])=>y[k]).map(([k,l])=>`<dt>${l}</dt><dd>${esc(y[k])}</dd>`).join('')}</dl></div>`;
+const yogaPlain=y=>'\n\n💊 '+y.n+YF.filter(([k])=>y[k]).map(([k,l])=>'\n'+l.replace(/^\S+\s/,'')+': '+y[k]).join('');
+function grp(g){const a=g[g.length-1],f=g[0],tl=String(a.n).split('/').pop();
+  return Object.assign({},a,{n:String(f.n)+'–'+tl,grp:g,t:g.map(x=>x.t).join('\n'),m:a.gh?a.m:g.filter(x=>x.m).map(x=>x.m).join('\n'),y:g.flatMap(x=>x.y||[]),pq:g.flatMap(x=>x.pq||[]),e:g.flatMap(x=>x.e||[])})}
+function leaf(r,q,showBook){
+  SHOWN.push(r);const id=SHOWN.length-1;
+  return `<article class="leaf">
+<div class="rf"><strong>${esc(refOf(r))}</strong><small>${showBook?esc(r.bn)+' · ':''}${esc(r.st)} · अ. ${r.c} ${esc(r.cn||'')}</small></div>
+${r.grp?(r.gh?`<div class="gph">🔹 ${esc(r.gh)}</div><div class="gpl">📜 श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`:`<div class="gpl">📜 पूर्ण योग — श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`)+r.grp.map(x=>`<p class="sh">${x.t.split(/(?<=।)\s*/).map(y=>`<span>${hl(y,q)}</span>`).join('')}</p>`).join(''):`<p class="sh">${r.t.split(/(?<=।)\s*/).map(x=>`<span>${hl(x,q)}</span>`).join('')}</p>`}
+${r.m?`<div class="mn"><em>अर्थ</em>${fmt(r.m,q)}</div>`:''}
+${r.y&&r.y.length?r.y.map(yogaCard).join(''):''}
+${r.pq&&r.pq.length?`<div class="pyq"><div class="pyh">📝 PYQ — इस श्लोक से पूछे गए प्रश्न (${r.pq.length})</div>${r.pq.map(p=>`<div class="pqi"><span class="pqx">${esc(p.x)}</span><p class="pqq">${esc(p.q)}</p>${p.o?`<ol class="pqo" type="A">${p.o.map(o=>`<li${o===p.a?' class="ok"':''}>${esc(o)}</li>`).join('')}</ol>`:''}${p.a?`<p class="pqa">✔ उत्तर: <b>${esc(p.a)}</b>${p.r?`<span class="pqr">(${esc(p.r)})</span>`:''}</p>`:''}</div>`).join('')}</div>`:(r.e&&r.e.length?`<div class="ex"><b>📝 PYQ:</b>${r.e.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')}
+<div class="ac"><button type="button" data-copy="${id}">⧉ कॉपी</button>${showBook?`<a href="#/b/${r.b}/${r.s}/${r.c}">अध्याय खोलें →</a>`:''}</div>
+</article>`;
+}
+function theme(b){const r=document.documentElement.style;r.setProperty('--bk',b?b.col:'#5b3a12');r.setProperty('--bk2',b?(b.col2||b.col):'#a16207')}
+function head(t,s,back){$('#h1').textContent=t;$('#h2').textContent=s;$('#back').hidden=!back;document.title=t+' · आयुर्वेद ई-लाइब्रेरी'}
+const loading=()=>main.innerHTML='<p class="empty">लोड हो रहा है…</p>';
+
+function home(){
+  theme(null);head('आयुर्वेद ई-लाइब्रेरी','Ayurguru E-Library · डिजिटल आयुर्वेद ग्रन्थशाला',false);
+  const live=LIB.books.filter(b=>!b.soon),soon=LIB.books.filter(b=>b.soon);
+  const card=b=>{const n=b.sthanas.reduce((a,s)=>a+s.count,0),m=b.sthanas.reduce((a,s)=>a+s.mc,0),e=b.sthanas.reduce((a,s)=>a+(s.ec||0),0);
+    return `<a class="card" href="#/b/${b.id}" style="--c1:${b.col};--c2:${b.col2||b.col}"><div class="cv"><span>${esc(b.ini)}</span></div><div class="bd"><h2>${esc(b.name)}</h2><p class="sub">॥ ${esc(b.sub)} ॥</p><div class="meta"><span class="pill">${b.sthanas.length} स्थान · ${b.sthanas.reduce((a,s)=>a+s.chapters.length,0)} अध्याय</span><span class="pill">${n.toLocaleString('en-IN')} श्लोक</span>${m?`<span class="pill ok">हिन्दी अर्थ: ${m.toLocaleString('en-IN')}</span>`:''}${e?`<span class="pill pyq">PYQ: ${e} श्लोक</span>`:''}</div></div></a>`};
+  main.innerHTML=`<div class="bnr"><div class="br"><span class="lg">आ</span><span><b>AYURGURU</b> · Ayurveda Library Online Classes</span></div><span class="tag">नया · पूरी चरक संहिता हेडिंग-वार</span><h2>आयुर्वेद <b>ई-लाइब्रेरी</b></h2><p>चरक संहिता के सभी श्लोक — सरल हिन्दी अर्थ, Ayurguru Marker व PYQ के साथ</p><ul><li>विषय अनुसार हेडिंग</li><li>PYQ श्लोक के साथ</li><li>तालिका व फ्लो-चार्ट</li><li>शब्द/रेफरेंस से खोज</li><li>योग कार्ड (घटक·मात्रा)</li><li>सुश्रुत · अष्टाङ्ग हृदय</li></ul><div class="ft">PG · PSC · BAMS के लिए — डॉ. विवेक तिवारी</div></div><p class="lead">ग्रन्थ चुनें → स्थान → अध्याय। या ऊपर किसी भी शब्द से सभी ग्रन्थों में श्लोक खोजें।</p>
+<div class="grid">${live.map(card).join('')}</div>
+<p class="sec">जल्द आ रहे हैं</p>
+<div class="grid">${soon.map(b=>`<div class="card soon" style="--c1:${b.col};--c2:${b.col}"><div class="cv"><span>${esc(b.ini)}</span></div><div class="bd"><h2>${esc(b.name)}</h2><div class="meta"><span class="pill">जल्द आ रहा है</span></div></div></div>`).join('')}</div>`;
+}
+function bookPage(b){
+  theme(b);head(b.name,b.sub,true);
+  main.innerHTML=`<div class="hero"><h2>${esc(b.name)}</h2><p>॥ ${esc(b.sub)} ॥</p></div><div class="grid">${b.sthanas.map(st=>`<a class="card st" href="#/b/${b.id}/${st.s}/1" style="--c1:${b.col};--c2:${b.col2}"><div class="cv"><span>${st.s}</span></div><div class="bd"><h2>${esc(st.id)}म्</h2><div class="meta"><span class="pill">${st.chapters.length} अध्याय · ${st.count} श्लोक</span>${st.mc?`<span class="pill ok">अर्थ ${st.mc===st.count?'सहित':st.mc+' श्लोकों का'}</span>`:''}${st.ec?`<span class="pill pyq">PYQ: ${st.ec}</span>`:''}</div></div></a>`).join('')}</div><p class="src">मूल पाठ: ${esc(b.src)}</p>`;
+}
+function chapterPage(b,st,c,f){
+  theme(b);head(b.name+' · '+st.id,`अध्याय ${c} — ${(st.chapters.find(x=>x.c===c)||{}).cn||''}`,true);
+  loading();
+  load(b,st).then(a=>{
+    const ch=st.chapters.find(x=>x.c===c)||st.chapters[0];c=ch.c;
+    const rows=a.filter(r=>r.c===c);SHOWN=[];
+    const ci=st.chapters.indexOf(ch);
+    main.innerHTML=`<div class="ctl"><div class="dd" id="chs"><button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false"><span class="ddt"><b>अध्याय ${ch.c}</b> — ${esc(ch.cn)}</span><span class="dda">▾</span></button><div class="ddl" role="listbox" hidden>${st.chapters.map(x=>`<a role="option" class="ddi${x.c===c?' cur':''}" href="#/b/${b.id}/${st.s}/${x.c}"><b>अध्याय ${x.c}</b> — ${esc(x.cn)}</a>`).join('')}</div></div><input id="cf" type="search" placeholder="इस अध्याय में खोजें…" value="${esc(f||'')}" aria-label="इस अध्याय में खोजें">${rows.some(r=>r.e)?`<label class="tgl"><input type="checkbox" id="py"> केवल PYQ (${rows.filter(r=>r.e).length})</label>`:''}${rows.some(r=>r.y)?`<label class="tgl"><input type="checkbox" id="yo"> 💊 केवल योग (${rows.reduce((a,r)=>a+(r.y?r.y.length:0),0)})</label>`:''}</div>
+<div class="chh"><h2>${c}. ${esc(ch.cn)} अध्याय</h2><small>${rows.length} श्लोक${rows.some(r=>r.m)?' · हिन्दी अर्थ सहित':''}</small></div>
+<div id="rows"></div>
+<div class="nav"><button type="button" id="pv"${ci>0?'':' disabled'}>← पिछला अध्याय</button><button type="button" id="nx"${ci<st.chapters.length-1?'':' disabled'}>अगला अध्याय →</button></div>
+<p class="src">मूल पाठ: ${esc(b.src)}</p>`;
+    const draw=()=>{const q=$('#cf').value.trim();SHOWN=[];let rs=rows;if($('#py')?.checked)rs=rs.filter(r=>r.e||r.pq);if($('#yo')?.checked)rs=rs.filter(r=>r.y);
+      if(q){const d=nd(q),r=nr(q);rs=rows.filter(x=>isDev(q)?(x._t.includes(d)||x._m.includes(d)||x._k.includes(d)):x._r.includes(r)||x.n===q)}
+      if(!q&&!$('#py')?.checked){const ix=new Map(rows.map((x,i)=>[x,i])),hide=new Set(),gm=new Map();rows.forEach((x,i)=>{const gs=x.gs||x.ys;if(gs){let j=rows.findIndex(z=>String(z.n)===gs);if(j>=0&&j<i){const g=rows.slice(j,i+1);g.slice(0,-1).forEach(z=>hide.add(z));gm.set(x,grp(g))}}});rs=rs.filter(x=>!hide.has(x)).map(x=>gm.get(x)||x)}
+      const ft=r=>(r.k||'').split(/,\s*/)[0];$('#rows').innerHTML=rs.length?rs.map((r,i)=>{const t=ft(r);let h='';if(!q&&t&&t!==ft(rs[i-1]||{})&&t===ft(rs[i+1]||{}))h=`<h3 class="topic">${esc(t)}</h3>`;return h+leaf(r,q)}).join(''):'<p class="empty">इस अध्याय में यह शब्द नहीं मिला।</p>'};
+    draw();
+    $('#cf').addEventListener('input',draw);$('#py')?.addEventListener('change',draw);$('#yo')?.addEventListener('change',draw);
+    {const dd=$('#chs'),bt=dd.querySelector('.ddb'),ls=dd.querySelector('.ddl');const cl=()=>{ls.hidden=true;bt.setAttribute('aria-expanded','false')};bt.onclick=ev=>{ev.stopPropagation();const o=ls.hidden;ls.hidden=!o;bt.setAttribute('aria-expanded',String(o));if(o){const cu=ls.querySelector('.cur');if(cu)ls.scrollTop=cu.offsetTop-ls.clientHeight/2+cu.offsetHeight/2}};ls.onclick=cl;document.addEventListener('click',e=>{if(!dd.contains(e.target))cl()});document.addEventListener('keydown',e=>{if(e.key==='Escape')cl()})}
+    $('#pv').onclick=()=>{location.hash=`#/b/${b.id}/${st.s}/${st.chapters[ci-1].c}`};
+    $('#nx').onclick=()=>{location.hash=`#/b/${b.id}/${st.s}/${st.chapters[ci+1].c}`};
+    window.scrollTo(0,0);
+  });
+}
+const SH=[[1,/^(सूत्रस्थान|सूत्र|सू|sutra|su)/i],[2,/^(निदानस्थान|निदान|नि|nidan|ni)/i],[3,/^(विमानस्थान|विमान|वि|viman|vi)/i],[4,/^(शारीरस्थान|शारीर|शा|sharir|sha)/i],[5,/^(इन्द्रियस्थान|इन्द्रिय|इ|indriya)/i],[6,/^(चिकित्सास्थान|चिकित्सा|चि|chikitsa|chi)/i],[7,/^(कल्पस्थान|कल्प|क|kalp)/i],[8,/^(सिद्धिस्थान|सिद्धि|सि|siddhi)/i],[9,/^(उत्तरस्थान|उत्तरतन्त्र|उत्तर|उ|uttar)/i]];
+const BK=[['charak',/^(च|चरक|ch|charak)\.?\s*/i],['sushrut',/^(सु|सुश्रुत|sushrut|su)\.\s*/i],['ah',/^(अ\.?\s?हृ|अष्टाङ्ग हृदय|ah)\.?\s*/i]];
+function searchIn(data,q){
+  let qd=q.trim().replace(/[०-९]/g,d=>'०१२३४५६७८९'.indexOf(d));let bf='';
+  for(const [id,re] of BK){const m=qd.match(re);if(m&&/[\s.]/.test(m[0].slice(-1)||'')){bf=id;qd=qd.slice(m[0].length);break}}
+  let sf=0,sname='';for(const [s,re] of SH){const m=qd.match(re);if(m&&/[\s.\d]/.test(qd[m[0].length]||' ')){sf=s;sname=m[0];qd=qd.slice(m[0].length).replace(/^[\s.]+/,'');break}}
+  let pool=bf?data.filter(r=>r.b===bf):data;
+  if(sf){const key=nd(sname).slice(0,2);pool=pool.filter(r=>sf===9?/उत्तर/.test(r.st):(r.b==='charak'?r.s===sf:nd(r.st).startsWith(key)))}
+  const pr=qd.match(/^(\d+)\s*[-–]\s*(\d+)\s*[\/.:]\s*(\d+)$/);if(pr)return pool.filter(r=>r.c===+pr[1]&&r.n===pr[2]+'/'+pr[3]);
+  const ref=qd.match(/^(\d+)\s*[\/.:]\s*(\d+)$/);if(ref)return pool.filter(r=>r.c===+ref[1]&&r.n===ref[2]);
+  const toks=q.split(/[\s,?।]+/).filter(t=>t&&!STOP.has(t.toLowerCase()));if(!toks.length)return[];
+  const out=[];
+  for(const r of pool){let s=r.m?1:0,ok=true;
+    for(const t of toks){if(isDev(t)){const x=nd(t);if(!x)continue;const a=r._t.includes(x),b=r._k.includes(x),c=r._m.includes(x);if(!(a||b||c)){ok=false;break}s+=(a?3:0)+(b?2:0)+(c?1:0)+(r._c.includes(x)?6:0)}
+      else{const x=nr(t);if(!x)continue;if(!r._r.includes(x)){ok=false;break}s+=3}}
+    if(ok)out.push({r,s})}
+  return out.sort((x,y)=>y.s-x.s).map(x=>x.r);
+}
+let RES=[],RQ='',RN=0;
+function findPage(q,bid){
+  const b=bid&&book(bid);theme(b||null);const books=b?[b]:LIB.books.filter(x=>!x.soon);
+  head('खोज: '+q,b?b.name+' में':'सभी ग्रन्थों में',true);loading();
+  Promise.all(books.map(loadBook)).then(x=>{
+    RES=searchIn(x.flat(),q);RQ=q;RN=0;SHOWN=[];
+    main.innerHTML=RES.length?`<p class="lead"><b>${RES.length}</b> श्लोक मिले${b?'':' (चरक, सुश्रुत, अष्टाङ्ग हृदय)'}। अर्थ वाले श्लोक पहले।</p><div id="rows"></div>`:`<p class="empty">"${esc(q)}" से जुड़ा कोई श्लोक नहीं मिला। छोटा शब्द, रोमन (tridand) या रेफरेंस (सू 1/41, सु. सू 1/1) आज़माएँ।</p>`;
+    more();
+  });
+}
+function more(){
+  const box=$('#rows');if(!box)return;$('.more')?.remove();
+  const next=RES.slice(RN,RN+20);RN+=next.length;
+  box.insertAdjacentHTML('beforeend',next.map(r=>leaf(r,RQ,true)).join(''));
+  if(RN<RES.length)box.insertAdjacentHTML('afterend',`<button type="button" class="more" id="mr">और श्लोक दिखाएँ (${RES.length-RN} बाकी)</button>`);
+}
+function route(){
+  if(!LIB)return;const h=decodeURIComponent(location.hash.slice(1)||'/');
+  let m;
+  if(m=h.match(/^\/find\?q=(.*?)(?:&b=(\w+))?$/)){$('#q').value=m[1];return findPage(m[1],m[2])}
+  if(m=h.match(/^\/b\/(\w+)\/(\d+)\/(\d+)/)){const b=book(m[1]),st=b&&b.sthanas.find(s=>s.s===+m[2]);if(st)return chapterPage(b,st,+m[3])}
+  if(m=h.match(/^\/b\/(\w+)$/)){const b=book(m[1]);if(b&&!b.soon)return bookPage(b)}
+  home();window.scrollTo(0,0);
+}
+$('#sf').addEventListener('submit',e=>{e.preventDefault();const q=$('#q').value.trim();if(!q)return;const m=location.hash.match(/^#\/b\/(\w+)/);location.hash='#/find?q='+encodeURIComponent(q)+(m?'&b='+m[1]:'')});
+$('#back').onclick=()=>{const h=location.hash;const m=h.match(/^#\/b\/(\w+)\/\d+/);if(m)location.hash='#/b/'+m[1];else if(/^#\/find/.test(h)&&history.length>1)history.back();else location.hash='#/'};
+function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('s');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('s'),1600)}
+document.addEventListener('click',async e=>{
+  if(e.target.id==='mr'){more();return}
+  const c=e.target.closest('[data-copy]');if(c){const r=SHOWN[+c.dataset.copy];
+    try{await navigator.clipboard.writeText(copyText(r));toast('श्लोक कॉपी हो गया')}catch(err){toast('कॉपी नहीं हो सका')}}
+});
+addEventListener('hashchange',route);
+fetch('lib.json').then(r=>r.json()).then(d=>{LIB=d;route()}).catch(()=>{main.innerHTML='<p class="empty">लाइब्रेरी लोड नहीं हुई। इंटरनेट चेक करके दोबारा खोलें।</p>'});
+}
+</script>
+</body>
+</html>
