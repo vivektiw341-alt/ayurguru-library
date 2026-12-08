@@ -169,7 +169,7 @@ const refOf=r=>r.ab+' '+(String(r.n).includes('/')?r.c+'-'+r.n:r.c+'/'+r.n);
 
 function load(b,st){
   const k=b.id+st.s; if(CACHE[k]) return Promise.resolve(CACHE[k]);
-  return fetch(st.file).then(r=>r.json()).then(a=>{
+  return fetch(st.file,{cache:'no-cache'}).then(r=>r.json()).then(a=>{
     const cn={};st.chapters.forEach(c=>cn[c.c]=c.cn);
     a.forEach((r,i)=>{r.b=b.id;r.bn=b.name;r.s=st.s;r.st=st.id;r.ab=st.abbr;r.cn=cn[r.c];r.i=i;r.n=String(r.n);r._t=nd(r.t);r._m=r.m?nd(r.m):'';r._k=nd((r.k||'')+' '+(r.h||''));r._r=nr(r.r||'');r._c=nd(r.cn||'')});
     return CACHE[k]=a;
@@ -308,7 +308,7 @@ document.addEventListener('click',async e=>{
     try{await navigator.clipboard.writeText(copyText(r));toast('श्लोक कॉपी हो गया')}catch(err){toast('कॉपी नहीं हो सका')}}
 });
 addEventListener('hashchange',route);
-fetch('lib.json').then(r=>r.json()).then(d=>{LIB=d;route()}).catch(()=>{main.innerHTML='<p class="empty">लाइब्रेरी लोड नहीं हुई। इंटरनेट चेक करके दोबारा खोलें।</p>'});
+fetch('lib.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{LIB=d;route()}).catch(()=>{main.innerHTML='<p class="empty">लाइब्रेरी लोड नहीं हुई। इंटरनेट चेक करके दोबारा खोलें।</p>'});
 }
 </script>
 </body>
