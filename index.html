@@ -171,7 +171,7 @@ function load(b,st){
   const k=b.id+st.s; if(CACHE[k]) return Promise.resolve(CACHE[k]);
   return fetch(st.file).then(r=>r.json()).then(a=>{
     const cn={};st.chapters.forEach(c=>cn[c.c]=c.cn);
-    a.forEach((r,i)=>{r.b=b.id;r.bn=b.name;r.s=st.s;r.st=st.id;r.ab=st.abbr;r.cn=cn[r.c];r.i=i;r.n=String(r.n);r._t=nd(r.t);r._m=r.m?nd(r.m):'';r._k=r.k?nd(r.k):'';r._r=nr(r.r||'');r._c=nd(r.cn||'')});
+    a.forEach((r,i)=>{r.b=b.id;r.bn=b.name;r.s=st.s;r.st=st.id;r.ab=st.abbr;r.cn=cn[r.c];r.i=i;r.n=String(r.n);r._t=nd(r.t);r._m=r.m?nd(r.m):'';r._k=nd((r.k||'')+' '+(r.h||''));r._r=nr(r.r||'');r._c=nd(r.cn||'')});
     return CACHE[k]=a;
   });
 }
@@ -208,7 +208,7 @@ function leaf(r,q,showBook){
   SHOWN.push(r);const id=SHOWN.length-1;
   return `<article class="leaf">
 <div class="rf"><strong>${esc(refOf(r))}</strong><small>${showBook?esc(r.bn)+' · ':''}${esc(r.st)} · अ. ${r.c} ${esc(r.cn||'')}</small></div>
-${r.grp?(r.gh?`<div class="gph">🔹 ${esc(r.gh)}</div><div class="gpl">📜 श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`:`<div class="gpl">📜 पूर्ण योग — श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`)+r.grp.map(x=>`<p class="sh">${x.t.split(/(?<=।)\s*/).map(y=>`<span>${hl(y,q)}</span>`).join('')}</p>`).join(''):`<p class="sh">${r.t.split(/(?<=।)\s*/).map(x=>`<span>${hl(x,q)}</span>`).join('')}</p>`}
+${r.h&&!r.grp?`<div class="gph">🔹 ${esc(r.h)}</div>`:''}${r.grp?(r.gh?`<div class="gph">🔹 ${esc(r.gh)}</div><div class="gpl">📜 श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`:`<div class="gpl">📜 पूर्ण योग — श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`)+r.grp.map(x=>`<p class="sh">${x.t.split(/(?<=।)\s*/).map(y=>`<span>${hl(y,q)}</span>`).join('')}</p>`).join(''):`<p class="sh">${r.t.split(/(?<=।)\s*/).map(x=>`<span>${hl(x,q)}</span>`).join('')}</p>`}
 ${r.m?`<div class="mn"><em>अर्थ</em>${fmt(r.m,q)}</div>`:''}
 ${r.y&&r.y.length?r.y.map(yogaCard).join(''):''}
 ${r.pq&&r.pq.length?`<div class="pyq"><div class="pyh">📝 PYQ — इस श्लोक से पूछे गए प्रश्न (${r.pq.length})</div>${r.pq.map(p=>`<div class="pqi"><span class="pqx">${esc(p.x)}</span><p class="pqq">${esc(p.q)}</p>${p.o?`<ol class="pqo" type="A">${p.o.map(o=>`<li${o===p.a?' class="ok"':''}>${esc(o)}</li>`).join('')}</ol>`:''}${p.a?`<p class="pqa">✔ उत्तर: <b>${esc(p.a)}</b>${p.r?`<span class="pqr">(${esc(p.r)})</span>`:''}</p>`:''}</div>`).join('')}</div>`:(r.e&&r.e.length?`<div class="ex"><b>📝 PYQ:</b>${r.e.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')}
@@ -258,7 +258,7 @@ function chapterPage(b,st,c,f){
   });
 }
 const SH=[[1,/^(सूत्रस्थान|सूत्र|सू|sutra|su)/i],[2,/^(निदानस्थान|निदान|नि|nidan|ni)/i],[3,/^(विमानस्थान|विमान|वि|viman|vi)/i],[4,/^(शारीरस्थान|शारीर|शा|sharir|sha)/i],[5,/^(इन्द्रियस्थान|इन्द्रिय|इ|indriya)/i],[6,/^(चिकित्सास्थान|चिकित्सा|चि|chikitsa|chi)/i],[7,/^(कल्पस्थान|कल्प|क|kalp)/i],[8,/^(सिद्धिस्थान|सिद्धि|सि|siddhi)/i],[9,/^(उत्तरस्थान|उत्तरतन्त्र|उत्तर|उ|uttar)/i]];
-const BK=[['mn',/^(मा\.?\s?नि|माधव निदान|माधव|mn|madhav)\.?\s*/i],['charak',/^(च|चरक|ch|charak)\.?\s*/i],['sushrut',/^(सु|सुश्रुत|sushrut|su)\.\s*/i],['ah',/^(अ\.?\s?हृ|अष्टाङ्ग हृदय|ah)\.?\s*/i]];
+const BK=[['sh',/^(शा\.?\s?सं|शार्ङ्गधर(?: संहिता)?|sharangdhar)\.?\s*/i],['bp',/^(भा\.?\s?प्र|भावप्रकाश|bhavprakash|bp)\.?\s*/i],['mn',/^(मा\.?\s?नि|माधव निदान|माधव|mn|madhav)\.?\s*/i],['charak',/^(च|चरक|ch|charak)\.?\s*/i],['sushrut',/^(सु|सुश्रुत|sushrut|su)\.\s*/i],['ah',/^(अ\.?\s?हृ|अष्टाङ्ग हृदय|ah)\.?\s*/i]];
 function searchIn(data,q){
   let qd=q.trim().replace(/[०-९]/g,d=>'०१२३४५६७८९'.indexOf(d));let bf='';
   for(const [id,re] of BK){const m=qd.match(re);if(m&&/[\s.]/.test(m[0].slice(-1)||'')){bf=id;qd=qd.slice(m[0].length);break}}
@@ -281,7 +281,7 @@ function findPage(q,bid){
   head('खोज: '+q,b?b.name+' में':'सभी ग्रन्थों में',true);loading();
   Promise.all(books.map(loadBook)).then(x=>{
     RES=searchIn(x.flat(),q);RQ=q;RN=0;SHOWN=[];
-    main.innerHTML=RES.length?`<p class="lead"><b>${RES.length}</b> श्लोक मिले${b?'':' (चरक, सुश्रुत, अष्टाङ्ग हृदय)'}। अर्थ वाले श्लोक पहले।</p><div id="rows"></div>`:`<p class="empty">"${esc(q)}" से जुड़ा कोई श्लोक नहीं मिला। छोटा शब्द, रोमन (tridand) या रेफरेंस (सू 1/41, सु. सू 1/1) आज़माएँ।</p>`;
+    main.innerHTML=RES.length?`<p class="lead"><b>${RES.length}</b> श्लोक मिले${b?'':' (सभी ग्रन्थ)'}। अर्थ वाले श्लोक पहले।</p><div id="rows"></div>`:`<p class="empty">"${esc(q)}" से जुड़ा कोई श्लोक नहीं मिला। छोटा शब्द, रोमन (tridand) या रेफरेंस (सू 1/41, सु. सू 1/1) आज़माएँ।</p>`;
     more();
   });
 }
