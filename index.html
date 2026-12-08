@@ -113,6 +113,7 @@ mark{background:var(--hl);color:inherit;border-radius:3px}
 .pqi{border-top:1px dashed #fdba74;padding:6px 0 2px}.pqi:first-of-type{border-top:0}
 .pqx{display:inline-block;background:#b91c1c;color:#fff;border-radius:999px;padding:0 9px;font-size:12.5px}
 .pqq{margin:4px 0 2px;font-weight:600;font-size:15.5px;white-space:pre-line}.pqr{display:inline-block;margin-left:6px;color:#9a3412;font-size:13px;font-weight:600}
+.pqv{margin:2px 0 4px;font-size:14px;color:var(--mut)}
 .pqo{margin:2px 0 2px;padding-left:24px;font-size:14.5px;columns:2;column-gap:18px}.pqo li.ok{color:#15803d;font-weight:700}
 .pqa{margin:2px 0;color:#15803d;font-size:14.5px}
 
@@ -211,7 +212,7 @@ function leaf(r,q,showBook){
 ${r.h&&!r.grp?`<div class="gph">🔹 ${esc(r.h)}</div>`:''}${r.grp?(r.gh?`<div class="gph">🔹 ${esc(r.gh)}</div><div class="gpl">📜 श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`:`<div class="gpl">📜 पूर्ण योग — श्लोक ${esc(String(r.n).split('/').pop())} (एक साथ)</div>`)+r.grp.map(x=>`<p class="sh">${x.t.split(/(?<=।)\s*/).map(y=>`<span>${hl(y,q)}</span>`).join('')}</p>`).join(''):`<p class="sh">${r.t.split(/(?<=।)\s*/).map(x=>`<span>${hl(x,q)}</span>`).join('')}</p>`}
 ${r.m?`<div class="mn"><em>अर्थ</em>${fmt(r.m,q)}</div>`:''}
 ${r.y&&r.y.length?r.y.map(yogaCard).join(''):''}
-${r.pq&&r.pq.length?`<div class="pyq"><div class="pyh">📝 PYQ — इस श्लोक से पूछे गए प्रश्न (${r.pq.length})</div>${r.pq.map(p=>`<div class="pqi"><span class="pqx">${esc(p.x)}</span><p class="pqq">${esc(p.q)}</p>${p.o?`<ol class="pqo" type="A">${p.o.map(o=>`<li${o===p.a?' class="ok"':''}>${esc(o)}</li>`).join('')}</ol>`:''}${p.a?`<p class="pqa">✔ उत्तर: <b>${esc(p.a)}</b>${p.r?`<span class="pqr">(${esc(p.r)})</span>`:''}</p>`:''}</div>`).join('')}</div>`:(r.e&&r.e.length?`<div class="ex"><b>📝 PYQ:</b>${r.e.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')}
+${r.pq&&r.pq.length?`<div class="pyq"><div class="pyh">📝 PYQ — इस श्लोक से पूछे गए प्रश्न (${r.pq.length})</div>${r.pq.map(p=>`<div class="pqi"><span class="pqx">${esc(p.x)}</span><p class="pqq">${esc(p.q)}</p>${p.o?`<ol class="pqo" type="A">${p.o.map(o=>`<li${o===p.a?' class="ok"':''}>${esc(o)}</li>`).join('')}</ol>`:''}${p.a?`<p class="pqa">✔ उत्तर: <b>${esc(p.a)}</b>${p.r?`<span class="pqr">(${esc(p.r)})</span>`:''}</p>`:''}${p.v?`<p class="pqv">💡 ${esc(p.v)}</p>`:''}</div>`).join('')}</div>`:(r.e&&r.e.length?`<div class="ex"><b>📝 PYQ:</b>${r.e.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:'')}
 <div class="ac"><button type="button" data-copy="${id}">⧉ कॉपी</button>${showBook?`<a href="#/b/${r.b}/${r.s}/${r.c}">अध्याय खोलें →</a>`:''}</div>
 </article>`;
 }
