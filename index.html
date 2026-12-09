@@ -7,6 +7,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Sanskrit&family=Mukta:wght@400;600;800&display=swap">
 <style>
+.mh{display:inline-block;background:color-mix(in srgb,var(--bk2) 14%,transparent);color:var(--bk);border-radius:6px;padding:1px 8px;font-weight:700}
+.mn ul.mp{margin:4px 0 6px;padding-left:20px}.mn ul.mp li{margin:2px 0}
+.tgl.pr{border:1px solid var(--edge);background:transparent;cursor:pointer;font:inherit}
+.sarw{overflow-x:auto;margin:6px 0 14px}
+table.sar{width:100%;border-collapse:collapse;font-size:15px;background:var(--card,#fff)}
+table.sar th{background:var(--bk);color:#fff;text-align:left;padding:8px;position:sticky;top:0}
+table.sar td{border:1px solid var(--edge);padding:6px 8px;vertical-align:top}
+table.sar tr:nth-child(even) td{background:color-mix(in srgb,var(--bk2) 6%,transparent)}
+table.sar td.sn,table.sar td.sr{white-space:nowrap;text-align:center;color:var(--mut)}
+table.sar td.sk b{color:var(--bk)}table.sar td.sk small{display:block;color:var(--mut);font-size:12px}
+table.sar ul{margin:0;padding-left:18px}table.sar li{margin:2px 0}
+@media print{header,.ctl,.nav,.ac,.src,#back{display:none!important}table.sar th{background:#ddd!important;color:#000!important}body{background:#fff!important}.leaf{break-inside:avoid}}
+
 /* VOICE: a quiet reading room for Ayurveda students
    IDEA: a digital granth-shala — shelf of books → sthana → chapter → palm-leaf shloka cards
    COLOUR+TYPE: turmeric-brown bar, warm paper ground, kumkum accent; Tiro Devanagari Sanskrit for shlokas, Mukta for UI
@@ -194,10 +207,15 @@ function fmt(m,q){
     if(t.startsWith('|')){if(ul.length)flush();tb.push(t.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()))}
     else if(t.startsWith('⇒')){flush();const it=t.slice(1).split('→').map(x=>x.trim()).filter(Boolean);out+='<div class="flow">'+it.map(x=>`<span class="fb">${hl(x,q)}</span>`).join('<span class="fa">↓</span>')+'</div>'}
     else if(t.startsWith('•')){if(tb.length)flush();ul.push(t.slice(1).trim())}
-    else{flush();out+=`<p>${hl(t,q)}</p>`}}
+    else{flush();out+=para(t,q)}}
   flush();return out;
 }
 let SHOWN=[];
+const para=(t,q)=>{let pre='';const m=t.match(/^\(([^()]{2,80})\)\s*/);if(m){pre=`<b class="mh">${hl(m[1],q)}</b>`;t=t.slice(m[0].length)}const ss=t.split(/(?<=[।?])\s+/).map(x=>x.trim()).filter(Boolean);if(ss.length>1)return (pre?`<p>${pre}</p>`:'')+'<ul class="mp">'+ss.map(x=>`<li>${hl(x,q)}</li>`).join('')+'</ul>';return `<p>${pre}${pre&&t?' ':''}${hl(t,q)}</p>`};
+const clean=m=>plain(m||'').replace(/\s+/g,' ').trim();
+function sarTable(rs){const ft=r=>(r.k||'').split(/,\s*/)[0]||(r.h||'')||'—';const G=[];rs.forEach(r=>{const k=ft(r);let g=G[G.length-1];if(!g||g.k!==k){g={k,h:r.h||'',a:r.n,b:r.n,pts:[]};G.push(g)}g.b=r.n;if(!r.m)return;const L=plain(r.m).split('\n').map(x=>x.replace(/^•\s*/,'').trim()).filter(Boolean).flatMap(x=>x.split(/(?<=[।?])\s+/)).map(x=>x.trim()).filter(x=>x&&x!=='—');L.forEach((m,j)=>{const cont=j===0&&/^—/.test(m)&&g.pts.length;m=m.replace(/^—\s*|\s*—$/g,'').trim();if(!m)return;let tag='';const pm=m.match(/^\(([^()]{2,80})\)\s*/);if(pm){tag=pm[1];m=m.slice(pm[0].length)}if(cont)g.pts[g.pts.length-1].m+=' '+m;else g.pts.push({tag,m,n:r.n})})});
+  const sn=x=>String(x).split('/').pop();
+  return `<div class="sarw"><table class="sar"><thead><tr><th>#</th><th>विषय / योग</th><th>श्लोक</th><th>मुख्य बिन्दु (परीक्षा हेतु)</th></tr></thead><tbody>${G.map((g,i)=>`<tr><td class="sn">${i+1}</td><td class="sk"><b>${esc(g.k)}</b>${g.h&&g.h!==g.k?`<small>${esc(g.h)}</small>`:''}</td><td class="sr">${esc(sn(g.a))}${g.a!==g.b?'–'+esc(sn(g.b)):''}</td><td>${g.pts.length?`<ul>${g.pts.map(p=>`<li>${p.tag?`<b>${esc(p.tag)}:</b> `:''}${esc(p.m)}</li>`).join('')}</ul>`:'<span class="mut">—</span>'}</td></tr>`).join('')}</tbody></table></div>`}
 const plain=m=>m.split('\n').map(l=>l.trim()).filter(Boolean).map(l=>l.startsWith('⇒')?l.slice(1).trim():l.startsWith('|')?l.replace(/^\||\|$/g,'').split('|').map(c=>c.trim()).join(' — '):l.replace(/^•\s*/,'• ')).join('\n');
 const copyText=r=>refOf(r)+'\n'+r.t+(r.m?'\n\nअर्थ:\n'+plain(r.m):'')+(r.y?r.y.map(yogaPlain).join(''):'')+(r.pq&&r.pq.length?'\n\nPYQ:\n'+r.pq.map(p=>'['+p.x+'] '+p.q+(p.a?' — उत्तर: '+p.a:'')).join('\n'):'')+'\n\n━━━━━━━━━━━━\n📚 आयुर्वेद लाइब्रेरी (Ayurveda Library)\nडॉ. विवेक तिवारी · Ayurguru';
 const YF=[['g','🌿 घटक द्रव्य'],['v','⚗️ निर्माण विधि'],['m','⚖️ मात्रा'],['a','🥛 अनुपान'],['p','🍲 पथ्य / सेवन काल'],['f','✨ फलश्रुति (लाभ)']];
@@ -241,7 +259,7 @@ function chapterPage(b,st,c,f){
     const ch=st.chapters.find(x=>x.c===c)||st.chapters[0];c=ch.c;
     const rows=a.filter(r=>r.c===c);SHOWN=[];
     const ci=st.chapters.indexOf(ch);
-    main.innerHTML=`<div class="ctl"><div class="dd" id="chs"><button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false"><span class="ddt"><b>अध्याय ${ch.c}</b> — ${esc(ch.cn)}</span><span class="dda">▾</span></button><div class="ddl" role="listbox" hidden>${st.chapters.map(x=>`<a role="option" class="ddi${x.c===c?' cur':''}" href="#/b/${b.id}/${st.s}/${x.c}"><b>अध्याय ${x.c}</b> — ${esc(x.cn)}</a>`).join('')}</div></div><input id="cf" type="search" placeholder="इस अध्याय में खोजें…" value="${esc(f||'')}" aria-label="इस अध्याय में खोजें">${rows.some(r=>r.e)?`<label class="tgl"><input type="checkbox" id="py"> केवल PYQ (${rows.filter(r=>r.e).length})</label>`:''}${rows.some(r=>r.y)?`<label class="tgl"><input type="checkbox" id="yo"> 💊 केवल योग (${rows.reduce((a,r)=>a+(r.y?r.y.length:0),0)})</label>`:''}</div>
+    main.innerHTML=`<div class="ctl"><div class="dd" id="chs"><button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false"><span class="ddt"><b>अध्याय ${ch.c}</b> — ${esc(ch.cn)}</span><span class="dda">▾</span></button><div class="ddl" role="listbox" hidden>${st.chapters.map(x=>`<a role="option" class="ddi${x.c===c?' cur':''}" href="#/b/${b.id}/${st.s}/${x.c}"><b>अध्याय ${x.c}</b> — ${esc(x.cn)}</a>`).join('')}</div></div><input id="cf" type="search" placeholder="इस अध्याय में खोजें…" value="${esc(f||'')}" aria-label="इस अध्याय में खोजें">${rows.some(r=>r.e)?`<label class="tgl"><input type="checkbox" id="py"> केवल PYQ (${rows.filter(r=>r.e).length})</label>`:''}${rows.some(r=>r.y)?`<label class="tgl"><input type="checkbox" id="yo"> 💊 केवल योग (${rows.reduce((a,r)=>a+(r.y?r.y.length:0),0)})</label>`:''}${rows.some(r=>r.m)?`<label class="tgl"><input type="checkbox" id="tb"> 📋 सार-तालिका (Exam)</label><button type="button" class="tgl pr" id="prn">🖨 प्रिंट / PDF</button>`:''}</div>
 <div class="chh"><h2>${c}. ${esc(ch.cn)} अध्याय</h2><small>${rows.length} श्लोक${rows.some(r=>r.m)?' · हिन्दी अर्थ सहित':''}</small></div>
 <div id="rows"></div>
 <div class="nav"><button type="button" id="pv"${ci>0?'':' disabled'}>← पिछला अध्याय</button><button type="button" id="nx"${ci<st.chapters.length-1?'':' disabled'}>अगला अध्याय →</button></div>
@@ -249,9 +267,10 @@ function chapterPage(b,st,c,f){
     const draw=()=>{const q=$('#cf').value.trim();SHOWN=[];let rs=rows;if($('#py')?.checked)rs=rs.filter(r=>r.e||r.pq);if($('#yo')?.checked)rs=rs.filter(r=>r.y);
       if(q){const d=nd(q),r=nr(q);rs=rows.filter(x=>isDev(q)?(x._t.includes(d)||x._m.includes(d)||x._k.includes(d)):x._r.includes(r)||x.n===q)}
       if(!q&&!$('#py')?.checked){const ix=new Map(rows.map((x,i)=>[x,i])),hide=new Set(),gm=new Map();rows.forEach((x,i)=>{const gs=x.gs||x.ys;if(gs){let j=rows.findIndex(z=>String(z.n)===gs);if(j>=0&&j<i){const g=rows.slice(j,i+1);g.slice(0,-1).forEach(z=>hide.add(z));gm.set(x,grp(g))}}});rs=rs.filter(x=>!hide.has(x)).map(x=>gm.get(x)||x)}
+      if($('#tb')?.checked){let ts=rows;if(q){const d=nd(q),r2=nr(q);ts=rows.filter(x=>isDev(q)?(x._t.includes(d)||x._m.includes(d)||x._k.includes(d)):x._r.includes(r2)||x.n===q)}if($('#py')?.checked)ts=ts.filter(r=>r.e||r.pq);$('#rows').innerHTML=ts.length?sarTable(ts):'<p class="empty">इस अध्याय में यह शब्द नहीं मिला।</p>';return}
       const ft=r=>(r.k||'').split(/,\s*/)[0];$('#rows').innerHTML=rs.length?rs.map((r,i)=>{const t=ft(r);let h='';if(!q&&t&&t!==ft(rs[i-1]||{})&&t===ft(rs[i+1]||{}))h=`<h3 class="topic">${esc(t)}</h3>`;return h+leaf(r,q)}).join(''):'<p class="empty">इस अध्याय में यह शब्द नहीं मिला।</p>'};
     draw();
-    $('#cf').addEventListener('input',draw);$('#py')?.addEventListener('change',draw);$('#yo')?.addEventListener('change',draw);
+    $('#cf').addEventListener('input',draw);$('#py')?.addEventListener('change',draw);$('#yo')?.addEventListener('change',draw);{const tb=$('#tb');if(tb){try{tb.checked=localStorage.getItem('sarT')==='1'}catch(e){}tb.addEventListener('change',()=>{try{localStorage.setItem('sarT',tb.checked?'1':'0')}catch(e){}draw()});if(tb.checked)draw()}$('#prn')?.addEventListener('click',()=>window.print())}
     {const dd=$('#chs'),bt=dd.querySelector('.ddb'),ls=dd.querySelector('.ddl');const cl=()=>{ls.hidden=true;bt.setAttribute('aria-expanded','false')};bt.onclick=ev=>{ev.stopPropagation();const o=ls.hidden;ls.hidden=!o;bt.setAttribute('aria-expanded',String(o));if(o){const cu=ls.querySelector('.cur');if(cu)ls.scrollTop=cu.offsetTop-ls.clientHeight/2+cu.offsetHeight/2}};ls.onclick=cl;document.addEventListener('click',e=>{if(!dd.contains(e.target))cl()});document.addEventListener('keydown',e=>{if(e.key==='Escape')cl()})}
     $('#pv').onclick=()=>{location.hash=`#/b/${b.id}/${st.s}/${st.chapters[ci-1].c}`};
     $('#nx').onclick=()=>{location.hash=`#/b/${b.id}/${st.s}/${st.chapters[ci+1].c}`};
