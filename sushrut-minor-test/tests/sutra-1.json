@@ -1,0 +1,1653 @@
+{
+"id": "sutra-1",
+"sthana": "सूत्र स्थान",
+"en": "Sutra Sthana",
+"test": 1,
+"chapters": [
+1,
+6
+],
+"marks": 1,
+"questions": [
+{
+"q": "सुश्रुत के अनुसार आयुर्वेद किस वेद का उपांग है?",
+"e": "According to Sushruta, Ayurveda is an Upanga of which Veda?",
+"o": [
+[
+"सामवेद",
+"Samaveda"
+],
+[
+"यजुर्वेद",
+"Yajurveda"
+],
+[
+"अथर्ववेद",
+"Atharvaveda"
+],
+[
+"ऋग्वेद",
+"Rigveda"
+]
+],
+"a": 2,
+"xh": "\"इह खल्वायुर्वेदो नामोपाङ्गमथर्ववेदस्य\" — सुश्रुत ने आयुर्वेद को अथर्ववेद का उपांग कहा है। काश्यप ने आयुर्वेद को पंचम वेद कहा है।",
+"xe": "Sushruta states that Ayurveda is an Upanga of the Atharvaveda. Kashyapa calls it the fifth Veda.",
+"r": "सु.सू. 1/6",
+"t": "one"
+},
+{
+"q": "स्वयम्भू ब्रह्मा ने मूल आयुर्वेद कितने श्लोक और अध्यायों में रचा?",
+"e": "In how many shlokas and chapters did Brahma compose the original Ayurveda?",
+"o": [
+[
+"10 हजार श्लोक, 1000 अध्याय",
+"10,000 shlokas, 1000 chapters"
+],
+[
+"1000 श्लोक, 186 अध्याय",
+"1000 shlokas, 186 chapters"
+],
+[
+"1 लाख श्लोक, 120 अध्याय",
+"1 lakh shlokas, 120 chapters"
+],
+[
+"1 लाख श्लोक, 1000 अध्याय",
+"1 lakh shlokas, 1000 chapters"
+]
+],
+"a": 3,
+"xh": "\"श्लोकशतसहस्रमध्यायसहस्रं च कृतवान् स्वयम्भूः\" — प्रजा की उत्पत्ति से पहले ही ब्रह्मा ने 1 लाख श्लोक और 1000 अध्याय का आयुर्वेद रचा; फिर मनुष्यों की अल्पायु और अल्पमेधा देखकर उसे 8 अंगों में बाँटा।",
+"xe": "Before creating beings, Brahma composed Ayurveda in one lakh shlokas and 1000 chapters, then divided it into eight branches for short-lived, less intelligent humans.",
+"r": "सु.सू. 1/6",
+"t": "one"
+},
+{
+"q": "सुश्रुत द्वारा गिनाए गए अष्टांग आयुर्वेद में पहला अंग कौन-सा है?",
+"e": "Which branch is listed first in Sushruta's list of the eight branches?",
+"o": [
+[
+"शल्य",
+"Shalya"
+],
+[
+"काय चिकित्सा",
+"Kaya Chikitsa"
+],
+[
+"शालाक्य",
+"Shalakya"
+],
+[
+"कौमारभृत्य",
+"Kaumarabhritya"
+]
+],
+"a": 0,
+"xh": "\"तद्यथा शल्यं शालाक्यं कायचिकित्सा भूतविद्या कौमारभृत्यं अगदतन्त्रं रसायनतन्त्रं वाजीकरणतन्त्रमिति\" — सुश्रुत में शल्य पहला अंग है, जबकि चरक और वाग्भट में काय चिकित्सा पहला है।",
+"xe": "Sushruta lists Shalya first; Charaka and Vagbhata list Kaya Chikitsa first.",
+"r": "सु.सू. 1/7",
+"t": "one"
+},
+{
+"q": "धन्वन्तरि के शिष्यों ने किस ज्ञान को मूल बनाकर उपदेश देने की प्रार्थना की?",
+"e": "The disciples asked Dhanvantari to teach Ayurveda with which knowledge as the base?",
+"o": [
+[
+"काय चिकित्सा",
+"Kaya Chikitsa"
+],
+[
+"अगद तंत्र",
+"Agada Tantra"
+],
+[
+"शल्य ज्ञान",
+"Shalya jnana"
+],
+[
+"रसायन",
+"Rasayana"
+]
+],
+"a": 2,
+"xh": "\"अस्माकं सर्वेषामेव शल्यज्ञानं मूलं कृत्वोपदिशतु भगवान्\" — शिष्यों ने शल्य ज्ञान को मूल बनाकर उपदेश माँगा, और धन्वन्तरि ने \"एवमस्तु\" कहा।",
+"xe": "The disciples requested teaching with Shalya (surgery) as the base, and Dhanvantari agreed.",
+"r": "सु.सू. 1/10–11",
+"t": "one"
+},
+{
+"q": "सभी शिष्यों की ओर से धन्वन्तरि से प्रश्न पूछने के लिए किसे चुना गया?",
+"e": "Who was chosen to question Dhanvantari on behalf of all the disciples?",
+"o": [
+[
+"सुश्रुत",
+"Sushruta"
+],
+[
+"औरभ्र",
+"Aurabhra"
+],
+[
+"वैतरण",
+"Vaitarana"
+],
+[
+"औपधेनव",
+"Aupadhenava"
+]
+],
+"a": 0,
+"xh": "\"अस्माकमेकमतीनां मतमभिसमीक्ष्य सुश्रुतो भगवन्तं प्रक्ष्यति\" — सभी शिष्यों का एक मत होकर सुश्रुत प्रश्न पूछेंगे और बाकी शिष्य उसी उपदेश को ग्रहण करेंगे।",
+"xe": "The disciples agreed that Sushruta would ask on behalf of all, and the rest would learn from the same teaching.",
+"r": "सु.सू. 1/12",
+"t": "one"
+},
+{
+"q": "सुश्रुत के अनुसार इस शास्त्र में 'पुरुष' किसे कहा गया है?",
+"e": "In Sushruta's shastra, what is called 'Purusha'?",
+"o": [
+[
+"केवल पञ्चमहाभूत",
+"Only the five mahabhutas"
+],
+[
+"पञ्चमहाभूत और शरीरी (आत्मा) का समवाय",
+"Union of the five mahabhutas and the embodied soul"
+],
+[
+"केवल आत्मा",
+"Only the soul"
+],
+[
+"षड्धातु समुदाय",
+"Aggregate of six dhatus"
+]
+],
+"a": 1,
+"xh": "\"अस्मिन् शास्त्रे पञ्चमहाभूतशरीरिसमवायः पुरुष इत्युच्यते\" — पञ्चमहाभूत और शरीरी (आत्मा) का समवाय पुरुष है, और वही चिकित्सा का अधिष्ठान है। (चरक में षड्धातुज पुरुष का वर्णन है।)",
+"xe": "In this shastra Purusha is the union of the five mahabhutas and the embodied soul; it is the seat of treatment. (Charaka describes the Shaddhatuja Purusha.)",
+"r": "सु.सू. 1/22",
+"t": "one"
+},
+{
+"q": "सुश्रुत के अनुसार 'व्याधि' की परिभाषा क्या है?",
+"e": "How does Sushruta define 'Vyadhi'?",
+"o": [
+[
+"मन का विकार",
+"Disorder of the mind"
+],
+[
+"पुरुष का दुःख से संयोग",
+"Contact of the Purusha with dukha (suffering)"
+],
+[
+"दोषों का वैषम्य",
+"Imbalance of doshas"
+],
+[
+"धातुओं का क्षय",
+"Depletion of dhatus"
+]
+],
+"a": 1,
+"xh": "\"तद्दुःखसंयोगा व्याधय उच्यन्ते\" — उस पुरुष का दुःख से संयोग ही व्याधि कहलाता है।",
+"xe": "Contact of the Purusha with suffering (dukha) is called Vyadhi.",
+"r": "सु.सू. 1/23",
+"t": "one"
+},
+{
+"q": "सुश्रुत सूत्र स्थान अध्याय 1 में व्याधि के कितने प्रकार बताए गए हैं?",
+"e": "How many types of Vyadhi are described in Sushruta Sutra Sthana chapter 1?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+],
+[
+"2",
+"2"
+]
+],
+"a": 1,
+"xh": "\"ते चतुर्विधाः आगन्तवः शारीराः मानसाः स्वाभाविकाश्चेति\" — व्याधि 4 प्रकार की: आगन्तुज, शारीर, मानस, स्वाभाविक। (7 प्रकार का वर्गीकरण सू. 24 व्याधिसमुद्देशीय में है।)",
+"xe": "Four types: Agantuja, Sharira, Manasa and Svabhavika. (The seven-fold classification is in Su.Su. 24.)",
+"r": "सु.सू. 1/24",
+"t": "one"
+},
+{
+"q": "क्षुधा, पिपासा, जरा, मृत्यु और निद्रा किस प्रकार की व्याधियाँ हैं?",
+"e": "Hunger, thirst, old age, death and sleep are which type of Vyadhi?",
+"o": [
+[
+"आगन्तुज",
+"Agantuja"
+],
+[
+"मानस",
+"Manasa"
+],
+[
+"शारीर",
+"Sharira"
+],
+[
+"स्वाभाविक",
+"Svabhavika"
+]
+],
+"a": 3,
+"xh": "स्वाभाविक व्याधियाँ प्रकृति से उत्पन्न होती हैं: क्षुधा, पिपासा, जरा, मृत्यु, निद्रा आदि।",
+"xe": "Svabhavika (natural) diseases arise from nature itself: hunger, thirst, ageing, death, sleep and the like.",
+"r": "सु.सू. 1/25",
+"t": "one"
+},
+{
+"q": "इनमें से कौन-सा व्याधि-निग्रह का हेतु सुश्रुत ने नहीं गिनाया है?",
+"e": "Which of these is NOT among Sushruta's four means of controlling disease?",
+"o": [
+[
+"रसायन",
+"Rasayana"
+],
+[
+"संशोधन",
+"Samshodhana"
+],
+[
+"आचार",
+"Achara"
+],
+[
+"संशमन",
+"Samshamana"
+]
+],
+"a": 0,
+"xh": "\"तेषां संशोधनसंशमनाहाराचाराः सम्यक्प्रयुक्ता निग्रहहेतवः\" — संशोधन, संशमन, आहार और आचार, इन चार का सम्यक् प्रयोग व्याधि-निग्रह का हेतु है। रसायन इनमें नहीं है।",
+"xe": "Samshodhana, Samshamana, Ahara and Achara, properly used, control disease. Rasayana is not one of the four.",
+"r": "सु.सू. 1/27",
+"t": "one"
+},
+{
+"q": "बिना पुष्प के फल देने वाले स्थावर द्रव्य क्या कहलाते हैं?",
+"e": "Sthavara plants that bear fruit without flowers are called?",
+"o": [
+[
+"ओषधि",
+"Oshadhi"
+],
+[
+"वनस्पति",
+"Vanaspati"
+],
+[
+"वृक्ष",
+"Vriksha"
+],
+[
+"वीरुध",
+"Virudha"
+]
+],
+"a": 1,
+"xh": "\"तासु अपुष्पाः फलवन्तो वनस्पतयः\" — बिना पुष्प के फल वाले वनस्पति कहलाते हैं।",
+"xe": "Plants that bear fruit without flowers are Vanaspati.",
+"r": "सु.सू. 1/29",
+"t": "one"
+},
+{
+"q": "इन्द्रगोप और मण्डूक किस प्रकार के जांगम द्रव्य हैं?",
+"e": "Indragopa and Manduka are which type of Jangama dravya?",
+"o": [
+[
+"जरायुज",
+"Jarayuja"
+],
+[
+"स्वेदज",
+"Svedaja"
+],
+[
+"उद्भिज्ज",
+"Udbhijja"
+],
+[
+"अण्डज",
+"Andaja"
+]
+],
+"a": 2,
+"xh": "सुश्रुत के अनुसार इन्द्रगोप और मण्डूक उद्भिज्ज हैं। कृमि, कीट, पिपीलिका स्वेदज हैं।",
+"xe": "Sushruta classes Indragopa and Manduka as Udbhijja. Worms, insects and ants are Svedaja.",
+"r": "सु.सू. 1/30",
+"t": "one"
+},
+{
+"q": "सुश्रुत परम्परा में धन्वन्तरि ने आयुर्वेद किससे प्राप्त किया?",
+"e": "In the Sushruta lineage, from whom did Dhanvantari receive Ayurveda?",
+"o": [
+[
+"ब्रह्मा",
+"Brahma"
+],
+[
+"अश्विनीकुमार",
+"Ashvini Kumaras"
+],
+[
+"इन्द्र",
+"Indra"
+],
+[
+"प्रजापति",
+"Prajapati"
+]
+],
+"a": 2,
+"xh": "\"ब्रह्मा प्रोवाच ततः प्रजापतिरधिजगे तस्मादश्विनौ अश्विभ्यामिन्द्रः इन्द्रादहं\" — क्रम: ब्रह्मा → प्रजापति → अश्विनीकुमार → इन्द्र → धन्वन्तरि → सुश्रुत आदि।",
+"xe": "Lineage: Brahma → Prajapati → Ashvini Kumaras → Indra → Dhanvantari → Sushruta and others.",
+"r": "सु.सू. 1/20",
+"t": "one"
+},
+{
+"q": "शिष्योपनयन के लिए बनाया जाने वाला स्थण्डिल (वेदी) कैसा होना चाहिए?",
+"e": "What should the sthandila (altar) for initiating a disciple be like?",
+"o": [
+[
+"4 हाथ, चौकोर",
+"4 hasta, square"
+],
+[
+"6 हाथ, त्रिकोण",
+"6 hasta, triangular"
+],
+[
+"8 हाथ, आयताकार",
+"8 hasta, rectangular"
+],
+[
+"2 हाथ, गोल",
+"2 hasta, round"
+]
+],
+"a": 0,
+"xh": "\"शुचौ समे देशे चतुर्हस्तं चतुरस्रं स्थण्डिलं\" — पवित्र समतल भूमि पर 4 हाथ का चौकोर स्थण्डिल बनाकर गोबर से लीपें और कुशा बिछाएँ।",
+"xe": "A square sthandila of 4 hasta is made on clean level ground, smeared with cow dung and spread with kusha grass.",
+"r": "सु.सू. 2/4",
+"t": "one"
+},
+{
+"q": "इनमें से कौन-सा दिन सुश्रुत के अनुसार अनध्याय (अध्ययन वर्जित) है?",
+"e": "Which of these is an Anadhyaya (no-study day) according to Sushruta?",
+"o": [
+[
+"शुक्ल पक्ष की दशमी",
+"Shukla paksha Dashami"
+],
+[
+"कृष्ण पक्ष की तृतीया",
+"Krishna paksha Tritiya"
+],
+[
+"शुक्ल पक्ष की पंचमी",
+"Shukla paksha Panchami"
+],
+[
+"कृष्ण पक्ष की अष्टमी",
+"Krishna paksha Ashtami"
+]
+],
+"a": 3,
+"xh": "\"कृष्णेऽष्टमी तन्निधनेऽहनी द्वे शुक्ले तथाप्येवमहर्द्विसन्ध्यम्\" — कृष्ण पक्ष की अष्टमी और अमावस्या, शुक्ल पक्ष में भी अष्टमी और पूर्णिमा, तथा दोनों सन्ध्याएँ अनध्याय हैं।",
+"xe": "Ashtami and the last day of both pakshas, and both twilights, are no-study times.",
+"r": "सु.सू. 2/9",
+"t": "one"
+},
+{
+"q": "सुश्रुत संहिता के सूत्र स्थान में कितने अध्याय हैं?",
+"e": "How many chapters are there in Sutra Sthana of Sushruta Samhita?",
+"o": [
+[
+"46",
+"46"
+],
+[
+"66",
+"66"
+],
+[
+"40",
+"40"
+],
+[
+"30",
+"30"
+]
+],
+"a": 0,
+"xh": "\"तत्र सूत्रस्थानमध्यायाः षट्चत्वारिंशत्\" — सूत्र स्थान में 46 अध्याय हैं। (चरक व अष्टांग हृदय सूत्र स्थान में 30 अध्याय।)",
+"xe": "Sutra Sthana has 46 chapters. (Charaka and Ashtanga Hridaya Sutra Sthana have 30.)",
+"r": "सु.सू. 3/3",
+"t": "one"
+},
+{
+"q": "उत्तर तंत्र को उसकी श्रेष्ठता के कारण और किस नाम से कहा गया है?",
+"e": "What other name is given to Uttara Tantra?",
+"o": [
+[
+"परिशिष्ट",
+"Parishishta"
+],
+[
+"सिद्धि स्थान",
+"Siddhi Sthana"
+],
+[
+"औपद्रविक",
+"Aupadravika"
+],
+[
+"खिल स्थान",
+"Khila Sthana"
+]
+],
+"a": 2,
+"xh": "\"अधिकृत्य कृतं यस्मात्तन्त्रमेतदुपद्रवान्। औपद्रविक इत्येष\" — उपद्रवों को लेकर रचे जाने के कारण उत्तर तंत्र को 'औपद्रविक' कहा गया है।",
+"xe": "Because it was composed dealing with upadravas (complications), Uttara Tantra is also called Aupadravika.",
+"r": "सु.सू. 3/30",
+"t": "one"
+},
+{
+"q": "सुश्रुत संहिता में वाजीकरण और रसायन का वर्णन किस स्थान में है?",
+"e": "In which sthana are Vajikarana and Rasayana described in Sushruta Samhita?",
+"o": [
+[
+"कल्प स्थान",
+"Kalpa Sthana"
+],
+[
+"उत्तर तंत्र",
+"Uttara Tantra"
+],
+[
+"सूत्र स्थान",
+"Sutra Sthana"
+],
+[
+"चिकित्सा स्थान",
+"Chikitsa Sthana"
+]
+],
+"a": 3,
+"xh": "\"वाजीकरं चिकित्सासु रसायनविधिस्तथा। विषतन्त्रं पुनः कल्पाः\" — वाजीकरण और रसायन चिकित्सा स्थान में, विषतंत्र (अगद) कल्प स्थान में, और शल्य ज्ञान सर्वत्र है।",
+"xe": "Vajikarana and Rasayana are in Chikitsa Sthana; toxicology (Agada) is in Kalpa Sthana; surgery is spread throughout.",
+"r": "सु.सू. 3/45",
+"t": "one"
+},
+{
+"q": "शास्त्र और कर्म दोनों जानने वाले (उभयज्ञ) वैद्य की तुलना किससे की गई है?",
+"e": "The physician who knows both theory and practice (Ubhayajna) is compared to?",
+"o": [
+[
+"युद्ध में डरपोक",
+"A coward in battle"
+],
+[
+"एक पंख वाला पक्षी",
+"A one-winged bird"
+],
+[
+"युद्ध में दो पहियों वाला रथ",
+"A two-wheeled chariot in battle"
+],
+[
+"चन्दन ढोने वाला गधा",
+"A donkey carrying sandalwood"
+]
+],
+"a": 2,
+"xh": "\"यस्तूभयज्ञो मतिमान् स समर्थोऽर्थसाधने। आहवे कर्म निर्वोढुं द्विचक्रः स्यन्दनो यथा\" — उभयज्ञ वैद्य युद्ध में दो पहियों वाले रथ की तरह कार्य सिद्ध करने में समर्थ है। एक पंख वाला पक्षी केवल शास्त्रज्ञ या केवल कर्मज्ञ के लिए उपमा है।",
+"xe": "The Ubhayajna physician is like a two-wheeled chariot in battle. The one-winged bird simile is for those who know only theory or only practice.",
+"r": "सु.सू. 3/50–53",
+"t": "one"
+},
+{
+"q": "गुरु से शास्त्र सीखे बिना कर्म करने वाले वैद्य को सुश्रुत ने क्या कहा है?",
+"e": "What does Sushruta call those who practise without learning the shastra from a guru?",
+"o": [
+[
+"तस्कर (चोर)",
+"Taskara (thief)"
+],
+[
+"छद्मचर",
+"Chhadmachara"
+],
+[
+"कुवैद्य",
+"Kuvaidya"
+],
+[
+"वैद्यमानी",
+"Vaidyamani"
+]
+],
+"a": 0,
+"xh": "\"शास्त्रं गुरुमुखोद्गीर्णमादायोपास्य चासकृत्। यः कर्म कुरुते वैद्यः स वैद्योऽन्ये तु तस्कराः\" — गुरु के मुख से शास्त्र लेकर बार-बार अभ्यास करके कर्म करने वाला ही वैद्य है; बाकी तस्कर हैं।",
+"xe": "Only one who learns from the guru and practises repeatedly is a true vaidya; the others are thieves (taskara).",
+"r": "सु.सू. 4/8",
+"t": "one"
+},
+{
+"q": "शस्त्रकर्म के समय वैद्य किस दिशा की ओर मुख करके बैठता है?",
+"e": "During surgery, which direction does the surgeon face?",
+"o": [
+[
+"दक्षिण",
+"South"
+],
+[
+"उत्तर",
+"North"
+],
+[
+"पूर्व",
+"East"
+],
+[
+"पश्चिम",
+"West"
+]
+],
+"a": 3,
+"xh": "रोगी को पूर्वाभिमुख बैठाकर और यन्त्रित (बाँधकर) वैद्य पश्चिमाभिमुख होकर, मर्म, सिरा, स्नायु, सन्धि, अस्थि और धमनी को बचाते हुए अनुलोम दिशा में शस्त्र डालता है।",
+"xe": "The patient faces east and is restrained; the surgeon faces west and inserts the instrument in the anuloma direction, avoiding marma, sira, snayu, joints, bones and dhamani.",
+"r": "सु.सू. 5/7",
+"t": "one"
+},
+{
+"q": "गुद और मेढ्र में किस आकार का छेद (चीरा) करना चाहिए?",
+"e": "What shape of incision is advised on the anus and penis?",
+"o": [
+[
+"तिर्यक् (आड़ा)",
+"Transverse"
+],
+[
+"अर्धचन्द्राकार",
+"Semilunar"
+],
+[
+"चन्द्रमण्डल (गोल)",
+"Circular"
+],
+[
+"अनुलोम (सीधा)",
+"Longitudinal"
+]
+],
+"a": 1,
+"xh": "\"चन्द्रमण्डलवच्छेदान् पाणिपादेषु कारयेत्। अर्धचन्द्राकृतींश्चापि गुदे मेढ्रे च\" — हाथ-पैर में गोल और गुद-मेढ्र में अर्धचन्द्राकार छेद।",
+"xe": "Circular incisions on hands and feet; semilunar incisions on the anus and penis.",
+"r": "सु.सू. 5/14",
+"t": "one"
+},
+{
+"q": "शस्त्रकर्म के बाद बँधी पट्टी (हेमन्त, शिशिर, वसन्त में) कब खोलनी चाहिए?",
+"e": "After surgery, when should the bandage be opened (in Hemanta, Shishira, Vasanta)?",
+"o": [
+[
+"तीसरे दिन",
+"Third day"
+],
+[
+"दूसरे दिन",
+"Second day"
+],
+[
+"पहले दिन",
+"First day"
+],
+[
+"सातवें दिन",
+"Seventh day"
+]
+],
+"a": 0,
+"xh": "\"ततस्तृतीयेऽहनि विमुच्यैवमेव बध्नीयात्\" — तीसरे दिन पट्टी खोलकर फिर बाँधें। शरद, ग्रीष्म, वर्षा में 2 दिन के अन्तर पर खोल सकते हैं।",
+"xe": "Open the bandage on the third day and reapply. In Sharad, Grishma and Varsha it may be opened at a two-day interval.",
+"r": "सु.सू. 5/35, 5/40",
+"t": "one"
+},
+{
+"q": "शस्त्र लगने से उत्पन्न तीव्र वेदना किससे शांत होती है?",
+"e": "Severe pain caused by the surgical instrument is relieved by?",
+"o": [
+[
+"शीत जल परिषेक",
+"Cold water sprinkling"
+],
+[
+"तैल अभ्यंग",
+"Oil massage"
+],
+[
+"यष्टीमधु युक्त कोष्ण घृत का परिषेक",
+"Lukewarm ghee with Yashtimadhu"
+],
+[
+"क्षार लेप",
+"Kshara application"
+]
+],
+"a": 2,
+"xh": "\"घृतेन सा शान्तिमुपैति सिक्ता कोष्णेन यष्टीमधुकान्वितेन\" — यष्टीमधु मिले गुनगुने घृत के परिषेक से शस्त्रजन्य वेदना शांत होती है।",
+"xe": "Sprinkling lukewarm ghee mixed with Yashtimadhu relieves pain caused by the instrument.",
+"r": "सु.सू. 5/42",
+"t": "one"
+},
+{
+"q": "सुश्रुत के अनुसार 1 काष्ठा कितने अक्षिनिमेष के बराबर है?",
+"e": "According to Sushruta, 1 Kashtha equals how many Akshinimesha?",
+"o": [
+[
+"30",
+"30"
+],
+[
+"20",
+"20"
+],
+[
+"15",
+"15"
+],
+[
+"10",
+"10"
+]
+],
+"a": 2,
+"xh": "\"लघ्वक्षरोच्चारणमात्रोऽक्षिनिमेषः पञ्चदशाक्षिनिमेषाः काष्ठा\" — एक लघु अक्षर के उच्चारण जितना समय अक्षिनिमेष; 15 अक्षिनिमेष = 1 काष्ठा; 30 काष्ठा = 1 कला।",
+"xe": "Akshinimesha is the time to utter one short syllable; 15 Akshinimesha = 1 Kashtha; 30 Kashtha = 1 Kala.",
+"r": "सु.सू. 6/5",
+"t": "one"
+},
+{
+"t": "stmt",
+"q": "स्थावर ओषधियों के संबंध में निम्न कथनों पर विचार करें:",
+"e": "Consider these statements about Sthavara dravya:",
+"s": [
+"वीरुध — फल पकने पर नष्ट होने वाले",
+"वनस्पति — बिना पुष्प के फल वाले",
+"वृक्ष — पुष्प और फल दोनों वाले"
+],
+"se": [
+"Virudha — perish after the fruit ripens",
+"Vanaspati — fruit without flowers",
+"Vriksha — both flowers and fruit"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 1,
+"xh": "कथन 2 और 3 सही हैं। वनस्पति (अपुष्प फलवन्त) और वृक्ष (पुष्पफलवन्त) सही हैं। फल पकने पर नष्ट होने वाली ओषधि है (फलपाकनिष्ठा); वीरुध प्रतानवती व स्तम्बिनी होती है।",
+"xe": "2 and 3 are correct. Plants that perish after fruiting are Oshadhi; Virudha are creepers and shrubs.",
+"r": "सु.सू. 1/29"
+},
+{
+"t": "stmt",
+"q": "जांगम द्रव्यों के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about Jangama dravya are correct?",
+"s": [
+"जरायुज — पशु, मनुष्य, व्याल",
+"स्वेदज — इन्द्रगोप, मण्डूक",
+"अण्डज — खग, सर्प, सरीसृप"
+],
+"se": [
+"Jarayuja — animals, humans, beasts of prey",
+"Svedaja — Indragopa, Manduka",
+"Andaja — birds, snakes, reptiles"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 3 सही हैं। इन्द्रगोप और मण्डूक उद्भिज्ज हैं; स्वेदज के उदाहरण कृमि, कीट, पिपीलिका हैं।",
+"xe": "1 and 3 are correct. Indragopa and Manduka are Udbhijja; Svedaja examples are worms, insects and ants.",
+"r": "सु.सू. 1/30"
+},
+{
+"t": "stmt",
+"q": "व्याधियों के कारणों के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about causes of disease are correct?",
+"s": [
+"आगन्तुज — अभिघात निमित्त",
+"शारीर — अन्नपान मूल; वात, पित्त, कफ, शोणित, सन्निपात के वैषम्य से",
+"मानस — क्रोध, शोक, भय, हर्ष, विषाद आदि से"
+],
+"se": [
+"Agantuja — caused by injury",
+"Sharira — rooted in food and drink; from imbalance of vata, pitta, kapha, blood or their combination",
+"Manasa — from anger, grief, fear, joy, despair etc."
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। चौथा प्रकार स्वाभाविक है: क्षुधा, पिपासा, जरा, मृत्यु, निद्रा।",
+"xe": "All three are correct. The fourth type, Svabhavika, includes hunger, thirst, ageing, death and sleep.",
+"r": "सु.सू. 1/25"
+},
+{
+"t": "stmt",
+"q": "शल्य को आयुर्वेद का प्रथम अंग माना गया है, क्योंकि:",
+"e": "Shalya is considered the first branch because:",
+"s": [
+"सबसे पहले अभिघातज व्रण का रोपण इसी से हुआ",
+"यज्ञ के कटे सिर का सन्धान इसी से हुआ",
+"रुद्र ने यज्ञ के सिर को जोड़ा"
+],
+"se": [
+"The first healing of a traumatic wound was done by it",
+"The severed head of Yajna was rejoined by it",
+"Rudra rejoined the head of Yajna"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। रुद्र ने यज्ञ का सिर काटा था; उसे अश्विनीकुमारों ने जोड़ा।",
+"xe": "1 and 2 are correct. Rudra severed Yajna's head; the Ashvini Kumaras rejoined it.",
+"r": "सु.सू. 1/17"
+},
+{
+"t": "stmt",
+"q": "आठों तंत्रों में शल्य तंत्र श्रेष्ठ है, क्योंकि:",
+"e": "Shalya Tantra is superior among the eight branches because:",
+"s": [
+"इसमें आशुक्रियाकरण (शीघ्र फल) है",
+"इसमें यन्त्र, शस्त्र, क्षार, अग्नि का प्रयोग है",
+"यह सभी तंत्रों में सामान्य (उपयोगी) है"
+],
+"se": [
+"It gives quick results",
+"It uses yantra, shastra, kshara and agni",
+"It is common to all branches"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "\"आशुक्रियाकरणाद्यन्त्रशस्त्रक्षाराग्निप्रणिधानात् सर्वतन्त्रसामान्याच्च\" — तीनों कारण सही हैं।",
+"xe": "All three reasons are given by Sushruta: quick action, use of instruments, caustics and cautery, and relevance to all branches.",
+"r": "सु.सू. 1/18"
+},
+{
+"t": "stmt",
+"q": "शिष्य के उपनयन की विधि के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about the initiation of a disciple are correct?",
+"s": [
+"अग्नि की 7 परिक्रमा कराएँ",
+"दक्षिण दिशा में ब्रह्मा की स्थापना कर अग्नि प्रज्वलित करें",
+"खदिर, पलाश, देवदारु, बिल्व की समिधा प्रयोग करें"
+],
+"se": [
+"Make the disciple circle the fire 7 times",
+"Install Brahma in the south and kindle the fire",
+"Use samidha of Khadira, Palasha, Devadaru, Bilva"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 1,
+"xh": "कथन 2 और 3 सही हैं। \"ततोऽग्निं त्रिः परिणीय\" — अग्नि की 3 परिक्रमा कराई जाती है, 7 नहीं।",
+"xe": "2 and 3 are correct. The disciple circles the fire three times, not seven.",
+"r": "सु.सू. 2/4, 2/6"
+},
+{
+"t": "stmt",
+"q": "अनध्याय के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about Anadhyaya are correct?",
+"s": [
+"दोनों सन्ध्याओं में अध्ययन वर्जित है",
+"अकाल में बिजली चमकने या मेघ-गर्जन पर अध्ययन वर्जित है",
+"शुक्ल पक्ष की पंचमी को अध्ययन वर्जित है"
+],
+"se": [
+"Study is forbidden at both twilights",
+"Study is forbidden during untimely lightning or thunder",
+"Study is forbidden on Shukla Panchami"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। पंचमी अनध्याय नहीं है; अष्टमी और पक्ष का अन्तिम दिन अनध्याय हैं।",
+"xe": "1 and 2 are correct. Panchami is not a no-study day; Ashtami and the last day of each paksha are.",
+"r": "सु.सू. 2/9–10"
+},
+{
+"t": "stmt",
+"q": "सुश्रुत संहिता की संरचना के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about the structure of Sushruta Samhita are correct?",
+"s": [
+"निदान स्थान में 16 अध्याय हैं",
+"शारीर स्थान में 12 अध्याय हैं",
+"कल्प स्थान में 8 अध्याय हैं"
+],
+"se": [
+"Nidana Sthana has 16 chapters",
+"Sharira Sthana has 12 chapters",
+"Kalpa Sthana has 8 chapters"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 3 सही हैं। शारीर स्थान में 10 अध्याय हैं। पाँच स्थानों में कुल 120, और उत्तर तंत्र के 66 मिलाकर 186 अध्याय।",
+"xe": "1 and 3 are correct. Sharira Sthana has 10 chapters. The five sthanas total 120; with Uttara Tantra's 66 the total is 186.",
+"r": "सु.सू. 3/3"
+},
+{
+"t": "stmt",
+"q": "उत्तर तंत्र में किन तंत्रों का वर्णन है?",
+"e": "Which branches are described in Uttara Tantra?",
+"s": [
+"शालाक्य तंत्र",
+"अगद तंत्र",
+"कौमारभृत्य"
+],
+"se": [
+"Shalakya Tantra",
+"Agada Tantra",
+"Kaumarabhritya"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 3 सही हैं। उत्तर तंत्र में 4 तंत्र हैं: शालाक्य, कौमारभृत्य, काय चिकित्सा (शेष) और भूतविद्या। अगद तंत्र कल्प स्थान में है।",
+"xe": "1 and 3 are correct. Uttara Tantra contains Shalakya, Kaumarabhritya, the rest of Kaya Chikitsa and Bhutavidya. Agada Tantra is in Kalpa Sthana.",
+"r": "सु.सू. 3/44–45"
+},
+{
+"t": "stmt",
+"q": "प्रभाषणीय अध्याय के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about the Prabhashaniya chapter are correct?",
+"s": [
+"एक ही शास्त्र पढ़ने वाला शास्त्र का निश्चय जान लेता है",
+"अर्थ समझे बिना पढ़ा शास्त्र गधे पर लदे चन्दन के भार जैसा है",
+"अन्य शास्त्रों से आए विषयों की व्याख्या उन्हीं शास्त्रों के ज्ञाताओं से सुननी चाहिए"
+],
+"se": [
+"One who studies a single shastra attains certainty in it",
+"Studying without understanding is like a donkey carrying sandalwood",
+"Topics borrowed from other shastras should be learned from experts of those shastras"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 1,
+"xh": "कथन 2 और 3 सही हैं। \"एकं शास्त्रमधीयानो न विद्याच्छास्त्रनिश्चयम्\" — एक शास्त्र पढ़ने वाला निश्चय नहीं जान सकता, इसलिए वैद्य बहुश्रुत बने।",
+"xe": "2 and 3 are correct. One who studies only one shastra cannot reach certainty, so a physician should be widely learned.",
+"r": "सु.सू. 4/3–7"
+},
+{
+"t": "stmt",
+"q": "अष्टविध शस्त्रकर्म में कौन-से सम्मिलित हैं?",
+"e": "Which are included in the eight surgical procedures?",
+"s": [
+"एष्य",
+"आहार्य",
+"सन्धान"
+],
+"se": [
+"Eshya (probing)",
+"Aharya (extraction)",
+"Sandhana (joining)"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "\"छेद्यं भेद्यं लेख्यं वेध्यं एष्यं आहार्यं विस्राव्यं सीव्यम्\" — एष्य और आहार्य सम्मिलित हैं; सन्धान नहीं।",
+"xe": "The eight are Chhedya, Bhedya, Lekhya, Vedhya, Eshya, Aharya, Visravya and Sivya. Sandhana is not among them.",
+"r": "सु.सू. 5/5"
+},
+{
+"t": "stmt",
+"q": "शस्त्रकर्म में वैद्य के प्रशस्त गुण कौन-से हैं?",
+"e": "Which qualities of the surgeon are praised during surgery?",
+"s": [
+"शौर्य",
+"आशुक्रिया (शीघ्रता)",
+"शस्त्र की तीक्ष्णता और पसीना व कम्पन न होना"
+],
+"se": [
+"Courage",
+"Quick action",
+"A sharp instrument, and no sweating or trembling"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "\"शौर्यमाशुक्रिया शस्त्रतैक्ष्ण्यमस्वेदवेपथु। असंमोहश्च\" — तीनों सही हैं, साथ में असम्मोह (घबराहट न होना)।",
+"xe": "All three are correct, along with Asammoha (composure).",
+"r": "सु.सू. 5/10"
+},
+{
+"t": "stmt",
+"q": "पश्चात्कर्म के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about post-operative care are correct?",
+"s": [
+"पट्टी तीसरे दिन खोलनी चाहिए",
+"भीतर दोष रहते हुए भी व्रण का शीघ्र रोपण करना चाहिए",
+"दूसरे दिन खोलने से व्रण विग्रथित होता है, देर से भरता है और तीव्र पीड़ा होती है"
+],
+"se": [
+"The bandage should be opened on the third day",
+"The wound should be healed quickly even if dosha remains inside",
+"Opening on the second day makes the wound knotted, slow to heal and very painful"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 3 सही हैं। \"न चैनं त्वरमाणः सान्तर्दोषं रोपयेत्\" — भीतर दोष रहते हुए जल्दबाज़ी में रोपण न करें।",
+"xe": "1 and 3 are correct. A wound with residual dosha should not be hastily healed.",
+"r": "सु.सू. 5/35–38"
+},
+{
+"t": "stmt",
+"q": "अयन के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about the Ayanas are correct?",
+"s": [
+"दक्षिणायन में वर्षा, शरद, हेमन्त ऋतुएँ होती हैं",
+"दक्षिणायन में सोम बलवान होता है और अम्ल, लवण, मधुर रस बलवान होते हैं",
+"उत्तरायण में प्राणियों का बल उत्तरोत्तर बढ़ता है"
+],
+"se": [
+"Dakshinayana comprises Varsha, Sharad and Hemanta",
+"In Dakshinayana the Moon is strong, and sour, salty and sweet tastes are strong",
+"In Uttarayana the strength of beings increases progressively"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। उत्तरायण (आदान) में सूर्य बलवान होता है और प्राणियों का बल उत्तरोत्तर घटता है।",
+"xe": "1 and 2 are correct. In Uttarayana (Adana) the Sun is strong and the strength of beings gradually decreases.",
+"r": "सु.सू. 6/7"
+},
+{
+"t": "stmt",
+"q": "दोषों के सञ्चय और प्रकोप के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about accumulation and aggravation of doshas are correct?",
+"s": [
+"पित्त — वर्षा में सञ्चय, शरद में प्रकोप",
+"कफ — हेमन्त में सञ्चय, वसन्त में प्रकोप",
+"वात — ग्रीष्म में सञ्चय, प्रावृट् में प्रकोप"
+],
+"se": [
+"Pitta — accumulates in Varsha, aggravates in Sharad",
+"Kapha — accumulates in Hemanta, aggravates in Vasanta",
+"Vata — accumulates in Grishma, aggravates in Pravrit"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। इसलिए शरद, वसन्त और प्रावृट् में प्रकुपित दोषों का निर्हरण (शोधन) करना चाहिए।",
+"xe": "All three are correct. Hence aggravated doshas are eliminated in Sharad, Vasanta and Pravrit.",
+"r": "सु.सू. 6/11–13"
+},
+{
+"t": "match",
+"q": "स्थावर द्रव्य के प्रकार और उनके लक्षण का मिलान करें:",
+"e": "Match the Sthavara type with its feature:",
+"A": [
+"वनस्पति",
+"वृक्ष",
+"वीरुध",
+"ओषधि"
+],
+"Ae": [
+"Vanaspati",
+"Vriksha",
+"Virudha",
+"Oshadhi"
+],
+"B": [
+"फलपाकनिष्ठा",
+"पुष्पफलवन्त",
+"अपुष्प फलवन्त",
+"प्रतानवती, स्तम्बिनी"
+],
+"Be": [
+"Perish after fruiting",
+"Flowers and fruit",
+"Fruit without flowers",
+"Creepers and shrubs"
+],
+"o": [
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+]
+],
+"a": 0,
+"xh": "वनस्पति = अपुष्प फलवन्त; वृक्ष = पुष्पफलवन्त; वीरुध = प्रतानवती व स्तम्बिनी; ओषधि = फलपाकनिष्ठा।",
+"xe": "Vanaspati: fruit without flowers; Vriksha: flowers and fruit; Virudha: creepers and shrubs; Oshadhi: perish after fruiting.",
+"r": "सु.सू. 1/29"
+},
+{
+"t": "match",
+"q": "जांगम द्रव्य के प्रकार और उदाहरण का मिलान करें:",
+"e": "Match the Jangama type with its example:",
+"A": [
+"जरायुज",
+"अण्डज",
+"स्वेदज",
+"उद्भिज्ज"
+],
+"Ae": [
+"Jarayuja",
+"Andaja",
+"Svedaja",
+"Udbhijja"
+],
+"B": [
+"पिपीलिका",
+"मण्डूक",
+"मनुष्य",
+"सर्प"
+],
+"Be": [
+"Ant",
+"Frog",
+"Human",
+"Snake"
+],
+"o": [
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "जरायुज = मनुष्य (पशु, व्याल); अण्डज = सर्प (खग, सरीसृप); स्वेदज = पिपीलिका (कृमि, कीट); उद्भिज्ज = मण्डूक (इन्द्रगोप)।",
+"xe": "Jarayuja: human; Andaja: snake; Svedaja: ant; Udbhijja: frog.",
+"r": "सु.सू. 1/30"
+},
+{
+"t": "match",
+"q": "सूत्र स्थान के अध्याय और उनकी क्रम संख्या का मिलान करें:",
+"e": "Match the Sutra Sthana chapter with its number:",
+"A": [
+"अध्ययनसम्प्रदानीय",
+"प्रभाषणीय",
+"अग्रोपहरणीय",
+"ऋतुचर्या"
+],
+"Ae": [
+"Adhyayanasampradaniya",
+"Prabhashaniya",
+"Agropaharaniya",
+"Ritucharya"
+],
+"B": [
+"4",
+"5",
+"6",
+"3"
+],
+"Be": [
+"4",
+"5",
+"6",
+"3"
+],
+"o": [
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+]
+],
+"a": 3,
+"xh": "\"वेदोत्पत्तिः शिष्यनयस्तथाध्ययनदानिकः। प्रभाषणाग्रहरणावृतुचर्या\" — 1 वेदोत्पत्ति, 2 शिष्योपनयनीय, 3 अध्ययनसम्प्रदानीय, 4 प्रभाषणीय, 5 अग्रोपहरणीय, 6 ऋतुचर्या।",
+"xe": "Order: 1 Vedotpatti, 2 Shishyopanayaniya, 3 Adhyayanasampradaniya, 4 Prabhashaniya, 5 Agropaharaniya, 6 Ritucharya.",
+"r": "सु.सू. 3/4"
+},
+{
+"t": "match",
+"q": "काल की इकाई और उसके मान का मिलान करें:",
+"e": "Match the unit of time with its value:",
+"A": [
+"काष्ठा",
+"कला",
+"अहोरात्र",
+"पक्ष"
+],
+"Ae": [
+"Kashtha",
+"Kala",
+"Ahoratra",
+"Paksha"
+],
+"B": [
+"15 अक्षिनिमेष",
+"30 मुहूर्त",
+"30 काष्ठा",
+"15 अहोरात्र"
+],
+"Be": [
+"15 Akshinimesha",
+"30 Muhurta",
+"30 Kashtha",
+"15 Ahoratra"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+]
+],
+"a": 2,
+"xh": "15 अक्षिनिमेष = 1 काष्ठा; 30 काष्ठा = 1 कला; 20 कला + कला का दसवाँ भाग = 1 मुहूर्त; 30 मुहूर्त = 1 अहोरात्र; 15 अहोरात्र = 1 पक्ष।",
+"xe": "15 Akshinimesha = 1 Kashtha; 30 Kashtha = 1 Kala; 20 1/10 Kala = 1 Muhurta; 30 Muhurta = 1 Ahoratra; 15 Ahoratra = 1 Paksha.",
+"r": "सु.सू. 6/5"
+},
+{
+"t": "match",
+"q": "दोष-संबंधी ऋतु (सुश्रुत) और उसके मासों का मिलान करें:",
+"e": "Match Sushruta's dosha-related season with its months:",
+"A": [
+"वर्षा",
+"शरद",
+"हेमन्त",
+"प्रावृट्"
+],
+"Ae": [
+"Varsha",
+"Sharad",
+"Hemanta",
+"Pravrit"
+],
+"B": [
+"कार्तिक, मार्गशीर्ष",
+"भाद्रपद, आश्विन",
+"आषाढ़, श्रावण",
+"पौष, माघ"
+],
+"Be": [
+"Kartika, Margashirsha",
+"Bhadrapada, Ashvina",
+"Ashadha, Shravana",
+"Pausha, Magha"
+],
+"o": [
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+]
+],
+"a": 1,
+"xh": "दोष के सञ्चय-प्रकोप-प्रशम हेतु ऋतुएँ भाद्रपद से: वर्षा (भाद्रपद-आश्विन), शरद (कार्तिक-मार्गशीर्ष), हेमन्त (पौष-माघ), वसन्त (फाल्गुन-चैत्र), ग्रीष्म (वैशाख-ज्येष्ठ), प्रावृट् (आषाढ़-श्रावण)।",
+"xe": "Dosha-related seasons start from Bhadrapada: Varsha (Bhadrapada–Ashvina), Sharad (Kartika–Margashirsha), Hemanta (Pausha–Magha), Vasanta (Phalguna–Chaitra), Grishma (Vaishakha–Jyeshtha), Pravrit (Ashadha–Shravana).",
+"r": "सु.सू. 6/10"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "शल्य तंत्र आयुर्वेद का प्रथम (आद्य) अंग है।",
+"Ae": "Shalya Tantra is the first branch of Ayurveda.",
+"R": "अभिघातज व्रण का रोपण और यज्ञ के कटे सिर का सन्धान सबसे पहले इसी से हुआ।",
+"Re": "The first healing of traumatic wounds and rejoining of Yajna's head were done by it.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "दोनों सही हैं और R ही A का कारण है: \"एतद्ध्यङ्गं प्रथमं प्रागभिघातव्रणसंरोहात् यज्ञशिरःसन्धानाच्च\"।",
+"xe": "Both are true and R is the stated reason for A.",
+"r": "सु.सू. 1/17"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "स्वयम्भू ब्रह्मा ने आयुर्वेद को 1000 अध्यायों में रचा था।",
+"Ae": "Brahma composed Ayurveda in 1000 chapters.",
+"R": "मनुष्यों की अल्पायु और अल्पमेधा देखकर ब्रह्मा ने आयुर्वेद को 8 अंगों में बाँटा।",
+"Re": "Seeing the short life and limited intellect of humans, Brahma divided Ayurveda into eight branches.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों कथन सही हैं, पर R अष्टांग विभाजन का कारण बताता है, 1000 अध्यायों की रचना का नहीं।",
+"xe": "Both are true, but R explains the eight-fold division, not the composition in 1000 chapters.",
+"r": "सु.सू. 1/6"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "शरद ऋतु में पित्त का प्रकोप होता है।",
+"Ae": "Pitta is aggravated in Sharad.",
+"R": "शरद ऋतु में ओषधियाँ तरुण और अल्पवीर्य तथा जल अप्रसन्न होता है।",
+"Re": "In Sharad the plants are young and weak and the water is turbid.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही है। R गलत है, क्योंकि ओषधियों का तरुण, अल्पवीर्य होना और जल का अप्रसन्न होना वर्षा ऋतु का वर्णन है, जिससे पित्त का सञ्चय होता है। शरद में सूर्य किरणों से वह सञ्चित पित्त प्रकुपित होता है।",
+"xe": "A is true. R is false: young, weak plants and turbid water describe Varsha, when pitta accumulates; in Sharad the sun's heat aggravates it.",
+"r": "सु.सू. 6/11"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सुश्रुत संहिता में वाजीकरण और रसायन का वर्णन उत्तर तंत्र में है।",
+"Ae": "Vajikarana and Rasayana are described in Uttara Tantra of Sushruta Samhita.",
+"R": "उत्तर तंत्र में शालाक्य, कौमारभृत्य, काय चिकित्सा और भूतविद्या का वर्णन है।",
+"Re": "Uttara Tantra describes Shalakya, Kaumarabhritya, Kaya Chikitsa and Bhutavidya.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: वाजीकरण और रसायन चिकित्सा स्थान में हैं। R सही है: उत्तर तंत्र में ये चार तंत्र हैं।",
+"xe": "A is false: Vajikarana and Rasayana are in Chikitsa Sthana. R is true: Uttara Tantra contains these four branches.",
+"r": "सु.सू. 3/44–45"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "शस्त्रकर्म के बाद पट्टी दूसरे दिन नहीं खोलनी चाहिए।",
+"Ae": "After surgery the bandage should not be opened on the second day.",
+"R": "दूसरे दिन खोलने से व्रण विग्रथित हो जाता है, देर से भरता है और तीव्र पीड़ा होती है।",
+"Re": "Opening on the second day makes the wound knotted, slow to heal and very painful.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "दोनों सही हैं और R, A का कारण है: \"द्वितीयदिवसपरिमोक्षणाद्विग्रथितो व्रणश्चिरादुपसंरोहति तीव्ररुजश्च भवति\"।",
+"xe": "Both are true and R is the reason given for A.",
+"r": "सु.सू. 5/35–36"
+}
+]
+}
