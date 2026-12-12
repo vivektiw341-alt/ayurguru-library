@@ -35,9 +35,9 @@ button:disabled{opacity:.45;cursor:default}
 .chips b{display:block;font-size:24px}
 .vis{position:relative;justify-self:center;width:min(100%,320px)}
 .ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:5px solid #fff6ec;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.spin{position:absolute;left:-44px;bottom:-34px;width:150px;aspect-ratio:1;border-radius:50%;background:#fff6ec;border:4px solid #f4b400;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35);animation:spin 18s linear infinite}
+.spin{width:min(100%,290px);aspect-ratio:1;margin:auto;border-radius:50%;box-shadow:0 18px 40px rgba(0,0,0,.35);animation:spin 24s linear infinite}
 .spin img,.spin svg{display:block;width:100%;height:100%;object-fit:contain}
-.vis:not(:has(.ph)) .spin{position:static;width:min(100%,280px);margin:auto}
+
 @keyframes spin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.spin{animation:none}}
 /* sthana */
@@ -107,7 +107,7 @@ ol.sts{margin:0 0 14px;padding-left:24px}ol.sts li{margin-bottom:6px}ol.sts smal
 .pg button.a{background:var(--ok);color:#fff}.pg button.c{outline:2.5px solid var(--sa)}
 .lg{display:flex;gap:12px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
 .lg i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:4px}
-@media(max-width:820px){.exam{grid-template-columns:1fr}.pal{position:static}.hgrid{grid-template-columns:1fr;padding-top:26px}.vis{width:min(70%,240px);order:-1;margin:0 0 30px 44px;justify-self:start}.spin{width:110px;left:-36px;bottom:-26px}}
+@media(max-width:820px){.exam{grid-template-columns:1fr}.pal{position:static}.hgrid{grid-template-columns:1fr;padding-top:26px}.vis{width:170px;order:-1;justify-self:start}}
 /* modal */
 .mod{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;place-items:center;z-index:20;padding:16px}
 .mod.on{display:grid}.mod div.box{background:var(--card);border-radius:20px;padding:22px;max-width:420px}
@@ -157,10 +157,11 @@ input{-webkit-user-select:text;user-select:text}
 <p class="tag">Boost your preparation, one chapter at a time. Take the test, see where you stand on the leaderboard and learn from every answer.</p>
 <div class="chips"><div><b>28</b>Minor tests</div><div><b>6</b>Sthanas</div><div><b>186</b>Chapters</div></div>
 </div>
-<div class="vis"><div class="spin"><img src="logo.png" alt="Ayurveda Library" onload="this.nextElementSibling.remove()" onerror="this.remove()"><svg viewBox="0 0 200 200" role="img" aria-label="Sushrut Samhita emblem"><defs><path id="pt" d="M100 26c15 19 15 40 0 55c-15-15-15-36 0-55z"/></defs>
-<circle cx="100" cy="100" r="97" fill="#fff6ec"/><circle cx="100" cy="100" r="88" fill="none" stroke="#f4b400" stroke-width="3"/><circle cx="100" cy="100" r="82" fill="none" stroke="#f4b400" stroke-width="1" stroke-dasharray="2 5"/>
+<div class="vis"><div class="spin"><svg viewBox="0 0 200 200" role="img" aria-label="Ayurveda Library Online Classes"><defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/><path id="pt" d="M100 58c9 11 9 24 0 33c-9-9-9-22 0-33z"/></defs>
+<circle cx="100" cy="100" r="98" fill="#6e1423"/><circle cx="100" cy="100" r="92" fill="none" stroke="#f4b400" stroke-width="2.5"/><circle cx="100" cy="100" r="58" fill="#fff6ec" stroke="#f4b400" stroke-width="2.5"/>
+<text font-family="Mukta,Arial,sans-serif" font-weight="800" font-size="15.5" letter-spacing="2.2" fill="#fff6ec"><textPath href="#ring" startOffset="0">AYURVEDA LIBRARY ✦ ONLINE CLASSES ✦</textPath></text>
 <g fill="#e0701f"><use href="#pt"/><use href="#pt" transform="rotate(45 100 100)"/><use href="#pt" transform="rotate(90 100 100)"/><use href="#pt" transform="rotate(135 100 100)"/><use href="#pt" transform="rotate(180 100 100)"/><use href="#pt" transform="rotate(225 100 100)"/><use href="#pt" transform="rotate(270 100 100)"/><use href="#pt" transform="rotate(315 100 100)"/></g>
-<circle cx="100" cy="100" r="31" fill="#6e1423"/><path d="M100 75l6 19-6 34-6-34z" fill="#fff6ec"/><rect x="96" y="124" width="8" height="14" rx="2" fill="#f4b400"/></svg></div></div>
+<circle cx="100" cy="100" r="19" fill="#6e1423"/><path d="M100 84l4 12-4 22-4-22z" fill="#fff6ec"/><rect x="97.5" y="114" width="5" height="9" rx="1.5" fill="#f4b400"/></svg></div></div>
 </div></header>
 <main class="wrap">
 <section class="sec">
@@ -169,7 +170,7 @@ input{-webkit-user-select:text;user-select:text}
 <div class="grid" id="sth"></div>
 </section>
 </main>
-<footer>Sushrut Samhita Minor Test 2027 · Ayurveda Library</footer>
+<footer>Sushrut Samhita Minor Test 2027 · Ayurveda Library Online Classes</footer>
 </div>
 
 <!-- START -->
@@ -249,12 +250,12 @@ async function start(id){
  try{T=await load(id)}catch(e){$('s-body').innerHTML='<p>टेस्ट लोड नहीं हुआ, इंटरनेट जाँचें और पेज रीफ्रेश करें।</p>';return}
  const prof=store.get('sm-prof',{}),done=store.get('sm-done-'+id,null);
  $('s-body').innerHTML=`<div class="mix"><span>${T.questions.length} प्रश्न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span><span>छोड़ा गया 0</span><span>कुल ${T.questions.length*T.marks} अंक</span></div>
- ${done?`<p class="note">आप यह टेस्ट पहले दे चुके हैं (स्कोर ${done.score}/${done.total})। लीडरबोर्ड में पहला प्रयास ही गिना जाता है; अब का प्रयास अभ्यास रहेगा।</p>`:''}
- <form id="sf"><label class="f" for="nm">आपका नाम · Your name</label><input class="t" id="nm" required maxlength="40" autocomplete="name" value="${esc(prof.name||'')}">
- <label class="f" for="cl">कॉलेज / शहर · College or city</label><input class="t" id="cl" maxlength="60" value="${esc(prof.college||'')}">
- <p class="note">नाम लीडरबोर्ड पर दिखेगा। समय नोट होता है; बराबर स्कोर पर कम समय वाला ऊपर रहेगा।</p>
- <button type="submit">टेस्ट शुरू करें · Start test</button></form>`;
- $('sf').onsubmit=e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,college:$('cl').value.trim()};store.set('sm-prof',me);mode=done?'practice':'ranked';begin(id)};
+ ${done?`<p class="note">You have already taken this test (score ${done.score}/${done.total}). Only your first attempt counts on the leaderboard; this attempt will be for practice.</p>`:''}
+ <form id="sf"><label class="f" for="nm">Your name · आपका नाम</label><input class="t" id="nm" required maxlength="40" autocomplete="name" value="${esc(prof.name||'')}">
+ <label class="f" for="mb">Mobile number · मोबाइल नंबर</label><input class="t" id="mb" required type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel" value="${esc(prof.mobile||'')}">
+ <p class="note">Your name will appear on the leaderboard. Your mobile number is kept private and is never shown. Time is recorded; on equal scores, the faster attempt ranks higher.</p>
+ <button type="submit">Start test · टेस्ट शुरू करें</button></form>`;
+ $('sf').onsubmit=e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,mobile:$('mb').value.trim()};store.set('sm-prof',me);mode=done?'practice':'ranked';begin(id)};
 }
 function begin(id){
  QS=T.questions.slice();for(let i=QS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[QS[i],QS[j]]=[QS[j],QS[i]]}
@@ -290,11 +291,11 @@ async function finish(){
  clearInterval(tick);const sec=Math.floor((Date.now()-t0)/1000),qs=QS;
  const ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
  const pct=Math.max(0,Math.round(score/(total*T.marks)*100)),uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
- const res={id:uid,test:T.id,name:me.name,college:me.college,score,total:total*T.marks,sec,at:Date.now()};
+ const res={id:uid,test:T.id,name:me.name,mobile:me.mobile,score,total:total*T.marks,sec,at:Date.now()};
  if(mode==='ranked')store.set('sm-done-'+T.id,res);
  $('r-top').innerHTML=`<div class="ring" style="--p:${pct}"><div><span><b>${score}</b>/ ${total*T.marks}</span></div></div><div><h2>${pct>=80?'शानदार! Excellent':pct>=50?'अच्छा प्रयास! Good effort':'और अभ्यास करें · Keep practising'}, ${esc(me.name)}</h2>
  <div class="rs"><span>सही ${ok} (+${ok*T.marks})</span><span>गलत ${wr} (−${wr*T.neg})</span><span>छोड़े ${sk}</span><span>समय ${mmss(sec)}</span><span>${pct}%</span></div>
- <div class="rank" id="r-rank">${mode==='ranked'?'रैंक निकाली जा रही है…':'यह अभ्यास प्रयास है, लीडरबोर्ड में नहीं जुड़ा।'}</div></div>`;
+ <div class="rank" id="r-rank">${mode==='ranked'?'रैंक निकाली जा रही है…':'This is a practice attempt and is not added to the leaderboard.'}</div></div>`;
  rv('all');document.querySelectorAll('#r-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.f==='all'));
  show('res');history.replaceState(null,'','#'+T.id+'-result');
  await board(mode==='ranked'?res:null);
@@ -310,9 +311,9 @@ async function board(res){
   l.sort((a,b)=>b.score-a.score||a.sec-b.sec);rows=l.slice(0,100);tot=l.length;if(res)rank=l.findIndex(x=>x.id===res.id)+1;
  }
  if(res)$('r-rank').innerHTML=`आपकी रैंक · Your rank: <b>${rank}</b> / ${tot}`;
- $('r-lbn').textContent=shared?`कुल ${tot} विद्यार्थी · Top ${Math.min(rows.length,50)} दिख रहे हैं`:'लाइव लीडरबोर्ड अभी चालू नहीं है; अभी केवल इस डिवाइस के प्रयास दिख रहे हैं।';
+ $('r-lbn').textContent=shared?`${tot} students attempted · showing top ${Math.min(rows.length,50)}`:'Live leaderboard is not available right now; showing attempts from this device only.';
  const md=['#d4a017','#9aa3ad','#b4693a'];
- $('r-lb').innerHTML='<tr><th>#</th><th>नाम · Name</th><th>अंक</th><th>समय</th></tr>'+rows.slice(0,50).map((r,i)=>`<tr class="${res&&r.id===res.id?'me':''}"><td>${i<3?`<span class="med" style="background:${md[i]}">${i+1}</span>`:i+1}</td><td>${esc(r.name)}<small>${esc(r.college||'')}</small></td><td>${esc(r.score)}/${esc(r.total)}</td><td>${mmss(+r.sec||0)}</td></tr>`).join('');
+ $('r-lb').innerHTML='<tr><th>#</th><th>नाम · Name</th><th>अंक</th><th>समय</th></tr>'+rows.slice(0,50).map((r,i)=>`<tr class="${res&&r.id===res.id?'me':''}"><td>${i<3?`<span class="med" style="background:${md[i]}">${i+1}</span>`:i+1}</td><td>${esc(r.name)}</td><td>${esc(r.score)}/${esc(r.total)}</td><td>${mmss(+r.sec||0)}</td></tr>`).join('');
 }
 function rv(f){
  const qs=QS;
