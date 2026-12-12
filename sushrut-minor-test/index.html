@@ -143,6 +143,57 @@ body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input{-webkit-user-select:text;user-select:text}
 .noprint{display:none}
 @media print{body>*{display:none!important}body>.noprint{display:block!important;padding:40px;font:20px Mukta,sans-serif;text-align:center}}
+
+/* CBT (computer based test) */
+body.cbt{overflow:hidden}
+#v-exam.on{display:flex;flex-direction:column;position:fixed;inset:0;z-index:10;background:#fff;color:#222;font-size:16px}
+.cb-hd{display:flex;align-items:center;gap:12px;background:#fff;border-bottom:3px solid var(--mr);padding:6px 14px;min-height:56px}
+.cb-hd .lg1{width:40px;height:40px;flex:none}
+.cb-hd .tt{font-weight:800;color:var(--mr);line-height:1.15;font-size:15px}.cb-hd .tt small{display:block;color:#666;font-weight:600;font-size:12px}
+.cb-hd .rt{margin-left:auto;display:flex;align-items:center;gap:14px}
+.cb-tm{text-align:right;line-height:1.1}.cb-tm small{display:block;font-size:12px;color:#666}.cb-tm b{font:800 20px/1.1 Mukta,monospace;color:#1a1a1a}.cb-tm.low b{color:#c62828}
+.cb-pf{position:relative}.cb-pf>button{background:#f2f2f2;color:#222;min-height:44px;padding:4px 12px 4px 4px;border-radius:24px;display:flex;align-items:center;gap:8px;font-size:14px}
+.cb-pf .av{width:36px;height:36px;border-radius:50%;background:var(--mr);color:#fff;display:grid;place-items:center;font-weight:800}
+.cb-dd{position:absolute;right:0;top:50px;background:#fff;border:1px solid #ccc;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.2);padding:8px;display:none;min-width:190px;z-index:30}
+.cb-dd.on{display:block}.cb-dd p{margin:2px 6px 6px;font-size:13px;color:#666}.cb-dd button{display:block;width:100%;text-align:left;background:none;color:#222;min-height:40px;padding:6px 10px;border-radius:8px;font-weight:600}
+.cb-dd button.on{background:#e8f0fe;color:#1a56b0}
+.cb-sec{display:flex;align-items:center;gap:8px;background:#f5f5f5;border-bottom:1px solid #ddd;padding:6px 14px;flex-wrap:wrap}
+.cb-sec .sn{background:#1a56b0;color:#fff;border-radius:6px;padding:5px 14px;font-weight:700;font-size:14px}
+.cb-sec .mk{margin-left:auto;font-size:13px;color:#444}
+.cb-main{flex:1;display:flex;min-height:0;position:relative}
+.cb-q{flex:1;display:flex;flex-direction:column;min-width:0}
+.cb-qh{display:flex;align-items:center;gap:8px;border-bottom:1px solid #ddd;padding:8px 14px;font-weight:800}
+.cb-qh .sc{margin-left:auto;display:flex;gap:6px}
+.cb-qh .sc button,.cb-tg{background:#555;color:#fff;min-height:34px;min-width:34px;padding:0 8px;border-radius:50%;font-size:15px}
+.cb-body{flex:1;overflow:auto;padding:14px 18px 24px}
+.cb-body .qh{font-size:17px}.cb-body .op{border:1px solid #ddd;border-radius:8px}
+.cb-body .op:has(input:checked){border-color:#1a56b0;background:#e8f0fe}.cb-body .op:has(input:checked) .k{background:#1a56b0;border-color:#1a56b0}
+.cb-act{border-top:1px solid #ddd;background:#fafafa;padding:8px 14px;display:flex;flex-direction:column;gap:8px}
+.cb-act .r{display:flex;gap:8px;flex-wrap:wrap}
+.cb-act button{border-radius:6px;min-height:42px;padding:6px 14px;font-size:14px;text-transform:uppercase;letter-spacing:.2px}
+.b-sn{background:#2e9e44}.b-cl{background:#fff;color:#222;border:1px solid #bbb!important}.b-sm{background:#f0932b}.b-mr{background:#1a56b0}
+.b-nv{background:#fff;color:#222;border:1px solid #bbb!important}.b-sb{background:#2e9e44;margin-left:auto}
+.cb-pal{width:300px;flex:none;border-left:1px solid #ddd;background:#fff;display:flex;flex-direction:column;min-height:0;transition:margin .2s}
+.cb-pal.off{margin-right:-300px}
+.cb-tg{position:absolute;top:50%;transform:translateY(-50%);right:300px;border-radius:6px 0 0 6px;z-index:3;transition:right .2s;min-height:54px}
+.cb-pal.off+.cb-tg,.cb-tg.off{right:0}
+.cb-lg{display:grid;grid-template-columns:1fr 1fr;gap:8px 10px;padding:10px;border-bottom:1px solid #ddd;font-size:12.5px;line-height:1.2;align-items:center}
+.cb-lg div{display:flex;align-items:center;gap:6px}.cb-lg div.w{grid-column:1/-1}
+.cb-pal h4{margin:0;padding:8px 10px;background:#1a56b0;color:#fff;font-size:14px}
+.cb-grid{flex:1;overflow:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:10px;align-content:start}
+.qs{position:relative;display:grid;place-items:center;width:40px;height:36px;font:700 14px Mukta,sans-serif;color:#222;background:#eee;border:1px solid #bbb;border-radius:4px;padding:0;min-height:0;flex:none}
+.qs.nv{background:#eee}
+.qs.na{background:#e53935;color:#fff;border-color:#e53935;border-radius:10px 10px 0 0;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%)}
+.qs.an{background:#2e9e44;color:#fff;border-color:#2e9e44;clip-path:polygon(0 28%,50% 0,100% 28%,100% 100%,0 100%)}
+.qs.mr{background:#6a1b9a;color:#fff;border-color:#6a1b9a;border-radius:50%;width:36px}
+.qs.am{background:#6a1b9a;color:#fff;border-color:#6a1b9a;border-radius:50%;width:36px}
+.qs.am:after{content:"";position:absolute;right:-3px;bottom:-2px;width:12px;height:12px;border-radius:50%;background:#2e9e44;border:2px solid #fff}
+.cb-grid .qs.cur{box-shadow:0 0 0 3px #f4b400;transform:scale(1.15)}
+.ins{background:var(--card);color:var(--ink)}.ins ol{padding-left:22px}.ins li{margin-bottom:7px}.ins .leg{display:grid;gap:8px;margin:8px 0 10px}.ins .leg div{display:flex;gap:10px;align-items:center}
+.ins .dc{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border-radius:12px;padding:12px;margin:14px 0;font-size:14.5px}.ins .dc input{width:22px;height:22px;flex:none;margin-top:2px}
+.ins select{font:16px Mukta,sans-serif;padding:8px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px}
+.sm-t{width:100%;border-collapse:collapse;margin:8px 0;font-size:14px}.sm-t td{border:1px solid var(--line);padding:6px 10px}.sm-t td:last-child{text-align:right;font-weight:800}
+@media(max-width:820px){.cb-pal{position:absolute;right:0;top:0;bottom:0;z-index:4;box-shadow:-6px 0 18px rgba(0,0,0,.2)}.cb-tg{right:300px}.cb-hd .tt small{display:none}.cb-pf>button span.nm{display:none}.cb-act button{padding:6px 10px;font-size:12.5px;flex:1 1 auto}.b-sb{margin-left:0}}
 </style>
 </head>
 <body>
@@ -185,13 +236,20 @@ input{-webkit-user-select:text;user-select:text}
 
 <!-- EXAM -->
 <div class="view" id="v-exam">
-<div class="bar"><div class="wrap"><div class="tt" id="e-title"></div><div class="tm" id="e-time">00:00</div><button id="e-sub">सबमिट · Submit</button></div><div class="prog"><div id="e-prog"></div></div></div>
-<main class="wrap exam">
-<div><div class="qcard" id="e-q"></div>
-<div class="nav"><button class="alt" id="e-prev">← पिछला</button><button id="e-next">अगला →</button></div></div>
-<aside class="pal"><h3 id="e-cnt"></h3><div class="pg" id="e-pal"></div>
-<div class="lg"><span><i style="background:var(--ok)"></i>उत्तर दिया</span><span><i style="background:var(--soft);outline:1px solid var(--line)"></i>बाकी</span></div></aside>
-</main>
+<header class="cb-hd"><svg class="lg1" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#6e1423"/><circle cx="20" cy="20" r="12" fill="#fff6ec" stroke="#f4b400" stroke-width="1.5"/><path d="M20 11l2 7-2 12-2-12z" fill="#6e1423"/></svg>
+<div class="tt" id="e-title"></div>
+<div class="rt"><div class="cb-tm" id="e-tmw"><small>Time Left · शेष समय</small><b id="e-time">00:00:00</b></div>
+<div class="cb-pf"><button id="e-pfb" aria-haspopup="true" aria-expanded="false"><span class="av" id="e-av">A</span><span class="nm" id="e-nm"></span></button>
+<div class="cb-dd" id="e-dd"><p>भाषा चुनें · Select language</p><button data-l="hi">हिन्दी</button><button data-l="en">English</button><button data-l="both">हिन्दी + English</button></div></div></div></header>
+<div class="cb-sec"><span class="sn" id="e-secn">Sushruta Samhita</span><span class="mk" id="e-mk"></span></div>
+<div class="cb-main">
+<section class="cb-q"><div class="cb-qh"><span id="e-qno">Question 1</span><span class="sc"><button id="e-dn" title="नीचे जाएँ · Go to bottom" aria-label="Go to bottom">↓</button><button id="e-up" title="ऊपर जाएँ · Go to top" aria-label="Go to top">↑</button></span></div>
+<div class="cb-body" id="e-body"><div id="e-q"></div></div>
+<div class="cb-act"><div class="r"><button class="b-sn" id="b-sn">Save &amp; Next</button><button class="b-cl" id="b-cl">Clear</button><button class="b-sm" id="b-sm">Save &amp; Mark for Review</button><button class="b-mr" id="b-mr">Mark for Review &amp; Next</button></div>
+<div class="r"><button class="b-nv" id="e-prev">&lt;&lt; Back</button><button class="b-nv" id="e-next">Next &gt;&gt;</button><button class="b-sb" id="e-sub">Submit</button></div></div></section>
+<aside class="cb-pal" id="e-pals"><div class="cb-lg" id="e-lg"></div><h4>Sushruta Samhita</h4><div class="cb-grid" id="e-pal"></div></aside>
+<button class="cb-tg" id="e-tg" aria-label="प्रश्न पैलेट छुपाएँ / दिखाएँ">&gt;</button>
+</div>
 </div>
 
 <!-- RESULT -->
@@ -235,7 +293,7 @@ const mmss=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart
 
 $('sth').innerHTML=S.map((s,k)=>`<details class="st" id="d-${s.id}"><summary><span class="num" style="background:${s.c}">${DN[k]}</span><div><h3>${s.hi}</h3><small>${s.en} · ${s.ch} अध्याय · ${s.r.length} टेस्ट</small></div></summary><div class="tl">${s.r.map((r,i)=>{const id=s.id+'-'+(i+1),lv=LIVE.includes(id);return `<a class="${lv?'live':'soon'}" href="#${id}"><div><b>Minor Test ${i+1}</b><span>अध्याय ${r[0]}–${r[1]} · Chapters ${r[0]}–${r[1]}</span></div><i>${lv?'शुरू करें':'जल्द आ रहा'}</i></a>`}).join('')}</div></details>`).join('');
 
-function show(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));scrollTo(0,0)}
+function show(v){document.body.classList.toggle('cbt',v==='exam');document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));scrollTo(0,0)}
 const cache={};
 async function load(id){if(cache[id])return cache[id];const r=await fetch('tests/'+id+'.json');if(!r.ok)throw 0;return cache[id]=await r.json()}
 
@@ -255,40 +313,87 @@ async function start(id){
  <label class="f" for="mb">Mobile number · मोबाइल नंबर</label><input class="t" id="mb" required type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel" value="${esc(prof.mobile||'')}">
  <p class="note">Your name will appear on the leaderboard. Your mobile number is kept private and is never shown. Time is recorded; on equal scores, the faster attempt ranks higher.</p>
  <button type="submit">Start test · टेस्ट शुरू करें</button></form>`;
- $('sf').onsubmit=e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,mobile:$('mb').value.trim()};store.set('sm-prof',me);mode=done?'practice':'ranked';begin(id)};
+ $('sf').onsubmit=e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,mobile:$('mb').value.trim()};store.set('sm-prof',me);mode=done?'practice':'ranked';ins(id)};
+}
+let lang=store.get('sm-lang','both'),vis=[],mark=[],sel=null,left=0;
+function dur(){return Math.round(QS.length*1.5)*60}
+const SYM={nv:'You have not visited the question yet · प्रश्न नहीं देखा',na:'You have not answered the question · उत्तर नहीं दिया',an:'You have answered the question · उत्तर दिया',mr:'Not answered, marked for review · उत्तर नहीं, समीक्षा हेतु चिह्नित',am:'Answered and marked for review (will be evaluated) · उत्तर दिया और समीक्षा हेतु चिह्नित (मूल्यांकन होगा)'};
+function ins(id){
+ const n=T.questions.length,m=Math.round(n*1.5);
+ $('s-body').innerHTML=`<div class="ins"><h3>Please read the instructions carefully · कृपया निर्देश ध्यान से पढ़ें</h3>
+ <p><b>General Instructions:</b> Total duration of this test is <b>${m} min</b> for ${n} questions. +${T.marks} for correct, −${T.neg} for wrong, 0 for not answered.</p>
+ <ol><li>The countdown timer in the top right corner shows the time left. When it reaches zero, the test ends and is submitted by itself.</li>
+ <li>The Question Palette on the right shows the status of each question:<div class="leg">${Object.keys(SYM).map(k=>`<div><span class="qs ${k}">1</span>${SYM[k]}</div>`).join('')}</div></li>
+ <li>Click the "&gt;" arrow to the left of the palette to collapse it; click "&lt;" to show it again.</li>
+ <li>Click your profile icon (top right) to change the language: हिन्दी, English or both.</li>
+ <li>Use ↓ and ↑ to go to the bottom or top of the question without scrolling.</li>
+ <li>Clicking a question number in the palette takes you there but does <b>NOT</b> save your answer to the current question.</li>
+ <li><b>Save &amp; Next</b> saves the answer and moves on. <b>Mark for Review &amp; Next</b> saves the answer (if any), marks it for review and moves on. Click the chosen option again or <b>Clear</b> to deselect.</li>
+ <li>To save your answer, you MUST click <b>Save &amp; Next</b> (or a Mark for Review button).</li></ol>
+ <label class="f" for="ilang">Choose your default language · अपनी भाषा चुनें</label>
+ <select id="ilang"><option value="both">हिन्दी + English</option><option value="hi">हिन्दी</option><option value="en">English</option></select>
+ <label class="dc"><input type="checkbox" id="iok"><span>I have read and understood the instructions. I agree that the test is to be taken honestly, without any outside help. · मैंने निर्देश पढ़ और समझ लिए हैं।</span></label>
+ <button id="igo" disabled>I am ready to begin · टेस्ट शुरू करें</button></div>`;
+ $('ilang').value=lang;$('iok').onchange=e=>$('igo').disabled=!e.target.checked;
+ $('igo').onclick=()=>{lang=$('ilang').value;store.set('sm-lang',lang);begin(id)};scrollTo(0,0);
 }
 function begin(id){
  QS=T.questions.slice();for(let i=QS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[QS[i],QS[j]]=[QS[j],QS[i]]}
- ans=Array(QS.length).fill(null);cur=0;t0=Date.now();
- $('e-title').textContent=`${T.sthana} · Minor Test ${T.test}`;
- clearInterval(tick);tick=setInterval(()=>$('e-time').textContent=mmss(Math.floor((Date.now()-t0)/1000)),1000);$('e-time').textContent='00:00';
- show('exam');draw();
+ ans=Array(QS.length).fill(null);vis=Array(QS.length).fill(false);mark=Array(QS.length).fill(false);cur=0;t0=Date.now();
+ $('e-title').innerHTML=`${esc(T.sthana)} · Minor Test ${T.test}<small>Sushrut Samhita Minor Test 2027 · Ayurveda Library</small>`;
+ $('e-nm').textContent=me.name;$('e-av').textContent=(me.name.trim()[0]||'A').toUpperCase();
+ $('e-secn').textContent=`${T.en} · अध्याय ${T.chapters[0]}–${T.chapters[1]}`;$('e-mk').textContent=`Marks: +${T.marks} / −${T.neg}`;
+ const D=dur();clearInterval(tick);const up=()=>{left=Math.max(0,D-Math.floor((Date.now()-t0)/1000));const h=Math.floor(left/3600);$('e-time').textContent=String(h).padStart(2,'0')+':'+mmss(left%3600);$('e-tmw').classList.toggle('low',left<300);if(left<=0){clearInterval(tick);$('mod').classList.remove('on');finish()}};
+ up();tick=setInterval(up,1000);
+ document.body.classList.add('cbt');show('exam');go(0);
 }
-function body(q,i,name){
- let h=`<div class="qtop"><span class="qno">प्रश्न ${i+1} / ${QS.length}</span></div><p class="qh">${q.q}</p><p class="qe">${q.e}</p>`;
- if(q.t==='stmt')h+=`<ol class="sts">${q.s.map((s,k)=>`<li>${s}<small>${q.se[k]}</small></li>`).join('')}</ol>`;
- if(q.t==='match')h+=`<table class="mt"><tr><th>सूची I · List I</th><th>सूची II · List II</th></tr>${q.A.map((a,k)=>`<tr><td>${L(97+k)}. ${a}<small>${q.Ae[k]}</small></td><td>${k+1}. ${q.B[k]}<small>${q.Be[k]}</small></td></tr>`).join('')}</table>`;
- if(q.t==='ar')h+=`<div class="ar"><p><b>कथन (A):</b> ${q.A}<small>${q.Ae}</small></p><p><b>कारण (R):</b> ${q.R}<small>${q.Re}</small></p></div>`;
- return h;
+function tx(h,e){return lang==='hi'?h:lang==='en'?e:h+(e&&e!==h?`<small>${e}</small>`:'')}
+function body(q,i,lg){
+ const keep=lang;if(lg)lang=lg;
+ let h=`<p class="qh">${lang==='en'?q.e:q.q}</p>${lang==='both'?`<p class="qe">${q.e}</p>`:''}`;
+ if(lg)h=`<div class="qtop"><span class="qno">प्रश्न ${i+1} / ${QS.length}</span></div>`+h;
+ if(q.t==='stmt')h+=`<ol class="sts">${q.s.map((s,k)=>`<li>${tx(s,q.se[k])}</li>`).join('')}</ol>`;
+ if(q.t==='match')h+=`<table class="mt"><tr><th>${tx('सूची I','List I')}</th><th>${tx('सूची II','List II')}</th></tr>${q.A.map((a,k)=>`<tr><td>${L(97+k)}. ${tx(a,q.Ae[k])}</td><td>${k+1}. ${tx(q.B[k],q.Be[k])}</td></tr>`).join('')}</table>`;
+ if(q.t==='ar')h+=`<div class="ar"><p><b>${tx('कथन','Assertion')} (A):</b> ${tx(q.A,q.Ae)}</p><p><b>${tx('कारण','Reason')} (R):</b> ${tx(q.R,q.Re)}</p></div>`;
+ lang=keep;return h;
 }
+function st(k){return ans[k]!==null?(mark[k]?'am':'an'):mark[k]?'mr':vis[k]?'na':'nv'}
+function go(k){cur=k;vis[k]=true;sel=ans[k];draw();$('e-body').scrollTop=0}
 function draw(){
- const q=QS[cur];
- $('e-q').innerHTML=body(q,cur)+q.o.map((o,j)=>`<label class="op"><input type="radio" name="o" value="${j}" ${ans[cur]===j?'checked':''}><span class="k">${L(65+j)}</span><span>${o[0]}${o[1]!==o[0]?`<small>${o[1]}</small>`:''}</span></label>`).join('');
- $('e-prev').disabled=cur===0;$('e-next').textContent=cur===QS.length-1?'सबमिट करें →':'अगला →';
- const n=ans.filter(x=>x!==null).length;$('e-cnt').textContent=`उत्तर दिए: ${n} / ${QS.length}`;$('e-prog').style.width=n/QS.length*100+'%';
- $('e-pal').innerHTML=ans.map((a,k)=>`<button class="${a!==null?'a':''} ${k===cur?'c':''}" data-k="${k}" aria-label="प्रश्न ${k+1}">${k+1}</button>`).join('');
+ const q=QS[cur];$('e-qno').textContent=`Question No. ${cur+1}`;
+ $('e-q').innerHTML=body(q,cur)+q.o.map((o,j)=>`<label class="op"><input type="radio" name="o" value="${j}" ${sel===j?'checked':''}><span class="k">${L(65+j)}</span><span>${tx(o[0],o[1])}</span></label>`).join('');
+ $('e-prev').disabled=cur===0;$('e-next').disabled=cur===QS.length-1;
+ const c={nv:0,na:0,an:0,mr:0,am:0};QS.forEach((_,k)=>c[st(k)]++);
+ $('e-lg').innerHTML=['an','na','nv','mr','am'].map(k=>`<div class="${k==='am'?'w':''}"><span class="qs ${k}">${c[k]}</span>${{an:'Answered',na:'Not Answered',nv:'Not Visited',mr:'Marked for Review',am:'Answered & Marked for Review (will be considered for evaluation)'}[k]}</div>`).join('');
+ $('e-pal').innerHTML=QS.map((_,k)=>`<button class="qs ${st(k)} ${k===cur?'cur':''}" data-k="${k}" aria-label="Question ${k+1}">${k+1}</button>`).join('');
+ document.querySelectorAll('#e-dd button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
 }
-$('e-q').addEventListener('change',e=>{if(e.target.name==='o'){ans[cur]=+e.target.value;draw()}});
-$('e-pal').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.k;draw();$('e-q').scrollIntoView({block:'nearest'})}});
-$('e-prev').onclick=()=>{if(cur>0){cur--;draw()}};
-$('e-next').onclick=()=>{if(cur<QS.length-1){cur++;draw();scrollTo(0,0)}else ask()};
+$('e-q').addEventListener('click',e=>{const i=e.target.closest('input[name=o]');if(!i)return;const v=+i.value;if(sel===v){i.checked=false;sel=null}else sel=v});
+$('e-pal').addEventListener('click',e=>{const b=e.target.closest('button');if(b){go(+b.dataset.k);if(innerWidth<=820)pal(false)}});
+const nxt=()=>{if(cur<QS.length-1)go(cur+1);else draw()};
+$('b-sn').onclick=()=>{ans[cur]=sel;nxt()};
+$('b-sm').onclick=()=>{ans[cur]=sel;mark[cur]=true;nxt()};
+$('b-mr').onclick=()=>{ans[cur]=sel;mark[cur]=true;nxt()};
+$('b-cl').onclick=()=>{sel=null;ans[cur]=null;draw()};
+$('e-prev').onclick=()=>{if(cur>0)go(cur-1)};
+$('e-next').onclick=()=>{if(cur<QS.length-1)go(cur+1)};
+$('e-up').onclick=()=>$('e-body').scrollTo({top:0,behavior:'smooth'});
+$('e-dn').onclick=()=>$('e-body').scrollTo({top:$('e-body').scrollHeight,behavior:'smooth'});
+function pal(on){$('e-pals').classList.toggle('off',!on);$('e-tg').classList.toggle('off',!on);$('e-tg').textContent=on?'>':'<'}
+$('e-tg').onclick=()=>pal($('e-pals').classList.contains('off'));
+$('e-pfb').onclick=e=>{e.stopPropagation();const d=$('e-dd');d.classList.toggle('on');$('e-pfb').setAttribute('aria-expanded',d.classList.contains('on'))};
+$('e-dd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lang=b.dataset.l;store.set('sm-lang',lang);$('e-dd').classList.remove('on');draw()});
+document.addEventListener('click',e=>{if(!e.target.closest('.cb-pf'))$('e-dd').classList.remove('on')});
+if(innerWidth<=820)pal(false);
 $('e-sub').onclick=ask;
-function ask(){const left=ans.filter(x=>x===null).length;$('mod-t').textContent=left?`अभी ${left} प्रश्न बाकी हैं। फिर भी सबमिट करें?`:'सभी प्रश्नों के उत्तर दे दिए गए हैं।';$('mod').classList.add('on');$('mod-y').focus()}
+function ask(){const c={nv:0,na:0,an:0,mr:0,am:0};QS.forEach((_,k)=>c[st(k)]++);
+ $('mod-t').innerHTML=`<table class="sm-t"><tr><td>Total questions</td><td>${QS.length}</td></tr><tr><td>Answered · उत्तर दिए</td><td>${c.an}</td></tr><tr><td>Answered &amp; marked for review</td><td>${c.am}</td></tr><tr><td>Not answered · उत्तर नहीं</td><td>${c.na}</td></tr><tr><td>Marked for review (no answer)</td><td>${c.mr}</td></tr><tr><td>Not visited · नहीं देखे</td><td>${c.nv}</td></tr></table>Only saved answers are evaluated. Submit now? · सबमिट करें?`;
+ $('mod').classList.add('on');$('mod-y').focus()}
 $('mod-n').onclick=()=>$('mod').classList.remove('on');
 $('mod-y').onclick=()=>{$('mod').classList.remove('on');finish()};
 
 async function finish(){
- clearInterval(tick);const sec=Math.floor((Date.now()-t0)/1000),qs=QS;
+ clearInterval(tick);document.body.classList.remove('cbt');const sec=Math.floor((Date.now()-t0)/1000),qs=QS;
  const ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
  const pct=Math.max(0,Math.round(score/(total*T.marks)*100)),uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
  const res={id:uid,test:T.id,name:me.name,mobile:me.mobile,score,total:total*T.marks,sec,at:Date.now()};
@@ -318,7 +423,7 @@ async function board(res){
 function rv(f){
  const qs=QS;
  $('r-list').innerHTML=qs.map((q,i)=>{const a=ans[i],st=a===null?'sk':a===q.a?'ok':'no';if(f!=='all'&&f!==st)return'';
-  return `<div class="rv">${body(q,i)}${q.o.map((o,j)=>`<div class="op ${j===q.a?'right':j===a?'wrong':''}"><span class="k">${L(65+j)}</span><span>${o[0]}${o[1]!==o[0]?`<small>${o[1]}</small>`:''}</span></div>`).join('')}
+  return `<div class="rv">${body(q,i,'both')}${q.o.map((o,j)=>`<div class="op ${j===q.a?'right':j===a?'wrong':''}"><span class="k">${L(65+j)}</span><span>${o[0]}${o[1]!==o[0]?`<small>${o[1]}</small>`:''}</span></div>`).join('')}
   <div class="st2 ${st}">${st==='ok'?'✓ सही उत्तर · Correct':st==='no'?`✗ आपका उत्तर ${L(65+a)} गलत · सही उत्तर ${L(65+q.a)}`:`— छोड़ा गया · सही उत्तर ${L(65+q.a)}`}</div>
   <div class="ex"><span class="lb2">व्याख्या (हिंदी)</span><p>${q.xh}</p><span class="lb2">Explanation (English)</span><p>${q.xe}</p><span class="ref">संदर्भ · Reference: ${q.r}</span></div></div>`}).join('')||'<p class="note">इस श्रेणी में कोई प्रश्न नहीं।</p>';
 }
