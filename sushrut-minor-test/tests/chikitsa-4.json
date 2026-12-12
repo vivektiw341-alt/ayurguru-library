@@ -1,0 +1,1654 @@
+{
+"id": "chikitsa-4",
+"sthana": "चिकित्सा स्थान",
+"en": "Chikitsa Sthana",
+"test": 4,
+"chapters": [
+25,
+32
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "कर्णपाली के रोग कितने बताए गए हैं?",
+"e": "How many diseases of the ear lobe are described?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"3",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+]
+],
+"a": 3,
+"xh": "परिपोट, उत्पात, उन्मन्थ, दुःखवर्धन और परिलेही: 5।",
+"xe": "Paripota, utpata, unmantha, duhkhavardhana, parilehi: 5.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "भारी आभूषण या ताड़न से पाली में श्याव, दाह-पाकयुक्त शोफ कौन-सा रोग है?",
+"e": "A dusky, burning, suppurating lobe swelling from heavy ornaments is?",
+"o": [
+[
+"उत्पात",
+"Utpata"
+],
+[
+"उन्मन्थक",
+"Unmanthaka"
+],
+[
+"परिलेही",
+"Parilehi"
+],
+[
+"परिपोटक",
+"Paripotaka"
+]
+],
+"a": 0,
+"xh": "भारी आभूषण, ताड़न, घर्षण से उत्पात होता है।",
+"xe": "Utpata follows heavy ornaments or trauma.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "शष्कुली सहित पाली को चाटने वाला कफ-रक्त-कृमिज रोग कौन-सा है?",
+"e": "Which kapha-rakta-krimi disease 'licks away' the lobe and pinna?",
+"o": [
+[
+"परिलेही",
+"Parilehi"
+],
+[
+"उत्पात",
+"Utpata"
+],
+[
+"दुःखवर्धन",
+"Duhkhavardhana"
+],
+[
+"परिपोटक",
+"Paripotaka"
+]
+],
+"a": 0,
+"xh": "परिलेही फैलता हुआ शष्कुली सहित पाली को चाट लेता है।",
+"xe": "Parilehi spreads and eats away the lobe and pinna.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "कर्णपाली का कृष्ण-अरुण, स्तब्ध, फटने वाला वातज शोफ क्या कहलाता है?",
+"e": "A dark-red, stiff, cracking vataja lobe swelling is called?",
+"o": [
+[
+"परिपोटक",
+"Paripotaka"
+],
+[
+"उन्मन्थक",
+"Unmanthaka"
+],
+[
+"परिलेही",
+"Parilehi"
+],
+[
+"उत्पात",
+"Utpata"
+]
+],
+"a": 0,
+"xh": "वातज परिपोटक कृष्ण-अरुण और स्तब्ध होता है।",
+"xe": "Paripotaka is vataja, dark-red and stiff.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "'वाजीकरण' नाम का अर्थ क्या है?",
+"e": "What does the name 'vajikarana' signify?",
+"o": [
+[
+"बुद्धि बढ़ाना",
+"Increasing intellect"
+],
+[
+"आयु बढ़ाना",
+"Prolonging life"
+],
+[
+"घोड़े के समान वेगवान बनाना",
+"Making one vigorous like a horse"
+],
+[
+"रोग नाश",
+"Curing disease"
+]
+],
+"a": 2,
+"xh": "जिससे घोड़े के समान वेगवान होकर स्त्रियों को तृप्त करे, वह वाजीकरण।",
+"xe": "That which makes one vigorous like a horse.",
+"r": "सु.चि. 26 (क्षीणबलीयवाजीकरण)"
+},
+{
+"t": "one",
+"q": "स्वस्थ वाजीकरण सेवी के लिए व्यवाय पर क्या कहा गया है?",
+"e": "What is said about coitus for a healthy person on vajikarana?",
+"o": [
+[
+"सब ऋतुओं में प्रतिदिन निषिद्ध नहीं",
+"Daily, in all seasons, not forbidden"
+],
+[
+"केवल हेमन्त में",
+"Only in winter"
+],
+[
+"सर्वथा निषिद्ध",
+"Totally forbidden"
+],
+[
+"मास में एक बार",
+"Once a month"
+]
+],
+"a": 0,
+"xh": "स्वस्थ, उत्कृष्ट आयु वाले वाजीकरण सेवी के लिए प्रतिदिन व्यवाय निषिद्ध नहीं।",
+"xe": "For such a person daily coitus is not forbidden.",
+"r": "सु.चि. 26 (क्षीणबलीयवाजीकरण)"
+},
+{
+"t": "one",
+"q": "रसायन प्रयोग किस वय में करना चाहिए?",
+"e": "At what age should rasayana be used?",
+"o": [
+[
+"केवल वृद्धावस्था",
+"Only old age"
+],
+[
+"केवल बाल्यावस्था",
+"Only childhood"
+],
+[
+"पूर्व या मध्य वय",
+"Early or middle age"
+],
+[
+"किसी भी वय में बिना शोधन",
+"Any age without cleansing"
+]
+],
+"a": 2,
+"xh": "पूर्व या मध्य वय में स्नेहन-शोधन के बाद।",
+"xe": "In early or middle age after cleansing.",
+"r": "सु.चि. 27 (सर्वोपघातशमनीयरसायन)"
+},
+{
+"t": "one",
+"q": "अशुद्ध शरीर में रसायन की उपमा किससे दी गई है?",
+"e": "Rasayana in an unclean body is compared to what?",
+"o": [
+[
+"जलते घर पर जल",
+"Water on a burning house"
+],
+[
+"मैले वस्त्र पर रङ्ग",
+"Dye on a dirty cloth"
+],
+[
+"बीज बिना खेत",
+"A field without seed"
+],
+[
+"तैल बिना दीप",
+"A lamp without oil"
+]
+],
+"a": 1,
+"xh": "जैसे मैले वस्त्र पर रङ्ग नहीं चढ़ता।",
+"xe": "Like dye on a soiled cloth.",
+"r": "सु.चि. 27 (सर्वोपघातशमनीयरसायन)"
+},
+{
+"t": "one",
+"q": "मेधा-आयु हेतु किसके फल का गुड़ के साथ प्रयोग बताया गया है?",
+"e": "Fruits of which plant with jaggery are used for intellect and life?",
+"o": [
+[
+"आमलकी",
+"Amalaki"
+],
+[
+"हरीतकी",
+"Haritaki"
+],
+[
+"भल्लातक",
+"Bhallataka"
+],
+[
+"श्वेत अवल्गुज",
+"White avalguja"
+]
+],
+"a": 3,
+"xh": "श्वेत अवल्गुज फल चूर्ण गुड़ में मिलाकर स्नेहकुम्भ में सात रात रखते हैं।",
+"xe": "White avalguja powder with jaggery, kept seven nights.",
+"r": "सु.चि. 28 (मेधायुष्कामीयरसायन)"
+},
+{
+"t": "one",
+"q": "सोम कितने प्रकार का कहा गया है?",
+"e": "Soma is said to be of how many kinds?",
+"o": [
+[
+"18",
+"18"
+],
+[
+"15",
+"15"
+],
+[
+"12",
+"12"
+],
+[
+"24",
+"24"
+]
+],
+"a": 3,
+"xh": "सोम एक है, पर स्थान, नाम, आकृति, वीर्य भेद से 24 प्रकार।",
+"xe": "One soma, 24 kinds by place, name, form and potency.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "one",
+"q": "सब सोमों के कितने पत्र होते हैं?",
+"e": "How many leaves does every soma have?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"5",
+"5"
+],
+[
+"24",
+"24"
+],
+[
+"15",
+"15"
+]
+],
+"a": 3,
+"xh": "सब सोमों के 15 पत्र, शुक्ल पक्ष में उगते, कृष्ण पक्ष में गिरते।",
+"xe": "15 leaves, growing in the bright and falling in the dark fortnight.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "one",
+"q": "सोम सेवन से कितने वर्ष तक नवीन शरीर धारण करने का फल बताया गया है?",
+"e": "Soma is said to give a new body for how many years?",
+"o": [
+[
+"दस हजार",
+"Ten thousand"
+],
+[
+"पाँच सौ",
+"Five hundred"
+],
+[
+"सौ",
+"Hundred"
+],
+[
+"एक हजार",
+"One thousand"
+]
+],
+"a": 0,
+"xh": "औषधिपति सोम का प्रयोग कर दस हजार वर्ष नवीन शरीर।",
+"xe": "Ten thousand years with a new body.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "one",
+"q": "सोम सेवन काल में रोगी को किससे बचना है?",
+"e": "During soma therapy, what must the person avoid?",
+"o": [
+[
+"खड़ा होना",
+"Standing"
+],
+[
+"लेटना",
+"Lying down"
+],
+[
+"बैठना",
+"Sitting"
+],
+[
+"चलना",
+"Walking"
+]
+],
+"a": 1,
+"xh": "बैठे, खड़ा हो, चले, पर किसी प्रकार न लेटे।",
+"xe": "Sit, stand or walk, but never lie down.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "one",
+"q": "श्रेष्ठ सोम 'चन्द्रमा' किस नदी में काष्ठ के समान तैरता है?",
+"e": "In which river does the best soma 'Chandrama' float like wood?",
+"o": [
+[
+"नर्मदा",
+"Narmada"
+],
+[
+"गङ्गा",
+"Ganga"
+],
+[
+"सिन्धु",
+"Sindhu"
+],
+[
+"यमुना",
+"Yamuna"
+]
+],
+"a": 2,
+"xh": "सिन्धु में श्रेष्ठ सोम चन्द्रमा काष्ठ के समान तैरता है।",
+"xe": "In the Sindhu, Chandrama floats like wood.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "one",
+"q": "कितने प्रकार के पुरुषों को रसायन प्रयोग नहीं करना चाहिए?",
+"e": "How many kinds of people should not use rasayana?",
+"o": [
+[
+"9",
+"9"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+]
+],
+"a": 3,
+"xh": "अनात्मवान, आलसी, दरिद्र, प्रमादी, व्यसनी, पापकर्मी, भेषज अपमानी: 7।",
+"xe": "Seven kinds, from the undisciplined to those who scorn medicine.",
+"r": "सु.चि. 30 (निवृत्तसन्तापीयरसायन)"
+},
+{
+"t": "one",
+"q": "पाँच पत्र वाली, सर्प के समान, कपिल चित्र मण्डलों वाली दिव्य औषधि कौन-सी है?",
+"e": "Which divine herb is snake-like, five-leaved with tawny spots?",
+"o": [
+[
+"श्वेतकापोती",
+"Shvetakapoti"
+],
+[
+"अजगरी",
+"Ajagari"
+],
+[
+"वाराही",
+"Varahi"
+],
+[
+"गोनसी",
+"Gonasi"
+]
+],
+"a": 1,
+"xh": "पाँच पत्र, पाँच अरत्नि प्रमाण, सर्प समान: अजगरी।",
+"xe": "Ajagari is five-leaved and snake-like.",
+"r": "सु.चि. 30 (निवृत्तसन्तापीयरसायन)"
+},
+{
+"t": "one",
+"q": "दिव्य औषधियाँ और सोम कहाँ खोजने को कहा गया है?",
+"e": "Where are the divine herbs and soma said to be sought?",
+"o": [
+[
+"अर्बुद पर्वत",
+"Mount Arbuda"
+],
+[
+"मलय",
+"Malaya"
+],
+[
+"कैलाश",
+"Kailash"
+],
+[
+"विन्ध्य",
+"Vindhya"
+]
+],
+"a": 0,
+"xh": "सब औषधियाँ और सोम अर्बुद पर्वत पर खोजें।",
+"xe": "Seek them on Mount Arbuda.",
+"r": "सु.चि. 30 (निवृत्तसन्तापीयरसायन)"
+},
+{
+"t": "one",
+"q": "जङ्गम स्नेहों में प्रधान कौन-सा है?",
+"e": "Which is the chief among animal fats?",
+"o": [
+[
+"वसा",
+"Vasa"
+],
+[
+"गो घृत",
+"Cow ghee"
+],
+[
+"मज्जा",
+"Majja"
+],
+[
+"महिष घृत",
+"Buffalo ghee"
+]
+],
+"a": 1,
+"xh": "जङ्गम में गो घृत प्रधान।",
+"xe": "Cow ghee is chief among animal fats.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "स्नेहपाक कितने प्रकार का है?",
+"e": "How many grades of sneha paka are there?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"2",
+"2"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+]
+],
+"a": 2,
+"xh": "मृदु, मध्यम और खर: तीन स्नेहपाक।",
+"xe": "Mild, medium and hard: three.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "शीत काल में स्नेहपान कब करना चाहिए?",
+"e": "When should sneha be drunk in the cold season?",
+"o": [
+[
+"दिन में",
+"By day"
+],
+[
+"रात में",
+"At night"
+],
+[
+"सायं",
+"Evening"
+],
+[
+"अर्धरात्रि",
+"Midnight"
+]
+],
+"a": 0,
+"xh": "शीत काल में दिन में, उष्ण काल में रात में।",
+"xe": "By day in cold, at night in hot season.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "स्नेहपान के बाद तृष्णा हो तो क्या पीना चाहिए?",
+"e": "If thirst occurs after drinking sneha, what should be drunk?",
+"o": [
+[
+"दूध",
+"Milk"
+],
+[
+"तक्र",
+"Buttermilk"
+],
+[
+"उष्ण जल",
+"Warm water"
+],
+[
+"शीत जल",
+"Cold water"
+]
+],
+"a": 2,
+"xh": "स्नेह पिए को तृष्णा हो तो उष्ण जल पिए।",
+"xe": "Drink warm water.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "केवल स्नेह (बिना मिलावट) पीने को क्या कहते हैं?",
+"e": "Drinking pure unmixed sneha is called?",
+"o": [
+[
+"विचारणा",
+"Vicharana"
+],
+[
+"सद्यःस्नेह",
+"Sadyasneha"
+],
+[
+"अनुवासन",
+"Anuvasana"
+],
+[
+"अच्छपान",
+"Acchapana"
+]
+],
+"a": 3,
+"xh": "अच्छ (केवल) स्नेह पीना अच्छपान है, जो पूजित है।",
+"xe": "Drinking pure fat is acchapana.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार स्वेद के कितने प्रकार हैं?",
+"e": "How many types of sveda does Sushruta describe?",
+"o": [
+[
+"2",
+"2"
+],
+[
+"4",
+"4"
+],
+[
+"8",
+"8"
+],
+[
+"13",
+"13"
+]
+],
+"a": 1,
+"xh": "ताप, ऊष्म, उपनाह और द्रव: 4।",
+"xe": "Tapa, ushma, upanaha and drava: 4.",
+"r": "सु.चि. 32 (स्वेदावचारणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "हस्तिशुण्डिका नाड़ी कितनी लम्बी होती है?",
+"e": "How long is the hastishundika tube?",
+"o": [
+[
+"बारह अङ्गुल",
+"Twelve fingers"
+],
+[
+"एक अरत्नि",
+"One aratni"
+],
+[
+"आधा व्याम",
+"Half a vyama"
+],
+[
+"एक व्याम",
+"One vyama"
+]
+],
+"a": 2,
+"xh": "आधा व्याम लम्बी, तीन मोड़ वाली, हाथी की सूँड़ समान।",
+"xe": "Half a vyama, three bends, like an elephant trunk.",
+"r": "सु.चि. 32 (स्वेदावचारणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "खदिर अङ्गारों से अङ्ग को बार-बार तपाना किस स्वेद में आता है?",
+"e": "Repeated heating with khadira embers falls under which sveda?",
+"o": [
+[
+"उपनाह स्वेद",
+"Upanaha sveda"
+],
+[
+"ताप स्वेद",
+"Tapa sveda"
+],
+[
+"द्रव स्वेद",
+"Drava sveda"
+],
+[
+"ऊष्म स्वेद",
+"Ushma sveda"
+]
+],
+"a": 1,
+"xh": "हाथ, कांस्य, बालू, वस्त्र या खदिर अङ्गारों से तपाना ताप स्वेद है।",
+"xe": "Direct heating is tapa sveda.",
+"r": "सु.चि. 32 (स्वेदावचारणीयचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कर्णपाली रोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about ear-lobe diseases are correct?",
+"s": [
+"उन्मन्थक कफ-वातज है",
+"परिलेही कफ-रक्त-कृमिज है",
+"दुःखवर्धन वातज है"
+],
+"se": [
+"Unmanthaka is kapha-vataja",
+"Parilehi is kapha-rakta-krimija",
+"Duhkhavardhana is vataja"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। दुःखवर्धन बढ़ाते समय त्वचा में शोफ-पाक से होता है; वातज परिपोटक है।",
+"xe": "Statements 1 and 2 are correct. Duhkhavardhana arises during stretching; paripotaka is vataja.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कर्णपाली रोगों के कारणों पर कौन-से कथन सही हैं?",
+"e": "Which are causes of ear-lobe diseases?",
+"s": [
+"अचानक बल से कर्ण बढ़ाना",
+"भारी आभूषण",
+"नियमित कर्णपूरण"
+],
+"se": [
+"Sudden forceful stretching",
+"Heavy ornaments",
+"Regular ear oiling"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कर्णपूरण हितकर है, कारण नहीं।",
+"xe": "Statements 1 and 2 are correct. Ear oiling is beneficial, not a cause.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "वाजीकरण पर कौन-से कथन सही हैं?",
+"e": "Which statements about vajikarana are correct?",
+"s": [
+"क्षीर-मांस गण और काकोल्यादि पूजित हैं",
+"मनोहर गीत, ताम्बूल आदि भी वाजीकर हैं",
+"वाजीकरण केवल वृद्धों के लिए है"
+],
+"se": [
+"Milk-meat groups and kakolyadi are praised",
+"Pleasant music, betel etc. are aphrodisiac",
+"It is only for the old"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। वाजीकरण स्वस्थ, उत्कृष्ट आयु वालों के लिए भी है।",
+"xe": "Statements 1 and 2 are correct. It is for healthy adults too.",
+"r": "सु.चि. 26 (क्षीणबलीयवाजीकरण)"
+},
+{
+"t": "stmt",
+"q": "रसायन विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about rasayana are correct?",
+"s": [
+"पहले स्नेहन-शोधन करें",
+"पूर्व या मध्य वय में प्रयोग",
+"अशुद्ध शरीर में भी पूर्ण फल"
+],
+"se": [
+"Oleation and cleansing first",
+"Use in early or middle age",
+"Full benefit even without cleansing"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अशुद्ध शरीर में रसायन शोभित नहीं होता।",
+"xe": "Statements 1 and 2 are correct. It does not work in an unclean body.",
+"r": "सु.चि. 27 (सर्वोपघातशमनीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "वाराही मूल रसायन पर कौन-से कथन सही हैं?",
+"e": "Which statements about the varahi root rasayana are correct?",
+"s": [
+"तुला भर चूर्ण मधुयुक्त दूध से",
+"पचने पर दूध-सर्पि-ओदन",
+"इसे खाली पेट जल से लेते हैं"
+],
+"se": [
+"A tula of powder with honey-milk",
+"After digestion milk, ghee and rice",
+"Taken on an empty stomach with water"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। यह दूध के साथ लिया जाता है।",
+"xe": "Statements 1 and 2 are correct. It is taken with milk.",
+"r": "सु.चि. 27 (सर्वोपघातशमनीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "सोम पर कौन-से कथन सही हैं?",
+"e": "Which statements about soma are correct?",
+"s": [
+"सोम क्षीर-कन्द-लता युक्त है",
+"शुक्ल पक्ष में पत्र उगते हैं",
+"कृष्ण पक्ष में पत्र बढ़ते हैं"
+],
+"se": [
+"Soma is a creeper with milk and tuber",
+"Leaves grow in the bright fortnight",
+"Leaves grow in the dark fortnight"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कृष्ण पक्ष में पत्र गिरते हैं।",
+"xe": "Statements 1 and 2 are correct. Leaves fall in the dark fortnight.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "सोम के नामों पर कौन-से कथन सही हैं?",
+"e": "Which are names of soma?",
+"s": [
+"अंशुमान, मुञ्जवान",
+"चन्द्रमा, रजतप्रभ",
+"अजगरी, गोनसी"
+],
+"se": [
+"Amshuman, Munjavan",
+"Chandrama, Rajataprabha",
+"Ajagari, Gonasi"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अजगरी, गोनसी दिव्य औषधियाँ हैं, सोम नहीं।",
+"xe": "Statements 1 and 2 are correct. Ajagari and gonasi are divine herbs, not soma.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "सोम सेवन विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about the soma regimen are correct?",
+"s": [
+"त्रिवृत् आगार में रहें",
+"निर्वात स्थान में, पवित्र रहें",
+"खुले मैदान में रहें"
+],
+"se": [
+"Stay in a three-walled house",
+"Remain in a windless place, pure",
+"Stay in the open field"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। निर्वात त्रिवृत् आगार में रहना है।",
+"xe": "Statements 1 and 2 are correct. One stays in a windless enclosed house.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "रसायन असिद्धि के कारणों पर कौन-से कथन सही हैं?",
+"e": "Which are reasons why rasayana fails?",
+"s": [
+"अज्ञान",
+"अनारम्भ",
+"शोधन के बाद प्रयोग"
+],
+"se": [
+"Ignorance",
+"Not starting",
+"Use after cleansing"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शोधन के बाद प्रयोग सही विधि है।",
+"xe": "Statements 1 and 2 are correct. Use after cleansing is correct.",
+"r": "सु.चि. 30 (निवृत्तसन्तापीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "दिव्य औषधियों पर कौन-से कथन सही हैं?",
+"e": "Which statements about divine herbs are correct?",
+"s": [
+"अजगरी नित्य दिखती है",
+"गोनसी वर्षा आरम्भ में दिखती है",
+"सब औषधियाँ केवल हेमन्त में मिलती हैं"
+],
+"se": [
+"Ajagari is always seen",
+"Gonasi appears at the start of rains",
+"All appear only in winter"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। दिखने का काल औषधि अनुसार भिन्न है।",
+"xe": "Statements 1 and 2 are correct. Their seasons differ.",
+"r": "सु.चि. 30 (निवृत्तसन्तापीयरसायन)"
+},
+{
+"t": "stmt",
+"q": "स्नेह पर कौन-से कथन सही हैं?",
+"e": "Which statements about sneha are correct?",
+"s": [
+"स्नेह की दो योनि: स्थावर और जङ्गम",
+"चार विकल्प: सर्पि, तैल, वसा, मज्जा",
+"पुरुष स्नेहसार नहीं है"
+],
+"se": [
+"Two sources: plant and animal",
+"Four kinds: ghee, oil, fat, marrow",
+"Man is not sneha-dominant"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। यह पुरुष स्नेहसार है, प्राण स्नेह प्रधान हैं।",
+"xe": "Statements 1 and 2 are correct. Man is sneha-essence; life depends on sneha.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "स्नेहपान के समय पर कौन-से कथन सही हैं?",
+"e": "Which statements about timing of sneha are correct?",
+"s": [
+"वात-पित्त अधिक हो तो रात में",
+"वात-कफ अधिक हो तो दिन में",
+"उष्ण काल में दिन में"
+],
+"se": [
+"Night if vata-pitta predominate",
+"Day if vata-kapha predominate",
+"Daytime in hot season"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। उष्ण काल में रात में पिए।",
+"xe": "Statements 1 and 2 are correct. In hot season it is taken at night.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "स्नेह मात्रा के पाचन काल पर कौन-से कथन सही हैं?",
+"e": "Which statements about digestion time of sneha dose are correct?",
+"s": [
+"दिन के चौथाई भाग में पचे वह अग्निदीपक",
+"अल्प दोष में वह पूजित",
+"आधे दिन में पचने वाली सबसे छोटी"
+],
+"se": [
+"Digested in a quarter day: kindles agni",
+"Praised in mild doshas",
+"Half-day dose is the smallest"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। चौथाई दिन वाली सबसे छोटी है; आधे दिन वाली उससे बड़ी।",
+"xe": "Statements 1 and 2 are correct. The quarter-day dose is smallest.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "स्वेद के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of sveda are correct?",
+"s": [
+"ऊष्म स्वेद में तप्त पत्थर पर जल छिड़ककर भाप",
+"हस्तिशुण्डिका नाड़ी किलिञ्ज की",
+"उपनाह स्वेद में केवल ठण्डा लेप"
+],
+"se": [
+"Ushma: steam from water on hot stones",
+"Hastishundika tube is made of reed mat",
+"Upanaha uses only a cold paste"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। उपनाह स्वेद उष्ण पुल्टिस से होता है।",
+"xe": "Statements 1 and 2 are correct. Upanaha uses a warm poultice.",
+"r": "सु.चि. 32 (स्वेदावचारणीयचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "सर्वाङ्ग नाड़ी स्वेद पर कौन-से कथन सही हैं?",
+"e": "Which statements about tube sudation are correct?",
+"s": [
+"रोगी अभ्यक्त हो",
+"भारी वस्त्र से ढका हो",
+"रोगी उल्टा लटका हो"
+],
+"se": [
+"Patient is oiled",
+"Covered with heavy cloth",
+"Patient hangs upside down"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रोगी सुख से बैठा होता है।",
+"xe": "Statements 1 and 2 are correct. The patient sits comfortably.",
+"r": "सु.चि. 32 (स्वेदावचारणीयचिकित्सित)"
+},
+{
+"t": "match",
+"q": "कर्णपाली रोग और दोष का मिलान करें:",
+"e": "Match the ear-lobe disease with its cause:",
+"A": [
+"परिपोटक",
+"उत्पात",
+"उन्मन्थक",
+"परिलेही"
+],
+"Ae": [
+"Paripotaka",
+"Utpata",
+"Unmanthaka",
+"Parilehi"
+],
+"B": [
+"कफ-वात",
+"वात",
+"रक्त-पित्त, आभूषण भार",
+"कफ-रक्त-कृमि"
+],
+"Be": [
+"Kapha-vata",
+"Vata",
+"Rakta-pitta, heavy ornaments",
+"Kapha-rakta-worms"
+],
+"o": [
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 2,
+"xh": "परिपोटक वात, उत्पात रक्त-पित्त, उन्मन्थक कफ-वात, परिलेही कफ-रक्त-कृमि।",
+"xe": "As in Chikitsa 25.",
+"r": "सु.चि. 25 (मिश्रकचिकित्सित)"
+},
+{
+"t": "match",
+"q": "स्वेद प्रकार और उदाहरण का मिलान करें:",
+"e": "Match the sveda with its example:",
+"A": [
+"ताप",
+"ऊष्म",
+"उपनाह",
+"द्रव"
+],
+"Ae": [
+"Tapa",
+"Ushma",
+"Upanaha",
+"Drava"
+],
+"B": [
+"तप्त पत्थर पर जल की भाप",
+"उष्ण द्रव से परिषेक-अवगाह",
+"खदिर अङ्गार, बालू, वस्त्र",
+"उष्ण पुल्टिस बाँधना"
+],
+"Be": [
+"Steam from wetted hot stone",
+"Warm liquid affusion or bath",
+"Embers, sand, cloth",
+"Warm poultice"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+]
+],
+"a": 3,
+"xh": "ताप, ऊष्म, उपनाह और द्रव स्वेद के उदाहरण।",
+"xe": "Examples of the four sveda.",
+"r": "सु.चि. 32 (स्वेदावचारणीयचिकित्सित)"
+},
+{
+"t": "match",
+"q": "स्नेहपान के समय और स्थिति का मिलान करें:",
+"e": "Match the condition with the time of sneha:",
+"A": [
+"शीत काल",
+"उष्ण काल",
+"वात-पित्त अधिक",
+"वात-कफ अधिक"
+],
+"Ae": [
+"Cold season",
+"Hot season",
+"Vata-pitta excess",
+"Vata-kapha excess"
+],
+"B": [
+"दिन",
+"दिन",
+"रात",
+"रात"
+],
+"Be": [
+"Day",
+"Day",
+"Night",
+"Night"
+],
+"o": [
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+]
+],
+"a": 3,
+"xh": "शीत दिन, उष्ण रात, वात-पित्त रात, वात-कफ दिन।",
+"xe": "As in Chikitsa 31.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "match",
+"q": "रसायन अध्याय और विषय का मिलान करें:",
+"e": "Match the rasayana chapter with its theme:",
+"A": [
+"सर्वोपघातशमनीय",
+"मेधायुष्कामीय",
+"स्वभावव्याधिप्रतिषेधनीय",
+"निवृत्तसन्तापीय"
+],
+"Ae": [
+"Sarvopaghatashamaniya",
+"Medhayushkamiya",
+"Svabhavavyadhi-pratishedhaniya",
+"Nivrittasantapiya"
+],
+"B": [
+"सोम",
+"अजगरी आदि दिव्य औषधि",
+"श्वेत अवल्गुज",
+"वाराही मूल, शुद्धि के बाद रसायन"
+],
+"Be": [
+"Soma",
+"Ajagari and divine herbs",
+"White avalguja",
+"Varahi root; rasayana after cleansing"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 1,
+"xh": "क्रमशः सु.चि. 27, 28, 29, 30।",
+"xe": "Chikitsa 27, 28, 29, 30.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+},
+{
+"t": "match",
+"q": "स्नेहपाक और लक्षण का मिलान करें:",
+"e": "Match the sneha paka with its feature:",
+"A": [
+"मृदु",
+"मध्यम",
+"खर",
+"अच्छपान"
+],
+"Ae": [
+"Mridu",
+"Madhyama",
+"Khara",
+"Acchapana"
+],
+"B": [
+"मधूच्छिष्ट समान, न चिपकने वाला कल्क",
+"कल्क कठोर, अधिक पका",
+"स्नेह और औषध केवल पृथक्",
+"केवल स्नेह पीना"
+],
+"Be": [
+"Wax-like, non-sticky paste",
+"Paste hard, overcooked",
+"Fat and drug just separating",
+"Drinking pure fat"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+]
+],
+"a": 0,
+"xh": "मृदु, मध्यम, खर पाक के लक्षण; अच्छपान केवल स्नेह।",
+"xe": "As in Chikitsa 31.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "रसायन से पहले शरीर का शोधन आवश्यक है।",
+"Ae": "The body must be cleansed before rasayana.",
+"R": "अशुद्ध शरीर में रसायन वैसे ही व्यर्थ है जैसे मैले वस्त्र पर रङ्ग।",
+"Re": "Rasayana in an unclean body is like dye on a dirty cloth.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 27 (सर्वोपघातशमनीयरसायन)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "आलसी और दरिद्र को रसायन प्रयोग नहीं करना चाहिए।",
+"Ae": "The lazy and the poor should not use rasayana.",
+"R": "सोम के 15 पत्र होते हैं।",
+"Re": "Soma has 15 leaves.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.चि. 30 (निवृत्तसन्तापीयरसायन)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "स्नेहपान के बाद शीत जल पीना चाहिए।",
+"Ae": "Cold water should be drunk after sneha.",
+"R": "स्नेह पिए को तृष्णा हो तो उष्ण जल पिए।",
+"Re": "If thirsty after sneha, drink warm water.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "स्नेह चिकित्सा अत्यन्त महत्वपूर्ण है।",
+"Ae": "Oleation therapy is extremely important.",
+"R": "पुरुष स्नेहसार है और प्राण स्नेह प्रधान हैं।",
+"Re": "Man is sneha-essence and life depends on sneha.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 31 (स्नेहोपयौगिकचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सोम सेवन काल में रोगी को लेटना चाहिए।",
+"Ae": "During soma therapy one should lie down.",
+"R": "सोम सेवन निर्वात त्रिवृत् आगार में होता है।",
+"Re": "Soma therapy is done in a windless enclosed house.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: किसी प्रकार न लेटे। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 29 (स्वभावव्याधिप्रतिषेधनीयरसायन)"
+}
+]
+}

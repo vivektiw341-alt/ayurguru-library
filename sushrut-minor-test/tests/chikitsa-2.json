@@ -1,0 +1,1654 @@
+{
+"id": "chikitsa-2",
+"sthana": "चिकित्सा स्थान",
+"en": "Chikitsa Sthana",
+"test": 2,
+"chapters": [
+9,
+16
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "कुष्ठ में वमन कितने अन्तराल पर करना चाहिए?",
+"e": "At what interval should emesis be given in kushtha?",
+"o": [
+[
+"तीन दिन पर",
+"Every three days"
+],
+[
+"वर्ष में दो बार",
+"Twice a year"
+],
+[
+"मास-मास पर",
+"Every month"
+],
+[
+"पक्ष-पक्ष (15 दिन) पर",
+"Every fortnight"
+]
+],
+"a": 3,
+"xh": "पक्ष-पक्ष पर वमन, मास-मास पर विरेचन, वर्ष में दो बार रक्तस्राव, तीन-तीन दिन पर नस्य।",
+"xe": "Emesis fortnightly, purgation monthly, bloodletting twice a year, nasya every 3 days.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "कुष्ठ में विरेचन कितने अन्तराल पर दिया जाता है?",
+"e": "At what interval is purgation given in kushtha?",
+"o": [
+[
+"मास-मास पर",
+"Every month"
+],
+[
+"सप्ताह में",
+"Weekly"
+],
+[
+"छः मास पर",
+"Every six months"
+],
+[
+"पक्ष-पक्ष पर",
+"Every fortnight"
+]
+],
+"a": 0,
+"xh": "कुष्ठ में मास-मास पर विरेचन।",
+"xe": "Purgation monthly in kushtha.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "कुष्ठ में रक्तमोक्षण वर्ष में कितनी बार?",
+"e": "How often in a year is bloodletting done in kushtha?",
+"o": [
+[
+"दो बार",
+"Twice"
+],
+[
+"चार बार",
+"Four times"
+],
+[
+"एक बार",
+"Once"
+],
+[
+"हर मास",
+"Every month"
+]
+],
+"a": 0,
+"xh": "वर्ष में दो बार अल्प रक्तस्राव।",
+"xe": "A little blood is let twice a year.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "एक मास तक मूत्र के साथ एक पल लेने से कुष्ठ का अन्त करने वाला द्रव्य कौन-सा है?",
+"e": "Which drug, one pala with urine for a month, ends kushtha?",
+"o": [
+[
+"हरिद्रा",
+"Haridra"
+],
+[
+"खदिर",
+"Khadira"
+],
+[
+"गुडूची",
+"Guduchi"
+],
+[
+"भल्लातक",
+"Bhallataka"
+]
+],
+"a": 0,
+"xh": "एक मास तक एक पल हरिद्रा मूत्र से पीने से कुष्ठ का अन्त होता है।",
+"xe": "One pala of turmeric with urine for a month ends kushtha.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "नाड़ीव्रण और दुष्ट व्रण नष्ट करने वाला कुष्ठ अध्याय का तैल कौन-सा है?",
+"e": "Which oil in the kushtha chapter destroys sinuses and bad wounds?",
+"o": [
+[
+"बला तैल",
+"Bala taila"
+],
+[
+"चक्र तैल",
+"Chakra taila"
+],
+[
+"वज्रक तैल",
+"Vajraka taila"
+],
+[
+"नील तैल",
+"Nila taila"
+]
+],
+"a": 2,
+"xh": "वज्रक तैल का अभ्यङ्ग नाड़ीव्रण और दुष्ट व्रण नष्ट करता है।",
+"xe": "Vajraka oil heals sinuses and bad wounds.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "असाध्य कुष्ठ को भी नष्ट करने वाला 'नील' नामक योग किस रूप में है?",
+"e": "The 'Nila' formula that cures even incurable kushtha is a what?",
+"o": [
+[
+"घृत",
+"Ghee"
+],
+[
+"तैल",
+"Oil"
+],
+[
+"लेप",
+"Paste"
+],
+[
+"अरिष्ट",
+"Arishta"
+]
+],
+"a": 0,
+"xh": "दोष-धातु आश्रित कुष्ठ को पान से; असाध्य को भी नील घृत नष्ट करता है।",
+"xe": "Nila ghrita is drunk and cures even incurable kushtha.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "कुष्ठ, प्रमेह और मेदस्वियों में श्रेष्ठ आहार कौन-सा कहा गया है?",
+"e": "Which food is best for kushtha, prameha and obese people?",
+"o": [
+[
+"गोधूम",
+"Wheat"
+],
+[
+"शालि",
+"Shali rice"
+],
+[
+"यव (यावक)",
+"Barley (yavaka)"
+],
+[
+"माष",
+"Black gram"
+]
+],
+"a": 2,
+"xh": "गोमूत्र भावित यव से बने यावक भक्ष्य श्रेष्ठ हैं।",
+"xe": "Barley soaked in cow urine is the best food.",
+"r": "सु.चि. 10 (महाकुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "खदिर विधान के अनुसार कुष्ठ के लिए खदिर किस वय का लेना चाहिए?",
+"e": "Per the khadira method, the tree should be of what age?",
+"o": [
+[
+"तरुण",
+"Young"
+],
+[
+"मध्यम वय",
+"Middle-aged"
+],
+[
+"अति वृद्ध",
+"Very old"
+],
+[
+"अंकुर",
+"Sapling"
+]
+],
+"a": 1,
+"xh": "प्रशस्त देश में उत्पन्न, अनुपहत, मध्यम वय का खदिर।",
+"xe": "A middle-aged, undamaged khadira from good land.",
+"r": "सु.चि. 10 (महाकुष्ठचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सहज प्रमेह किस कारण से होता है?",
+"e": "Congenital (sahaja) prameha is caused by?",
+"o": [
+[
+"अधिक व्यायाम",
+"Excess exercise"
+],
+[
+"रक्त दोष",
+"Blood disorder"
+],
+[
+"अहित आहार",
+"Unwholesome diet"
+],
+[
+"माता-पिता के बीज दोष",
+"Defect in parents' seed"
+]
+],
+"a": 3,
+"xh": "सहज प्रमेह बीज दोष से; अपथ्यनिमित्तज अहित आहार से।",
+"xe": "Sahaja from seed defect; acquired from bad diet.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "निर्धन प्रमेही को कितना चलने का उपदेश है?",
+"e": "How far should a poor prameha patient walk?",
+"o": [
+[
+"दस योजन",
+"Ten yojanas"
+],
+[
+"चलना वर्जित",
+"Walking forbidden"
+],
+[
+"एक कोस प्रतिदिन",
+"One krosha daily"
+],
+[
+"सौ योजन या अधिक",
+"A hundred yojanas or more"
+]
+],
+"a": 3,
+"xh": "निर्धन प्रमेही मुनि के समान संयमी होकर सौ योजन या अधिक चले।",
+"xe": "A poor patient should walk a hundred yojanas or more like a monk.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सहज प्रमेह का रोगी प्रायः कैसा होता है?",
+"e": "A patient of congenital prameha is usually?",
+"o": [
+[
+"अतिभोजी",
+"Overeater"
+],
+[
+"बलवान",
+"Strong"
+],
+[
+"स्थूल, स्निग्ध",
+"Obese, unctuous"
+],
+[
+"कृश, रूक्ष, अल्पाहारी",
+"Lean, dry, eats little"
+]
+],
+"a": 3,
+"xh": "सहज से पीड़ित प्रायः कृश, रूक्ष, अल्पाहारी, अधिक प्यासा होता है।",
+"xe": "Usually lean, dry, eating little and thirsty.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत चिकित्सा 12 में शराविका आदि कितनी प्रमेहपिडकाएँ कही गई हैं?",
+"e": "How many prameha pidakas like sharavika are named in Chikitsa 12?",
+"o": [
+[
+"9",
+"9"
+],
+[
+"12",
+"12"
+],
+[
+"7",
+"7"
+],
+[
+"10",
+"10"
+]
+],
+"a": 0,
+"xh": "शराविका आदि नौ पिडकाएँ पहले कही गई हैं।",
+"xe": "Nine pidakas beginning with sharavika.",
+"r": "सु.चि. 12 (प्रमेहपिडकाचिकित्सित)"
+},
+{
+"t": "one",
+"q": "शिलाजतु किन मासों में पर्वत शिलाओं से बहता है?",
+"e": "In which months does shilajatu exude from rocks?",
+"o": [
+[
+"श्रावण और भाद्रपद",
+"Shravana and Bhadrapada"
+],
+[
+"ज्येष्ठ और आषाढ़",
+"Jyeshtha and Ashadha"
+],
+[
+"माघ और फाल्गुन",
+"Magha and Phalguna"
+],
+[
+"कार्तिक और मार्गशीर्ष",
+"Kartika and Margashirsha"
+]
+],
+"a": 1,
+"xh": "ज्येष्ठ और आषाढ़ में सूर्य किरणों से तपी शिलाओं से।",
+"xe": "In Jyeshtha and Ashadha from sun-heated rocks.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शिलाजतु कितने लोहों से सम्बद्ध होता है?",
+"e": "Per Sushruta, shilajatu is linked to how many metals?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+]
+],
+"a": 2,
+"xh": "त्रपु आदि छः लोहों में से किसी एक से सम्बद्ध।",
+"xe": "It is related to one of six metals.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "श्रेष्ठ शिलाजतु की गन्ध किसके समान होती है?",
+"e": "The best shilajatu smells like what?",
+"o": [
+[
+"कर्पूर",
+"Camphor"
+],
+[
+"घृत",
+"Ghee"
+],
+[
+"कस्तूरी",
+"Musk"
+],
+[
+"गोमूत्र",
+"Cow urine"
+]
+],
+"a": 3,
+"xh": "कृष्ण, भारी, स्निग्ध, शर्करा रहित और गोमूत्र गन्धी शिलाजतु प्रधान है।",
+"xe": "Black, heavy, smooth, grit-free and urine-scented is best.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "शिलाजतु का वीर्य क्या है?",
+"e": "What is the potency of shilajatu?",
+"o": [
+[
+"शीत",
+"Cold"
+],
+[
+"उष्ण",
+"Hot"
+],
+[
+"सम",
+"Even"
+],
+[
+"अनुष्णशीत",
+"Neither"
+]
+],
+"a": 1,
+"xh": "सब शिलाजतु कटु विपाक, उष्ण वीर्य, शोषण और छेदन हैं।",
+"xe": "All are katu vipaka, hot, drying and cutting.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "उदर में भेषज साध्य कौन-से हैं?",
+"e": "Which udaras are treated by medicine?",
+"o": [
+[
+"वात, पित्त, कफ, सन्निपात",
+"Vata, pitta, kapha, sannipata"
+],
+[
+"बद्धगुद, परिस्रावी",
+"Baddhaguda, parisravi"
+],
+[
+"सभी आठ",
+"All eight"
+],
+[
+"प्लीहा, दकोदर",
+"Pliha, dakodara"
+]
+],
+"a": 0,
+"xh": "पहले चार भेषज साध्य, बाद के चार शस्त्र साध्य।",
+"xe": "First four by medicine, last four by surgery.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "one",
+"q": "दकोदर में वेधन किस शस्त्र से किया जाता है?",
+"e": "Which instrument is used to tap dakodara (ascites)?",
+"o": [
+[
+"मण्डलाग्र",
+"Mandalagra"
+],
+[
+"व्रीहिमुख",
+"Vrihimukha"
+],
+[
+"कुठारिका",
+"Kutharika"
+],
+[
+"वृद्धिपत्र",
+"Vriddhipatra"
+]
+],
+"a": 1,
+"xh": "नाभि के नीचे वाम ओर व्रीहिमुख से अँगूठे के उदर जितना गहरा वेध।",
+"xe": "Tap below the navel on the left with vrihimukha, a thumb's depth.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "one",
+"q": "बद्धगुद और परिस्रावी में उदर पाटन कहाँ किया जाता है?",
+"e": "Where is the abdomen opened in baddhaguda and parisravi?",
+"o": [
+[
+"वङ्क्षण में",
+"In the groin"
+],
+[
+"नाभि के ऊपर दक्षिण ओर",
+"Above navel on the right"
+],
+[
+"नाभि के नीचे वाम ओर रोमराजि से चार अङ्गुल छोड़कर",
+"Below navel, left, four fingers from the hair line"
+],
+[
+"सेवनी पर",
+"On the raphe"
+]
+],
+"a": 2,
+"xh": "नाभि के नीचे वाम ओर रोमराजि से चार अङ्गुल छोड़कर।",
+"xe": "Below the navel on the left, four fingers from the midline hair.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "one",
+"q": "प्लीहोदर में सिरावेध कहाँ किया जाता है?",
+"e": "Where is venesection done in plihodara?",
+"o": [
+[
+"वाम बाहु, कूर्पर के भीतर",
+"Left arm, inside the elbow"
+],
+[
+"दक्षिण बाहु",
+"Right arm"
+],
+[
+"वाम पाद",
+"Left foot"
+],
+[
+"ललाट",
+"Forehead"
+]
+],
+"a": 0,
+"xh": "प्लीहोदर में वाम बाहु में कूर्पर के भीतर सिरावेध।",
+"xe": "Inside the left elbow for spleen enlargement.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मूढगर्भ की कितनी गतियाँ हैं?",
+"e": "How many abnormal presentations of mudhagarbha are there?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+]
+],
+"a": 2,
+"xh": "संक्षेप में मूढगर्भ की 8 गतियाँ।",
+"xe": "Eight presentations in brief.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "one",
+"q": "स्वाभाविक रूप से आने पर भी कितने सङ्ग होते हैं?",
+"e": "Even in normal presentation, how many kinds of obstruction occur?",
+"o": [
+[
+"2",
+"2"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+]
+],
+"a": 3,
+"xh": "सिर, अंसों या जघन की विगुणता से तीन सङ्ग।",
+"xe": "Three, from the head, shoulders or hips.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "one",
+"q": "मृत गर्भ में सिर फाड़ने के लिए कौन-सा शस्त्र बताया गया है?",
+"e": "Which instrument is used to open the head of a dead fetus?",
+"o": [
+[
+"कुठारिका",
+"Kutharika"
+],
+[
+"मण्डलाग्र या अङ्गुलीशस्त्र",
+"Mandalagra or anguli-shastra"
+],
+[
+"एषणी",
+"Probe"
+],
+[
+"व्रीहिमुख",
+"Vrihimukha"
+]
+],
+"a": 1,
+"xh": "मण्डलाग्र या अङ्गुलीशस्त्र से सिर फाड़कर कपाल अस्थियाँ निकालें।",
+"xe": "Mandalagra or finger knife to open the skull.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत चिकित्सा 16 में कितनी विद्रधियाँ कही गई हैं?",
+"e": "How many vidradhis are mentioned in Chikitsa 16?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+]
+],
+"a": 2,
+"xh": "छः विद्रधियाँ; सर्वज असाध्य।",
+"xe": "Six; the tridoshic one is incurable.",
+"r": "सु.चि. 16 (विद्रधिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "पैत्तिक विद्रधि में किसका प्रदेह किया जाता है?",
+"e": "Which paste is applied in pittaja vidradhi?",
+"o": [
+[
+"क्षार",
+"Alkali"
+],
+[
+"शर्करा, लाजा, मधुक, सारिवा",
+"Sugar, puffed rice, madhuka, sariva"
+],
+[
+"सर्षप",
+"Mustard"
+],
+[
+"वातघ्न मूल कल्क",
+"Vata-pacifying roots"
+]
+],
+"a": 1,
+"xh": "पैत्तिक विद्रधि में शर्करा, लाजा, मधुक, सारिवा या पयस्या-उशीर-चन्दन।",
+"xe": "Cooling sweet drugs are applied.",
+"r": "सु.चि. 16 (विद्रधिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कुष्ठ के कारणों पर कौन-से कथन सही हैं?",
+"e": "Which are causes of kushtha?",
+"s": [
+"विरुद्ध आहार और अध्यशन",
+"वेगविघात",
+"नियमित व्यायाम"
+],
+"se": [
+"Incompatible food and overeating",
+"Suppressing urges",
+"Regular exercise"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। विरुद्ध, अध्यशन, असात्म्य, वेगविघात, पापकर्म आदि कारण हैं; व्यायाम नहीं।",
+"xe": "Statements 1 and 2 are correct. Exercise is not a cause.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कुष्ठ की शोधन विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about cleansing in kushtha are correct?",
+"s": [
+"पक्ष-पक्ष पर वमन",
+"तीन-तीन दिन पर नस्य",
+"प्रतिदिन रक्तमोक्षण"
+],
+"se": [
+"Emesis every fortnight",
+"Nasya every three days",
+"Bloodletting daily"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। रक्तमोक्षण वर्ष में दो बार।",
+"xe": "Statements 1 and 2 are correct. Bloodletting is twice a year.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कुष्ठ में पथ्य आहार पर कौन-से कथन सही हैं?",
+"e": "Which are wholesome foods in kushtha?",
+"s": [
+"पुराने शालि, यव, गोधूम",
+"मूँग या अरहर यूष",
+"दही और मत्स्य"
+],
+"se": [
+"Old rice, barley, wheat",
+"Mung or tur soup",
+"Curd and fish"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। दही और मत्स्य कुष्ठ में अपथ्य हैं।",
+"xe": "Statements 1 and 2 are correct. Curd and fish are unwholesome in kushtha.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "खदिर के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about khadira are correct?",
+"s": [
+"खदिर कुष्ठ को अपने बल से नष्ट करता है",
+"खदिर जल से यवागू दी जाती है",
+"खदिर केवल बाह्य प्रयोग में है"
+],
+"se": [
+"Khadira destroys kushtha by its own power",
+"Gruel is made with khadira water",
+"Khadira is only for external use"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। खदिर का आन्तरिक प्रयोग भी (सार, जल) बताया गया है।",
+"xe": "Statements 1 and 2 are correct. Khadira is also given internally.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "महाकुष्ठ अध्याय में यव पर कौन-से कथन सही हैं?",
+"e": "Which statements about barley in Mahakushtha are correct?",
+"s": [
+"यव को रात में गोमूत्र में भिगोकर सुखाते हैं",
+"ऐसे सात रात भावना करते हैं",
+"यव केवल दूध में पकाते हैं"
+],
+"se": [
+"Barley is soaked overnight in cow urine and dried",
+"This is repeated for seven nights",
+"Barley is cooked only in milk"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। यव से धाना, अपूप, शष्कुली आदि अनेक भक्ष्य बनते हैं।",
+"xe": "Statements 1 and 2 are correct. Many preparations of barley are made.",
+"r": "सु.चि. 10 (महाकुष्ठचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "प्रमेह की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about treating prameha are correct?",
+"s": [
+"कृश की बृंहण क्रियाओं से चिकित्सा",
+"स्थूल की अपतर्पण क्रियाओं से",
+"सबको दूध और घी अधिक दें"
+],
+"se": [
+"Treat the lean with nourishing measures",
+"Treat the obese with depleting measures",
+"Give plenty of milk and ghee to all"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। प्रमेही दूध, घी, दही, इक्षु विकार आदि त्यागें।",
+"xe": "Statements 1 and 2 are correct. Prameha patients avoid milk, ghee, curd, sugarcane.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "प्रमेही को किनसे बचना चाहिए?",
+"e": "What should a prameha patient avoid?",
+"s": [
+"सुरा, आसव, मैरेय",
+"दही, पिष्टान्न, इक्षु विकार",
+"यव और श्यामाक"
+],
+"se": [
+"Sura, asava, maireya",
+"Curd, flour foods, sugarcane products",
+"Barley and shyamaka"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। यव और श्यामाक प्रमेह में पथ्य हैं।",
+"xe": "Statements 1 and 2 are correct. Barley and shyamaka are wholesome.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "प्रमेहपिडका की साध्यता पर कौन-से कथन सही हैं?",
+"e": "Which make a prameha pidaka curable?",
+"s": [
+"बलवान रोगी में थोड़ी पिडकाएँ",
+"त्वक्-मांस तक सीमित, मृदु",
+"मर्म में, अधिक पीड़ा वाली"
+],
+"se": [
+"Few in a strong patient",
+"Confined to skin and flesh, soft",
+"In a marma, very painful"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मर्म स्थित, अधिक पीड़ा वाली पिडकाएँ कष्टसाध्य या असाध्य।",
+"xe": "Statements 1 and 2 are correct. Those on marmas and very painful are hard.",
+"r": "सु.चि. 12 (प्रमेहपिडकाचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "शिलाजतु पर कौन-से कथन सही हैं?",
+"e": "Which statements about shilajatu are correct?",
+"s": [
+"लाक्षा जैसी आभा वाला",
+"कटु विपाक, उष्ण वीर्य",
+"शीत वीर्य, मधुर विपाक"
+],
+"se": [
+"Lac-like in colour",
+"Pungent vipaka, hot potency",
+"Cold potency, sweet vipaka"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शिलाजतु उष्ण वीर्य और कटु विपाक है।",
+"xe": "Statements 1 and 2 are correct. Shilajatu is hot with pungent vipaka.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "शिलाजतु के प्रयोग पर कौन-से कथन सही हैं?",
+"e": "Which statements about using shilajatu are correct?",
+"s": [
+"एक तुला प्रयोग से मधुमेह रहित होकर सौ वर्ष जीता है",
+"परिहार भल्लातक विधान के समान",
+"केवल अशोधित रोगी को दें"
+],
+"se": [
+"One tula gives a diabetes-free life of 100 years",
+"Restrictions are like the bhallataka method",
+"Give only to uncleansed patients"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। शोधित रोगी प्रातः सारोदक से पिए।",
+"xe": "Statements 1 and 2 are correct. It is given to a cleansed patient.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "उदर की साध्यता पर कौन-से कथन सही हैं?",
+"e": "Which statements about prognosis of udara are correct?",
+"s": [
+"बद्धगुद और परिस्रावी असाध्य हैं",
+"शेष कृच्छ्रसाध्य हैं",
+"सब उदर सुखसाध्य हैं"
+],
+"se": [
+"Baddhaguda and parisravi are incurable",
+"The rest are difficult",
+"All udaras are easy"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। सबकी प्रत्याख्यान करके चिकित्सा करें।",
+"xe": "Statements 1 and 2 are correct. Treat all after warning about prognosis.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "बद्धगुदोदर की शस्त्रकर्म पर कौन-से कथन सही हैं?",
+"e": "Which statements about surgery for baddhagudodara are correct?",
+"s": [
+"चार अङ्गुल आन्त्र निकालकर देखें",
+"रोधक अश्मा, बाल या मल हटाएँ",
+"आन्त्र पर क्षार लगाकर रखें"
+],
+"se": [
+"Draw out four fingers of gut to inspect",
+"Remove obstructing stone, hair or feces",
+"Apply alkali to the gut and replace"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। आन्त्र पर मधु-सर्पि लगाकर यथास्थान रखते हैं।",
+"xe": "Statements 1 and 2 are correct. Honey and ghee are applied to the gut.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "मूढगर्भ में शस्त्रकर्म पर कौन-से कथन सही हैं?",
+"e": "Which statements about surgery in obstructed labour are correct?",
+"s": [
+"जीवित गर्भ को शस्त्र से न फाड़ें",
+"मृत गर्भ का अटका अङ्ग काटकर निकालें",
+"जीवित गर्भ को तुरन्त काट दें"
+],
+"se": [
+"Never cut a living fetus",
+"Cut and remove the stuck part of a dead fetus",
+"Cut a living fetus at once"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। सचेतन गर्भ फाड़ने पर माता और स्वयं को मार देता है।",
+"xe": "Statements 1 and 2 are correct. Cutting a living fetus kills both.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "मूढगर्भ के कर्मों पर कौन-से कथन सही हैं?",
+"e": "Which statements about manoeuvres in mudhagarbha are correct?",
+"s": [
+"उत्कर्षण, अपकर्षण, स्थानापवर्तन",
+"एक हाथ से, गर्भिणी को हानि बिना",
+"यह सबसे सरल शल्यकर्म है"
+],
+"se": [
+"Pushing up, pulling down, repositioning",
+"With one hand, without harming the mother",
+"It is the easiest surgical task"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। मूढगर्भ शल्य निकालने से अधिक कष्टतम कुछ नहीं।",
+"xe": "Statements 1 and 2 are correct. Nothing is harder than removing an obstructed fetus.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "वातज विद्रधि की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about treating vataja vidradhi are correct?",
+"s": [
+"वातघ्न मूल कल्क का सुखोष्ण मोटा लेप",
+"वेशवार, कृशरा, पायस से स्वेदन",
+"केवल शीत प्रदेह"
+],
+"se": [
+"Warm thick paste of vata-pacifying roots",
+"Sudation with veshavara, krishara, payasa",
+"Only cold pastes"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। शीत प्रदेह पैत्तिक विद्रधि में; वातज में उष्ण उपचार।",
+"xe": "Statements 1 and 2 are correct. Cold pastes are for pittaja; vataja needs warmth.",
+"r": "सु.चि. 16 (विद्रधिचिकित्सित)"
+},
+{
+"t": "match",
+"q": "कुष्ठ में शोधन कर्म और अन्तराल का मिलान करें:",
+"e": "Match the cleansing procedure with its interval in kushtha:",
+"A": [
+"वमन",
+"विरेचन",
+"रक्तमोक्षण",
+"नस्य"
+],
+"Ae": [
+"Emesis",
+"Purgation",
+"Bloodletting",
+"Nasya"
+],
+"B": [
+"मास-मास पर",
+"पक्ष-पक्ष पर",
+"वर्ष में दो बार",
+"तीन-तीन दिन पर"
+],
+"Be": [
+"Every month",
+"Every fortnight",
+"Twice a year",
+"Every three days"
+],
+"o": [
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 1,
+"xh": "वमन पक्ष, विरेचन मास, रक्तमोक्षण वर्ष में दो बार, नस्य तीन दिन।",
+"xe": "Fortnight, month, twice a year, three days.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "match",
+"q": "उदर और चिकित्सा मार्ग का मिलान करें:",
+"e": "Match the udara with its line of treatment:",
+"A": [
+"वातोदर",
+"दकोदर",
+"प्लीहोदर",
+"बद्धगुदोदर"
+],
+"Ae": [
+"Vatodara",
+"Dakodara",
+"Plihodara",
+"Baddhagudodara"
+],
+"B": [
+"व्रीहिमुख से वेधन",
+"भेषज",
+"वाम बाहु सिरावेध",
+"उदर पाटन, रोधक हटाना"
+],
+"Be": [
+"Tapping with vrihimukha",
+"Medicine",
+"Left arm venesection",
+"Laparotomy, remove obstruction"
+],
+"o": [
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 3,
+"xh": "वातोदर भेषज, दकोदर वेधन, प्लीहोदर वाम बाहु सिरावेध, बद्धगुद उदर पाटन।",
+"xe": "As in Chikitsa 14.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "match",
+"q": "शिलाजतु के गुण का मिलान करें:",
+"e": "Match the property of shilajatu:",
+"A": [
+"रस",
+"अनुरस",
+"विपाक",
+"वीर्य"
+],
+"Ae": [
+"Taste",
+"Secondary taste",
+"Vipaka",
+"Potency"
+],
+"B": [
+"कषाय",
+"कटु",
+"तिक्त-कटु",
+"उष्ण"
+],
+"Be": [
+"Astringent",
+"Pungent",
+"Bitter-pungent",
+"Hot"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+]
+],
+"a": 1,
+"xh": "तिक्त-कटु रस, कषाय अनुरस, कटु विपाक, उष्ण वीर्य।",
+"xe": "Bitter-pungent, astringent, pungent, hot.",
+"r": "सु.चि. 13 (मधुमेहचिकित्सित)"
+},
+{
+"t": "match",
+"q": "मृत गर्भ की स्थिति और उपाय का मिलान करें:",
+"e": "Match the situation of a dead fetus with the measure:",
+"A": [
+"अभिन्न सिर",
+"अंस अटके",
+"वायु भरा उदर",
+"दोनों सक्थि से आए"
+],
+"Ae": [
+"Head not opened",
+"Shoulders stuck",
+"Gas-filled belly",
+"Both legs first"
+],
+"B": [
+"अक्षिकूट या गण्ड से शङ्कु द्वारा",
+"उदर फाड़कर आन्त्र निकालें",
+"सीधा खींचें",
+"अंस प्रदेश में बाहु काटें"
+],
+"Be": [
+"Hook at orbit or cheek",
+"Open belly, remove gut",
+"Pull straight",
+"Cut the arm at the shoulder"
+],
+"o": [
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+]
+],
+"a": 2,
+"xh": "अटके अङ्ग के अनुसार काटकर या खींचकर निकालें।",
+"xe": "Remove by cutting or traction as needed.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "match",
+"q": "प्रमेही की स्थिति और उपदेश का मिलान करें:",
+"e": "Match the prameha patient's situation with the advice:",
+"A": [
+"निर्धन",
+"धनवान",
+"कृश",
+"स्थूल"
+],
+"Ae": [
+"Poor",
+"Wealthy",
+"Lean",
+"Obese"
+],
+"B": [
+"सौ योजन चलना",
+"श्यामाक-नीवार पर रहना",
+"अपतर्पण",
+"बृंहण"
+],
+"Be": [
+"Walk a hundred yojanas",
+"Live on shyamaka and nivara",
+"Depletion",
+"Nourishing"
+],
+"o": [
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+]
+],
+"a": 2,
+"xh": "निर्धन चलना, धनवान श्यामाक-नीवार, कृश बृंहण, स्थूल अपतर्पण।",
+"xe": "As in Chikitsa 11.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कुष्ठ में खदिर श्रेष्ठ औषध है।",
+"Ae": "Khadira is the best drug for kushtha.",
+"R": "जैसे बढ़ा कुष्ठ अपने बल से रोगी को मारता है, वैसे खदिर अपने बल से कुष्ठ को।",
+"Re": "As kushtha kills by its strength, khadira kills kushtha by its own.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 9 (कुष्ठचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सहज प्रमेह का रोगी प्रायः स्थूल होता है।",
+"Ae": "A congenital prameha patient is usually obese.",
+"R": "सहज प्रमेह माता-पिता के बीज दोष से होता है।",
+"Re": "Sahaja prameha arises from parents' seed defect.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: सहज प्रमेही प्रायः कृश होता है। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 11 (प्रमेहचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "जीवित गर्भ को शस्त्र से नहीं फाड़ना चाहिए।",
+"Ae": "A living fetus must not be cut.",
+"R": "फाड़ा जाने पर वह माता और स्वयं को मार देता है।",
+"Re": "If cut, it kills the mother and itself.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 15 (मूढगर्भचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "उदर के बाद के चार भेद शस्त्र साध्य हैं।",
+"Ae": "The last four udaras need surgery.",
+"R": "काल बढ़ने पर सब उदर शस्त्र साध्य या त्याज्य हो जाते हैं।",
+"Re": "With time all udaras become surgical or incurable.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.चि. 14 (उदरचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सर्वज विद्रधि की चिकित्सा सरल है।",
+"Ae": "Sannipataja vidradhi is easy to treat.",
+"R": "छः विद्रधियों में सर्वज असाध्य है।",
+"Re": "Of the six, the sannipataja one is incurable.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 16 (विद्रधिचिकित्सित)"
+}
+]
+}

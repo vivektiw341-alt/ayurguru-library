@@ -1,0 +1,1654 @@
+{
+"id": "chikitsa-5",
+"sthana": "चिकित्सा स्थान",
+"en": "Chikitsa Sthana",
+"test": 5,
+"chapters": [
+33,
+40
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कोष्ठ कितने प्रकार का है?",
+"e": "How many types of koshtha does Sushruta describe?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"2",
+"2"
+],
+[
+"3",
+"3"
+]
+],
+"a": 3,
+"xh": "मृदु, क्रूर और मध्यम: तीन कोष्ठ।",
+"xe": "Soft, hard and medium: three.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "one",
+"q": "दूध से भी विरेचित होने वाला कोष्ठ किस दोष की अधिकता से होता है?",
+"e": "A bowel purged even by milk results from excess of which dosha?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"वात-कफ",
+"Vata-kapha"
+],
+[
+"वात",
+"Vata"
+]
+],
+"a": 0,
+"xh": "बहुपित्त मृदु कोष्ठ दूध से भी विरेचित होता है।",
+"xe": "A pitta-rich soft bowel purges even with milk.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "one",
+"q": "वमन करने वाले को कौन-सा रोग कभी नहीं होता?",
+"e": "Which disease never troubles one who regularly takes emesis?",
+"o": [
+[
+"कास",
+"Cough"
+],
+[
+"अर्श",
+"Piles"
+],
+[
+"अतिसार",
+"Diarrhoea"
+],
+[
+"ज्वर",
+"Fever"
+]
+],
+"a": 0,
+"xh": "वमन करने वाले को कास, उपलेप, स्वरभेद, निद्रा, तन्द्रा आदि नहीं होते।",
+"xe": "Cough, coating, hoarseness etc. do not occur.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "one",
+"q": "वैद्य और रोगी के कारण वमन-विरेचन कितने प्रकार से व्यापन्न होते हैं?",
+"e": "Emesis and purgation go wrong in how many ways due to physician and patient?",
+"o": [
+[
+"15",
+"15"
+],
+[
+"10",
+"10"
+],
+[
+"20",
+"20"
+],
+[
+"12",
+"12"
+]
+],
+"a": 0,
+"xh": "वमन-विरेचन 15 प्रकार से व्यापन्न होते हैं।",
+"xe": "They fail in 15 ways.",
+"r": "सु.चि. 34 (वमनविरेचनव्यापच्चिकित्सित)"
+},
+{
+"t": "one",
+"q": "एक वर्ष के बालक का बस्ति नेत्र कितने अङ्गुल लम्बा होता है?",
+"e": "How long is the enema nozzle for a one-year-old?",
+"o": [
+[
+"10 अङ्गुल",
+"10 fingers"
+],
+[
+"8 अङ्गुल",
+"8 fingers"
+],
+[
+"6 अङ्गुल",
+"6 fingers"
+],
+[
+"12 अङ्गुल",
+"12 fingers"
+]
+],
+"a": 2,
+"xh": "एक, आठ, सोलह वर्ष वालों के नेत्र क्रमशः 6, 8, 10 अङ्गुल।",
+"xe": "6, 8 and 10 fingers for ages 1, 8, 16.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "one",
+"q": "पच्चीस वर्ष से ऊपर के लिए बस्ति नेत्र कितना लम्बा?",
+"e": "How long is the nozzle for those above 25?",
+"o": [
+[
+"12 अङ्गुल",
+"12 fingers"
+],
+[
+"10 अङ्गुल",
+"10 fingers"
+],
+[
+"16 अङ्गुल",
+"16 fingers"
+],
+[
+"8 अङ्गुल",
+"8 fingers"
+]
+],
+"a": 0,
+"xh": "पच्चीस वर्ष के ऊपर 12 अङ्गुल।",
+"xe": "Twelve fingers above 25 years.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "one",
+"q": "व्रण नेत्र कितने अङ्गुल का होता है?",
+"e": "How long is the nozzle for wounds (vrana netra)?",
+"o": [
+[
+"12 अङ्गुल",
+"12 fingers"
+],
+[
+"6 अङ्गुल",
+"6 fingers"
+],
+[
+"8 अङ्गुल",
+"8 fingers"
+],
+[
+"4 अङ्गुल",
+"4 fingers"
+]
+],
+"a": 2,
+"xh": "व्रण नेत्र आठ अङ्गुल, मूँग बहने योग्य स्रोत वाला।",
+"xe": "Eight fingers, with a bore passing a mung bean.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "one",
+"q": "आस्थापन का दूसरा नाम क्या है?",
+"e": "What is another name for asthapana basti?",
+"o": [
+[
+"अनुवासन",
+"Anuvasana"
+],
+[
+"निरूह",
+"Niruha"
+],
+[
+"उत्तरबस्ति",
+"Uttarabasti"
+],
+[
+"मात्राबस्ति",
+"Matrabasti"
+]
+],
+"a": 1,
+"xh": "आस्थापन और निरूह एक ही हैं।",
+"xe": "Asthapana and niruha are the same.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "one",
+"q": "माधुतैलिक बस्ति का पर्याय कौन-सा है?",
+"e": "Which is a synonym of madhutailika basti?",
+"o": [
+[
+"उत्तरबस्ति",
+"Uttarabasti"
+],
+[
+"पिच्छा बस्ति",
+"Piccha basti"
+],
+[
+"अनुवासन",
+"Anuvasana"
+],
+[
+"यापन",
+"Yapana"
+]
+],
+"a": 3,
+"xh": "माधुतैलिक के पर्याय यापन, युक्तरथ, सिद्धबस्ति।",
+"xe": "Yapana, yuktaratha, siddhabasti.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "one",
+"q": "बस्ति नेत्र के प्रणिधान दोष कितने बताए गए हैं?",
+"e": "How many faults of inserting the nozzle are described?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xh": "विचलित, विवर्तित, पार्श्वावपीडित, अत्युत्क्षिप्त, अवसन्न, तिर्यक् प्रक्षिप्त: 6।",
+"xe": "Six insertion faults.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अति मात्रा वाली बस्ति क्या करती है?",
+"e": "What does an excessive dose of basti cause?",
+"o": [
+[
+"निद्रा",
+"Sleep"
+],
+[
+"केवल वमन",
+"Only vomiting"
+],
+[
+"कोई प्रभाव नहीं",
+"No effect"
+],
+[
+"आनाह, क्लम, अतिसार",
+"Distension, fatigue, diarrhoea"
+]
+],
+"a": 3,
+"xh": "हीन मात्रा अधिक कार्य नहीं करती; अति मात्रा आनाह, क्लम, अतिसार करती है।",
+"xe": "Overdose causes distension, fatigue, diarrhoea.",
+"r": "सु.चि. 36 (नेत्रबस्तिव्यापच्चिकित्सित)"
+},
+{
+"t": "one",
+"q": "स्नेहबस्ति की मात्रा निरूह की तुलना में कितनी होती है?",
+"e": "How does the dose of sneha basti compare with niruha?",
+"o": [
+[
+"चौथाई कम",
+"A quarter less"
+],
+[
+"समान",
+"Same"
+],
+[
+"दुगनी",
+"Double"
+],
+[
+"आधी",
+"Half"
+]
+],
+"a": 0,
+"xh": "आयु अनुसार निरूह मात्रा से चौथाई कम स्नेहबस्ति में।",
+"xe": "A quarter less than niruha.",
+"r": "सु.चि. 37 (अनुवासनोत्तरबस्तिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अनुवासन देने के बाद रोगी कितने काल तक उत्तान रहे?",
+"e": "After anuvasana, how long should the patient lie supine?",
+"o": [
+[
+"तीस मात्रा",
+"30 matras"
+],
+[
+"सौ वाक् मात्रा",
+"100 matras"
+],
+[
+"एक मुहूर्त",
+"One muhurta"
+],
+[
+"एक प्रहर",
+"One prahara"
+]
+],
+"a": 1,
+"xh": "स्नेह देने के बाद सौ वाक् तक उत्तान रहे, सब अङ्ग फैलाकर।",
+"xe": "Lie supine for a hundred matras, limbs spread.",
+"r": "सु.चि. 37 (अनुवासनोत्तरबस्तिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अति स्निग्ध भोजन के बाद अनुवासन देने से क्या होता है?",
+"e": "What happens if anuvasana is given after a very fatty meal?",
+"o": [
+[
+"अतिसार ही",
+"Only diarrhoea"
+],
+[
+"शीघ्र लाभ",
+"Quick benefit"
+],
+[
+"मद और मूर्च्छा",
+"Intoxication and fainting"
+],
+[
+"कोई हानि नहीं",
+"No harm"
+]
+],
+"a": 2,
+"xh": "दो प्रकार से दिया स्नेह मद और मूर्च्छा करता है।",
+"xe": "Fat from both routes causes intoxication and fainting.",
+"r": "सु.चि. 37 (अनुवासनोत्तरबस्तिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "निरूह देने के बाद नेत्र निकालकर कितनी मात्रा प्रतीक्षा करते हैं?",
+"e": "After niruha, how many matras does one wait before asking the patient to rise?",
+"o": [
+[
+"50",
+"50"
+],
+[
+"10",
+"10"
+],
+[
+"100",
+"100"
+],
+[
+"30",
+"30"
+]
+],
+"a": 3,
+"xh": "दबाने के समय से तीस मात्रा प्रतीक्षा कर 'उठो' कहे।",
+"xe": "Wait thirty matras, then ask to rise.",
+"r": "सु.चि. 38 (निरूहक्रमचिकित्सित)"
+},
+{
+"t": "one",
+"q": "ज्येष्ठ मात्रा की निरूह बस्ति कितने प्रसृत की होती है?",
+"e": "The maximum niruha basti is how many prasritas?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"12",
+"12"
+],
+[
+"16",
+"16"
+],
+[
+"8",
+"8"
+]
+],
+"a": 1,
+"xh": "द्वादश प्रसृत ज्येष्ठ मात्रा है।",
+"xe": "Twelve prasritas is the maximum.",
+"r": "सु.चि. 38 (निरूहक्रमचिकित्सित)"
+},
+{
+"t": "one",
+"q": "निरूह बनाते समय सबसे पहले क्या मथा जाता है?",
+"e": "What is churned first while preparing niruha?",
+"o": [
+[
+"सैन्धव और मधु",
+"Rock salt and honey"
+],
+[
+"कल्क",
+"Paste"
+],
+[
+"कषाय",
+"Decoction"
+],
+[
+"स्नेह",
+"Oil"
+]
+],
+"a": 0,
+"xh": "पहले एक अक्ष सैन्धव और दो प्रसृत मधु मथें।",
+"xe": "First one aksha salt with two prasritas honey.",
+"r": "सु.चि. 38 (निरूहक्रमचिकित्सित)"
+},
+{
+"t": "one",
+"q": "द्वादश प्रसृत निरूह में कषाय कितने प्रसृत?",
+"e": "In a 12-prasrita niruha, how much decoction is used?",
+"o": [
+[
+"2 प्रसृत",
+"2 prasritas"
+],
+[
+"4 प्रसृत",
+"4 prasritas"
+],
+[
+"1 प्रसृत",
+"1 prasrita"
+],
+[
+"5 प्रसृत",
+"5 prasritas"
+]
+],
+"a": 1,
+"xh": "मधु 2, कल्क 1, कषाय 4, आवाप 2 प्रसृत।",
+"xe": "Honey 2, paste 1, decoction 4, additives 2.",
+"r": "सु.चि. 38 (निरूहक्रमचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार धूम कितने प्रकार का है?",
+"e": "How many types of dhuma does Sushruta describe?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+]
+],
+"a": 2,
+"xh": "प्रायोगिक, स्नैहिक, वैरेचनिक, कासघ्न, वामनीय: 5।",
+"xe": "Five kinds of smoking.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "प्रायोगिक धूमनेत्र कितने अङ्गुल लम्बा है?",
+"e": "How long is the pipe for prayogika dhuma?",
+"o": [
+[
+"48 अङ्गुल",
+"48 fingers"
+],
+[
+"32 अङ्गुल",
+"32 fingers"
+],
+[
+"24 अङ्गुल",
+"24 fingers"
+],
+[
+"16 अङ्गुल",
+"16 fingers"
+]
+],
+"a": 0,
+"xh": "प्रायोगिक 48, स्नैहिक 32 अङ्गुल।",
+"xe": "48 for prayogika, 32 for snaihika.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "कफ रोगियों को नस्य कब देना चाहिए?",
+"e": "When should nasya be given to kapha patients?",
+"o": [
+[
+"अपराह्न",
+"Afternoon"
+],
+[
+"रात्रि",
+"Night"
+],
+[
+"पूर्वाह्न",
+"Forenoon"
+],
+[
+"मध्याह्न",
+"Midday"
+]
+],
+"a": 2,
+"xh": "पूर्वाह्न में कफ, मध्याह्न में पित्त, अपराह्न में वात रोगियों को।",
+"xe": "Forenoon kapha, midday pitta, afternoon vata.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "प्रतिमर्श नस्य कितने कालों में दिया जा सकता है?",
+"e": "Pratimarsha can be used at how many times of day?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+],
+[
+"10",
+"10"
+],
+[
+"14",
+"14"
+]
+],
+"a": 3,
+"xh": "प्रतिमर्श चौदह कालों में: शय्या से उठने पर, दाँत धोने पर आदि।",
+"xe": "Fourteen occasions, from waking to evening.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "चित्त विकार, कृमि और विष में कौन-सा नस्य दिया जाता है?",
+"e": "Which nasya is given in mental disorder, worms and poison?",
+"o": [
+[
+"स्नेह नस्य",
+"Sneha nasya"
+],
+[
+"प्रधमन (चूर्ण)",
+"Pradhamana (powder)"
+],
+[
+"अवपीड",
+"Avapida"
+],
+[
+"प्रतिमर्श",
+"Pratimarsha"
+]
+],
+"a": 1,
+"xh": "इनमें चूर्ण का प्रधमन।",
+"xe": "Powder is blown in (pradhamana).",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कवल कितने प्रकार का है?",
+"e": "How many types of kavala does Sushruta give?",
+"o": [
+[
+"2",
+"2"
+],
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+]
+],
+"a": 2,
+"xh": "स्नैहिक, प्रसादी, शोधी, रोपण: 4।",
+"xe": "Snaihika, prasadi, shodhi, ropana.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "one",
+"q": "मुख में जो मात्रा सुख से घुमाई न जा सके उसे क्या कहते हैं?",
+"e": "A mouthful that cannot be moved around easily is called?",
+"o": [
+[
+"प्रतिसारण",
+"Pratisarana"
+],
+[
+"गण्डूष",
+"Gandusha"
+],
+[
+"मुखालेप",
+"Mukhalepa"
+],
+[
+"कवल",
+"Kavala"
+]
+],
+"a": 1,
+"xh": "घुमाई जा सके वह कवल; न घुमाई जा सके वह गण्डूष।",
+"xe": "Movable is kavala; immovable is gandusha.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कोष्ठ के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about koshtha types are correct?",
+"s": [
+"बहु वात-कफ से क्रूर कोष्ठ",
+"समदोष से मध्यम कोष्ठ",
+"बहुपित्त से क्रूर कोष्ठ"
+],
+"se": [
+"Hard bowel from much vata-kapha",
+"Medium bowel from balanced doshas",
+"Hard bowel from much pitta"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। बहुपित्त से मृदु कोष्ठ होता है।",
+"xe": "Statements 1 and 2 are correct. Much pitta gives a soft bowel.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "विरेचन की तैयारी पर कौन-से कथन सही हैं?",
+"e": "Which statements about preparing for purgation are correct?",
+"s": [
+"पूर्व दिन लघु भोजन",
+"फलाम्ल उष्ण जल पिलाना",
+"श्लेष्मा अधिक हो तब औषध देना"
+],
+"se": [
+"Light food the day before",
+"Give sour fruit warm water",
+"Give the drug when kapha is high"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। श्लेष्मा रहित देखकर औषध मात्रा दें।",
+"xe": "Statements 1 and 2 are correct. Give it when free of kapha.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "राजा के लिए औषध के गुण पर कौन-से कथन सही हैं?",
+"e": "Which qualities should a king's medicine have?",
+"s": [
+"सुखकर और हृद्य",
+"अल्प मात्रा, महागुण",
+"अधिक मात्रा, तीव्र"
+],
+"se": [
+"Pleasant and agreeable",
+"Small dose, great effect",
+"Large dose, harsh"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। व्यापत्ति में अल्प हानि वाला, अल्प मात्रा औषध।",
+"xe": "Statements 1 and 2 are correct. Small dose with little harm on failure.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "बस्ति के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of basti are correct?",
+"s": [
+"बस्ति दो प्रकार: नैरूहिक और स्नैहिक",
+"आस्थापन और निरूह एक ही",
+"अनुवासन और निरूह एक ही"
+],
+"se": [
+"Basti is of two kinds: niruhika and snaihika",
+"Asthapana equals niruha",
+"Anuvasana equals niruha"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। अनुवासन स्नैहिक बस्ति है, निरूह नहीं।",
+"xe": "Statements 1 and 2 are correct. Anuvasana is the oily type.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "किन रोगियों को अनुवासन नहीं देना चाहिए?",
+"e": "Who must not be given anuvasana?",
+"s": [
+"उदरी और प्रमेही",
+"कुष्ठी और स्थूल",
+"वातरोगी कृश"
+],
+"se": [
+"Udara and prameha patients",
+"Kushtha and obese patients",
+"Lean vata patients"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। उदरी, प्रमेही, कुष्ठी, स्थूल अवश्य आस्थापनीय, अनुवास्य नहीं।",
+"xe": "Statements 1 and 2 are correct. They need niruha only.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "बस्ति नेत्र के माप पर कौन-से कथन सही हैं?",
+"e": "Which statements about nozzle sizes are correct?",
+"s": [
+"आठ वर्ष वाले का 8 अङ्गुल",
+"सोलह वर्ष वाले का 10 अङ्गुल",
+"एक वर्ष वाले का 12 अङ्गुल"
+],
+"se": [
+"Age 8: 8 fingers",
+"Age 16: 10 fingers",
+"Age 1: 12 fingers"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। एक वर्ष वाले का 6 अङ्गुल।",
+"xe": "Statements 1 and 2 are correct. Age 1 is 6 fingers.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "बस्ति व्यापद पर कौन-से कथन सही हैं?",
+"e": "Which statements about basti complications are correct?",
+"s": [
+"हीन मात्रा अधिक कार्य नहीं करती",
+"अनुष्ण, अति मात्रा बस्ति आध्मान करती",
+"बहुपुरीष वाले को बस्ति सदा सुरक्षित"
+],
+"se": [
+"Low dose does little",
+"Cool, excessive basti causes bloating",
+"Basti is always safe with much feces"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। बहुपुरीष वाले को दी बस्ति शीघ्र आध्मान करती है।",
+"xe": "Statements 1 and 2 are correct. It causes quick bloating with loaded bowels.",
+"r": "सु.चि. 36 (नेत्रबस्तिव्यापच्चिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अनुवासन के बाद आचार पर कौन-से कथन सही हैं?",
+"e": "Which statements about conduct after anuvasana are correct?",
+"s": [
+"सौ वाक् तक उत्तान रहें",
+"मन्द आयास, मन्द वाणी",
+"तुरन्त व्यायाम करें"
+],
+"se": [
+"Lie supine for 100 matras",
+"Little effort, soft speech",
+"Exercise immediately"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। व्यायाम वर्जित है।",
+"xe": "Statements 1 and 2 are correct. Exercise is avoided.",
+"r": "सु.चि. 37 (अनुवासनोत्तरबस्तिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "न रुकने वाले स्नेह पर कौन-से कथन सही हैं?",
+"e": "Which statements about early-returning oil enema are correct?",
+"s": [
+"न रुकने वाला स्नेहन नहीं करता",
+"दूसरी अल्पतर बस्ति दें",
+"कभी दूसरी बस्ति न दें"
+],
+"se": [
+"Quickly returning oil does not oleate",
+"Give a second smaller one",
+"Never give another"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। दूसरी अल्पतर बस्ति देनी चाहिए।",
+"xe": "Statements 1 and 2 are correct. A second, smaller one is given.",
+"r": "सु.चि. 37 (अनुवासनोत्तरबस्तिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "द्वादश प्रसृत निरूह के घटकों पर कौन-से कथन सही हैं?",
+"e": "Which statements about the 12-prasrita niruha are correct?",
+"s": [
+"मधु 2 प्रसृत",
+"कल्क 1 प्रसृत",
+"कषाय 8 प्रसृत"
+],
+"se": [
+"Honey 2 prasritas",
+"Paste 1 prasrita",
+"Decoction 8 prasritas"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। कषाय 4 प्रसृत।",
+"xe": "Statements 1 and 2 are correct. Decoction is 4 prasritas.",
+"r": "सु.चि. 38 (निरूहक्रमचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "धूम के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about dhuma types are correct?",
+"s": [
+"स्नैहिक धूम वात शमन करता है",
+"वैरेचन धूम श्लेष्मा निकालता है",
+"प्रायोगिक धूम स्निग्ध और शीत है"
+],
+"se": [
+"Snaihika smoke pacifies vata",
+"Vairechana smoke removes kapha",
+"Prayogika smoke is unctuous and cool"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। प्रायोगिक धूम रूक्ष, तीक्ष्ण, उष्ण है।",
+"xe": "Statements 1 and 2 are correct. Prayogika is dry, sharp and hot.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "नस्य के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which are the five forms of nasya?",
+"s": [
+"नस्य, शिरोविरेचन",
+"प्रतिमर्श, अवपीड, प्रधमन",
+"गण्डूष, कवल"
+],
+"se": [
+"Nasya, shirovirechana",
+"Pratimarsha, avapida, pradhamana",
+"Gandusha, kavala"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। गण्डूष-कवल मुख के कर्म हैं।",
+"xe": "Statements 1 and 2 are correct. Gandusha and kavala are oral procedures.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "प्रतिमर्श पर कौन-से कथन सही हैं?",
+"e": "Which statements about pratimarsha are correct?",
+"s": [
+"थोड़ा सूँघने पर स्नेह मुख तक आए वह मात्रा",
+"शय्या से उठकर लेने पर नासा मल नष्ट",
+"इसे केवल रोगी को दें"
+],
+"se": [
+"Dose: a sniff that reaches the mouth",
+"On waking it clears nasal dirt",
+"Only for the sick"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। प्रतिमर्श स्वस्थ के लिए भी दिनचर्या में है।",
+"xe": "Statements 1 and 2 are correct. It is also for the healthy.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अवपीड नस्य पर कौन-से कथन सही हैं?",
+"e": "Which statements about avapida are correct?",
+"s": [
+"अभिष्यन्द, सर्पदंश, संज्ञाहीन में",
+"क्षीण और रक्तपित्त में शर्करा, दूध, घृत आदि",
+"केवल स्वस्थ व्यक्ति में"
+],
+"se": [
+"In abhishyanda, snakebite, unconsciousness",
+"In weak and raktapitta: sugar, milk, ghee etc.",
+"Only in healthy persons"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। अवपीड रोगियों में दिया जाता है।",
+"xe": "Statements 1 and 2 are correct. Avapida is for patients.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कवल शुद्धि के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of proper kavala?",
+"s": [
+"व्याधि का अपचय",
+"मुख लघुता, इन्द्रिय प्रसाद",
+"मुख में भारीपन"
+],
+"se": [
+"Reduction of disease",
+"Lightness of mouth, clear senses",
+"Heaviness of mouth"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। भारीपन अयोग का लक्षण है।",
+"xe": "Statements 1 and 2 are correct. Heaviness indicates improper use.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "match",
+"q": "वय और बस्ति नेत्र के माप का मिलान करें:",
+"e": "Match the age with nozzle length:",
+"A": [
+"1 वर्ष",
+"8 वर्ष",
+"16 वर्ष",
+"25 वर्ष से ऊपर"
+],
+"Ae": [
+"1 year",
+"8 years",
+"16 years",
+"Above 25"
+],
+"B": [
+"10 अङ्गुल",
+"8 अङ्गुल",
+"12 अङ्गुल",
+"6 अङ्गुल"
+],
+"Be": [
+"10 fingers",
+"8 fingers",
+"12 fingers",
+"6 fingers"
+],
+"o": [
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+]
+],
+"a": 1,
+"xh": "6, 8, 10 और 12 अङ्गुल।",
+"xe": "6, 8, 10 and 12 fingers.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "match",
+"q": "धूम प्रकार और धूमनेत्र माप का मिलान करें:",
+"e": "Match the dhuma type with pipe length:",
+"A": [
+"प्रायोगिक",
+"स्नैहिक",
+"वैरेचनिक",
+"कासघ्न-वामनीय"
+],
+"Ae": [
+"Prayogika",
+"Snaihika",
+"Vairechanika",
+"Kasaghna and vamaniya"
+],
+"B": [
+"24 अङ्गुल",
+"48 अङ्गुल",
+"32 अङ्गुल",
+"16 अङ्गुल"
+],
+"Be": [
+"24 fingers",
+"48 fingers",
+"32 fingers",
+"16 fingers"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+]
+],
+"a": 0,
+"xh": "48, 32, 24 और 16 अङ्गुल।",
+"xe": "48, 32, 24 and 16 fingers.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "match",
+"q": "दोष और नस्य काल का मिलान करें:",
+"e": "Match the dosha with the time for nasya:",
+"A": [
+"कफ",
+"पित्त",
+"वात",
+"चित्त विकार"
+],
+"Ae": [
+"Kapha",
+"Pitta",
+"Vata",
+"Mental disorder"
+],
+"B": [
+"मध्याह्न",
+"अपराह्न",
+"प्रधमन",
+"पूर्वाह्न"
+],
+"Be": [
+"Midday",
+"Afternoon",
+"Pradhamana",
+"Forenoon"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 0,
+"xh": "कफ पूर्वाह्न, पित्त मध्याह्न, वात अपराह्न; चित्त विकार में प्रधमन।",
+"xe": "As in Chikitsa 40.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "match",
+"q": "निरूह घटक और मात्रा (द्वादश प्रसृत) का मिलान करें:",
+"e": "Match the niruha ingredient with its quantity:",
+"A": [
+"सैन्धव",
+"मधु",
+"कल्क",
+"कषाय"
+],
+"Ae": [
+"Rock salt",
+"Honey",
+"Paste",
+"Decoction"
+],
+"B": [
+"2 प्रसृत",
+"4 प्रसृत",
+"1 अक्ष",
+"1 प्रसृत"
+],
+"Be": [
+"2 prasritas",
+"4 prasritas",
+"1 aksha",
+"1 prasrita"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+]
+],
+"a": 0,
+"xh": "सैन्धव 1 अक्ष, मधु 2, कल्क 1, कषाय 4 प्रसृत।",
+"xe": "As in Chikitsa 38.",
+"r": "सु.चि. 38 (निरूहक्रमचिकित्सित)"
+},
+{
+"t": "match",
+"q": "कोष्ठ और दोष का मिलान करें:",
+"e": "Match the koshtha with its dosha:",
+"A": [
+"मृदु",
+"क्रूर",
+"मध्यम",
+"दूध से विरेचन"
+],
+"Ae": [
+"Soft",
+"Hard",
+"Medium",
+"Purged by milk"
+],
+"B": [
+"बहु वात-कफ",
+"समदोष",
+"मृदु कोष्ठ",
+"बहुपित्त"
+],
+"Be": [
+"Much vata-kapha",
+"Balanced doshas",
+"Soft bowel",
+"Much pitta"
+],
+"o": [
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "मृदु पित्त, क्रूर वात-कफ, मध्यम समदोष।",
+"xe": "As in Chikitsa 33.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "उदरी और प्रमेही को अनुवासन नहीं देना चाहिए।",
+"Ae": "Udara and prameha patients should not get anuvasana.",
+"R": "स्नेह इनमें दोष और मेद बढ़ाता है।",
+"Re": "Oil increases their doshas and fat.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 35 (नेत्रबस्तिप्रमाणप्रविभागचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "स्नेह नस्य को निगलना चाहिए।",
+"Ae": "Oily nasya should be swallowed.",
+"R": "नस्य में औषध या औषध सिद्ध स्नेह नासिका से दिया जाता है।",
+"Re": "Nasya is given through the nose.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: स्नेह नस्य किसी प्रकार न निगलें। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "प्रातः शय्या से उठकर प्रतिमर्श लेना चाहिए।",
+"Ae": "Pratimarsha should be taken on rising.",
+"R": "यह रात्रि में सञ्चित नासा मल नष्ट कर मन प्रसन्न करता है।",
+"Re": "It clears nasal dirt gathered overnight and cheers the mind.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 40 (धूमनस्यकवलग्रहचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अति मात्रा बस्ति हानिकारक है।",
+"Ae": "An excessive basti is harmful.",
+"R": "बस्ति नेत्र के 6 प्रणिधान दोष हैं।",
+"Re": "There are 6 nozzle insertion faults.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.चि. 36 (नेत्रबस्तिव्यापच्चिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "क्रूर कोष्ठ वाला दूध से ही विरेचित हो जाता है।",
+"Ae": "A person with hard bowels is purged by milk alone.",
+"R": "बहु वात-कफ वाला क्रूर कोष्ठ दुर्विरेच्य होता है।",
+"Re": "A vata-kapha hard bowel is hard to purge.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 33 (वमनविरेचनसाध्योपद्रवचिकित्सित)"
+}
+]
+}

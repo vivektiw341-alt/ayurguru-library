@@ -1,0 +1,1654 @@
+{
+"id": "chikitsa-1",
+"sthana": "चिकित्सा स्थान",
+"en": "Chikitsa Sthana",
+"test": 1,
+"chapters": [
+1,
+8
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "द्विव्रणीय अध्याय में व्रण के दो प्रकार कौन-से हैं?",
+"e": "In Dvivraniya, what are the two kinds of wounds?",
+"o": [
+[
+"साध्य और असाध्य",
+"Curable and incurable"
+],
+[
+"बाह्य और आभ्यन्तर",
+"External and internal"
+],
+[
+"शुद्ध और दुष्ट",
+"Clean and unclean"
+],
+[
+"शारीर और आगन्तु",
+"Sharira and agantu"
+]
+],
+"a": 3,
+"xh": "व्रण शारीर (दोषज) और आगन्तु (चोट से) दो प्रकार के हैं।",
+"xe": "Wounds are sharira (doshic) and agantu (traumatic).",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार व्रण के कितने उपक्रम हैं?",
+"e": "How many therapeutic measures (upakrama) for wounds does Sushruta give?",
+"o": [
+[
+"60",
+"60"
+],
+[
+"36",
+"36"
+],
+[
+"64",
+"64"
+],
+[
+"40",
+"40"
+]
+],
+"a": 0,
+"xh": "अपतर्पण से रक्षाविधान तक व्रण के 60 उपक्रम हैं।",
+"xe": "There are 60 upakramas from apatarpana to raksha.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "व्रण के 60 उपक्रमों में प्रथम उपक्रम कौन-सा है?",
+"e": "Which is the first of the 60 upakramas?",
+"o": [
+[
+"अपतर्पण",
+"Apatarpana"
+],
+[
+"परिषेक",
+"Parisheka"
+],
+[
+"आलेप",
+"Alepa"
+],
+[
+"स्वेद",
+"Sveda"
+]
+],
+"a": 0,
+"xh": "अपतर्पण प्रथम उपक्रम है और सब शोफों में प्रधान है।",
+"xe": "Apatarpana is the first and chief measure in all swellings.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "दोष-उपप्लव के भेद से व्रण संक्षेप में कितने प्रकार का है?",
+"e": "By dosha involvement, wounds are of how many types in brief?",
+"o": [
+[
+"15",
+"15"
+],
+[
+"6",
+"6"
+],
+[
+"20",
+"20"
+],
+[
+"8",
+"8"
+]
+],
+"a": 0,
+"xh": "दोष-उपप्लव के भेद से व्रण संक्षेप में 15 प्रकार का है।",
+"xe": "By doshic combinations wounds are of 15 types.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "जलते घर पर जल डालने की उपमा किस उपक्रम के लिए दी गई है?",
+"e": "The simile of water on a burning house is given for which measure?",
+"o": [
+[
+"उपनाह",
+"Upanaha"
+],
+[
+"अभ्यङ्ग",
+"Abhyanga"
+],
+[
+"आलेप",
+"Alepa"
+],
+[
+"विम्लापन",
+"Vimlapana"
+]
+],
+"a": 2,
+"xh": "जैसे जलते घर पर जल से अग्नि शान्त होती है, वैसे आलेप पीड़ा शान्त करता है।",
+"xe": "As water quenches a burning house, alepa calms pain.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "मधुयुक्त तिल कल्क किस व्रण में संरोहण (रोपण) करता है?",
+"e": "Sesame paste with honey heals which kind of wound?",
+"o": [
+[
+"पूतिमांस रहित, मांसस्थ, न भरने वाले",
+"Clean, fleshy, non-healing"
+],
+[
+"दुर्गन्धित, क्लेदयुक्त",
+"Foul, sloughy"
+],
+[
+"अधिक रक्तस्रावी",
+"Profusely bleeding"
+],
+[
+"मुखरहित पूयगर्भ",
+"Pus-filled without opening"
+]
+],
+"a": 0,
+"xh": "पूतिमांस रहित, मांसस्थ, न भरने वाले व्रणों में मधुयुक्त तिल कल्क रोपण है।",
+"xe": "Sesame-honey paste heals clean, fleshy, non-healing wounds.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "शुक्ल (श्वेत) रहे दुरूढ़ व्रण में कौन-सा कर्म हितकर है?",
+"e": "For a poorly healed wound that remains white, which measure is used?",
+"o": [
+[
+"रोमसञ्जनन",
+"Hair growth"
+],
+[
+"पाण्डुकर्म",
+"Pandukarma"
+],
+[
+"कृष्णकर्म",
+"Krishnakarma (darkening)"
+],
+[
+"लोमशातन",
+"Hair removal"
+]
+],
+"a": 2,
+"xh": "शुक्ल व्रण में कृष्णकर्म; कृष्ण व्रण में पाण्डुकर्म।",
+"xe": "Krishnakarma for a white scar; pandukarma for a dark one.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सद्योव्रण के कितने प्रकार हैं?",
+"e": "How many types of sadyovrana (fresh traumatic wounds) are there?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+]
+],
+"a": 1,
+"xh": "छिन्न, भिन्न, विद्ध, क्षत, पिच्चित और घृष्ट: 6 सद्योव्रण।",
+"xe": "Chhinna, bhinna, viddha, kshata, picchita, ghrishta: 6 types.",
+"r": "सु.चि. 2 (सद्योव्रणचिकित्सित)"
+},
+{
+"t": "one",
+"q": "आमाशयस्थ रक्त होने पर (भिन्न कोष्ठ में) कौन-सा विशेष लक्षण होता है?",
+"e": "With blood collected in the stomach after penetrating injury, what sign occurs?",
+"o": [
+[
+"नासा से रक्त",
+"Nosebleed"
+],
+[
+"गुद से रक्त",
+"Rectal bleeding"
+],
+[
+"मूत्र में रक्त",
+"Blood in urine"
+],
+[
+"रक्त की छर्दि",
+"Vomiting of blood"
+]
+],
+"a": 3,
+"xh": "आमाशयस्थ रक्त में रक्त की छर्दि होती है।",
+"xe": "Blood in the stomach is vomited.",
+"r": "सु.चि. 2 (सद्योव्रणचिकित्सित)"
+},
+{
+"t": "one",
+"q": "भग्न में कुशा (खपच्ची) के लिए किसकी त्वचा प्रयोग नहीं होती?",
+"e": "Which bark is NOT listed for splints in fracture?",
+"o": [
+[
+"मधूक",
+"Madhuka"
+],
+[
+"ककुभ",
+"Kakubha"
+],
+[
+"उदुम्बर",
+"Udumbara"
+],
+[
+"निम्ब",
+"Neem"
+]
+],
+"a": 3,
+"xh": "मधूक, उदुम्बर, अश्वत्थ, पलाश, ककुभ, वंश, सर्ज, वट की त्वचा कुशा हेतु।",
+"xe": "Madhuka, udumbara, ashvattha, palasha, kakubha, bamboo, sarja, vata.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सौम्य ऋतुओं में भग्न बन्धन कितने दिन पर बदला जाता है?",
+"e": "In cool seasons, the fracture bandage is changed every how many days?",
+"o": [
+[
+"10 दिन",
+"10 days"
+],
+[
+"3 दिन",
+"3 days"
+],
+[
+"5 दिन",
+"5 days"
+],
+[
+"7 दिन",
+"7 days"
+]
+],
+"a": 3,
+"xh": "सौम्य में 7, साधारण में 5 और आग्नेय ऋतुओं में 3 दिन पर।",
+"xe": "7 days in cool, 5 in moderate and 3 in hot seasons.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "one",
+"q": "मध्यम वय में भग्न सन्धि कितने समय में स्थिर होती है?",
+"e": "In middle age, how long does a fracture take to unite?",
+"o": [
+[
+"2 मास",
+"2 months"
+],
+[
+"6 सप्ताह",
+"6 weeks"
+],
+[
+"3 मास",
+"3 months"
+],
+[
+"1 मास",
+"1 month"
+]
+],
+"a": 0,
+"xh": "प्रथम वय में 1 मास, मध्यम में 2 मास और उत्तर वय में 3 मास।",
+"xe": "1 month in youth, 2 in middle age, 3 in old age.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "one",
+"q": "भग्न में किस प्रकार का बन्धन प्रशस्त है?",
+"e": "Which kind of bandage is best for a fracture?",
+"o": [
+[
+"अति शिथिल",
+"Very loose"
+],
+[
+"साधारण (सम)",
+"Moderate"
+],
+[
+"अति गाढ़",
+"Very tight"
+],
+[
+"कोई बन्धन नहीं",
+"No bandage"
+]
+],
+"a": 1,
+"xh": "अति शिथिल से सन्धि स्थिर नहीं होती, अति गाढ़ से शोफ-पाक; अतः सम बन्धन।",
+"xe": "Too loose fails, too tight causes swelling; moderate is best.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "one",
+"q": "भग्न रोगी के लिए किसका दूध विशेष कहा गया है?",
+"e": "Whose milk is specially recommended for a fracture patient?",
+"o": [
+[
+"ऊँटनी",
+"Camel"
+],
+[
+"बकरी",
+"Goat"
+],
+[
+"गृष्टि (एक बार ब्याई गाय)",
+"Grishti (cow calved once)"
+],
+[
+"भैंस",
+"Buffalo"
+]
+],
+"a": 2,
+"xh": "गृष्टि का दूध घृत सहित, मधुर औषधों से सिद्ध, भग्न में हितकर।",
+"xe": "Milk of a once-calved cow with ghee and sweet herbs is advised.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "one",
+"q": "आमाशयगत वात में वमन के बाद कौन-सा योग दिया जाता है?",
+"e": "After emesis, which formula is given for vata in the stomach?",
+"o": [
+[
+"त्रिफला",
+"Triphala"
+],
+[
+"योगराज",
+"Yogaraja"
+],
+[
+"गुड़-हरीतकी",
+"Guda-haritaki"
+],
+[
+"षड्धरण योग",
+"Shaddharana yoga"
+]
+],
+"a": 3,
+"xh": "आमाशयगत वात में वमन कराकर सात रात सुखोष्ण जल से षड्धरण योग।",
+"xe": "After emesis, shaddharana with warm water for seven nights.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "शिरोबस्ति में स्नेह कितने काल तक धारण किया जाता है?",
+"e": "For how long is oil held in shirobasti?",
+"o": [
+[
+"100 मात्रा काल",
+"100 matra-kala"
+],
+[
+"1000 मात्रा काल",
+"1000 matra-kala"
+],
+[
+"500 मात्रा काल",
+"500 matra-kala"
+],
+[
+"1 मुहूर्त",
+"1 muhurta"
+]
+],
+"a": 1,
+"xh": "शिरोबस्ति में स्नेह एक हजार मात्रा काल तक धारण करें।",
+"xe": "Oil is held for a thousand matras in shirobasti.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सर्वाङ्ग या एकाङ्ग वात को अकेली कौन-सी क्रिया रोकती है, जैसे पर्वत वायु को?",
+"e": "Which single measure checks vata of whole or part of the body, like a mountain stops wind?",
+"o": [
+[
+"बस्ति",
+"Basti"
+],
+[
+"नस्य",
+"Nasya"
+],
+[
+"रक्तमोक्षण",
+"Bloodletting"
+],
+[
+"वमन",
+"Vamana"
+]
+],
+"a": 0,
+"xh": "अकेली बस्ति वात को वैसे रोकती है जैसे पर्वत वायु वेग को।",
+"xe": "Basti alone checks vata as a mountain stops wind.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार अर्श के साधन उपाय कितने हैं?",
+"e": "According to Sushruta, how many means of treating piles are there?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+]
+],
+"a": 1,
+"xh": "भेषज, क्षार, अग्नि और शस्त्र: 4 उपाय।",
+"xe": "Medicine, alkali, cautery and surgery: 4 means.",
+"r": "सु.चि. 6 (अर्शश्चिकित्सित)"
+},
+{
+"t": "one",
+"q": "नए, अल्प दोष-लिङ्ग-उपद्रव वाले अर्श किससे साध्य हैं?",
+"e": "Recent piles with few signs and complications are treated by?",
+"o": [
+[
+"अग्नि",
+"Cautery"
+],
+[
+"क्षार",
+"Alkali"
+],
+[
+"भेषज",
+"Medicine"
+],
+[
+"शस्त्र",
+"Surgery"
+]
+],
+"a": 2,
+"xh": "नए, अल्प दोष वाले अर्श भेषज साध्य हैं।",
+"xe": "Recent mild piles respond to medicine.",
+"r": "सु.चि. 6 (अर्शश्चिकित्सित)"
+},
+{
+"t": "one",
+"q": "अश्मरी को किसके समान दारुण व्याधि कहा गया है?",
+"e": "Ashmari is called a terrible disease like whom?",
+"o": [
+[
+"यमराज",
+"Yama (god of death)"
+],
+[
+"राक्षस",
+"A demon"
+],
+[
+"सर्प",
+"A serpent"
+],
+[
+"अग्नि",
+"Fire"
+]
+],
+"a": 0,
+"xh": "अश्मरी दारुण व्याधि है, यमराज के समान मानी गई है।",
+"xe": "Ashmari is dreadful, likened to Yama.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अश्मरी छेदन में शस्त्र कहाँ चलाया जाता है?",
+"e": "Where is the incision made for lithotomy?",
+"o": [
+[
+"नाभि के नीचे",
+"Below the navel"
+],
+[
+"वङ्क्षण में",
+"In the groin"
+],
+[
+"सेवनी के वाम पार्श्व में, यव मात्र छोड़कर",
+"Left of the raphe, leaving a barley-grain gap"
+],
+[
+"सेवनी पर ही",
+"On the raphe itself"
+]
+],
+"a": 2,
+"xh": "सेवनी के वाम पार्श्व में यव मात्र छोड़कर अश्मरी प्रमाण शस्त्र चलाएँ।",
+"xe": "Incise left of the raphe, a barley-grain away, sized to the stone.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अश्मरी छेदन में कितने स्रोतज मर्म बचाने चाहिए?",
+"e": "How many channel-marmas must be protected in lithotomy?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"10",
+"10"
+],
+[
+"4",
+"4"
+],
+[
+"8",
+"8"
+]
+],
+"a": 3,
+"xh": "मूत्रवह, शुक्रवह, मुष्कस्रोत, मूत्रप्रसेक, सेवनी, योनि, गुद, बस्ति: 8।",
+"xe": "Eight structures must be spared.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अश्मरी निकालने के बाद मूत्रमार्ग शोधन हेतु क्या भरपेट दिया जाता है?",
+"e": "After lithotomy, what is given in plenty to cleanse the urinary tract?",
+"o": [
+[
+"दूध",
+"Milk"
+],
+[
+"गुड़",
+"Jaggery"
+],
+[
+"तक्र",
+"Buttermilk"
+],
+[
+"मधु",
+"Honey"
+]
+],
+"a": 1,
+"xh": "मूत्रमार्ग शोधन हेतु गुड़ भरपेट दिया जाता है।",
+"xe": "Jaggery is given in plenty.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "one",
+"q": "भगन्दर में असाध्य कौन-सा है?",
+"e": "Which type of fistula-in-ano is incurable?",
+"o": [
+[
+"परिस्रावी",
+"Parisravi"
+],
+[
+"उष्ट्रग्रीव",
+"Ushtragriva"
+],
+[
+"शम्बूकावर्त",
+"Shambukavarta"
+],
+[
+"शतपोनक",
+"Shataponaka"
+]
+],
+"a": 2,
+"xh": "शम्बूकावर्त और शल्यनिमित्त (उन्मार्गी) असाध्य, शेष कृच्छ्रसाध्य।",
+"xe": "Shambukavarta and traumatic (unmargi) are incurable.",
+"r": "सु.चि. 8 (भगन्दरचिकित्सित)"
+},
+{
+"t": "one",
+"q": "भगन्दर पिडका की अपक्व अवस्था में कितने उपक्रम किए जाते हैं?",
+"e": "How many measures are applied to an unripe fistula boil?",
+"o": [
+[
+"60",
+"60"
+],
+[
+"11 (अपतर्पण से विरेचन तक)",
+"11 (apatarpana to virechana)"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+]
+],
+"a": 1,
+"xh": "अपक्व पिडका में अपतर्पण से विरेचन तक 11 उपक्रम।",
+"xe": "Eleven measures from apatarpana to purgation.",
+"r": "सु.चि. 8 (भगन्दरचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "व्रण के शोधन-रोपण द्रव्यरूपों पर कौन-से कथन सही हैं?",
+"e": "Which are among the 7 cleansing-healing forms?",
+"s": [
+"कषाय, वर्ति, कल्क",
+"सर्पि, तैल, रसक्रिया",
+"आलेप, परिषेक, स्वेद"
+],
+"se": [
+"Decoction, wick, paste",
+"Ghee, oil, rasakriya",
+"Plaster, affusion, sudation"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कषाय, वर्ति, कल्क, सर्पि, तैल, रसक्रिया, अवचूर्णन ये 7 हैं।",
+"xe": "Statements 1 and 2 are correct. The 7 are kashaya, varti, kalka, sarpi, taila, rasakriya, avachurnana.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "व्रण पर पत्रदान पर कौन-से कथन सही हैं?",
+"e": "Which statements about leaf dressing are correct?",
+"s": [
+"वातज में एरण्ड, भूर्ज पत्र",
+"रक्त-पित्त में क्षीरवृक्ष पत्र",
+"कफज में निम्ब और अर्क पत्र"
+],
+"se": [
+"Vataja: castor, bhurja leaves",
+"Rakta-pitta: latex-tree leaves",
+"Kaphaja: neem and arka leaves"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। कफज में पाठा, मूर्वा, गुडूची, काकमाची, हरिद्रा, शुकनासा पत्र।",
+"xe": "Statements 1 and 2 are correct. Kaphaja uses patha, murva, guduchi, kakamachi, haridra, shukanasa.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "व्रण के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about vrana are correct?",
+"s": [
+"व्रण 6 मूल वाला है",
+"व्रण 5 लक्षणों से युक्त है",
+"व्रण के उपद्रव 10 गन्ध आदि हैं"
+],
+"se": [
+"A wound has 6 roots",
+"A wound has 5 features",
+"A wound has 10 local complications like smell"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। गन्ध आदि व्रण के उपद्रव 5 हैं।",
+"xe": "Statements 1 and 2 are correct. Local complications like smell are 5.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "भेदन और छेदन के संकेतों पर कौन-से कथन सही हैं?",
+"e": "Which statements about incision and excision are correct?",
+"s": [
+"न पकने वाले, कठिन रोगों में छेदन",
+"अन्तःपूय, मुखरहित, गतियुक्त में भेदन",
+"मर्म पर स्थित में हमेशा शस्त्र से भेदन"
+],
+"se": [
+"Excision for hard non-suppurating lesions",
+"Incision for internal pus, no opening, sinus",
+"Always surgical incision over marmas"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मर्म पर तथा बाल, वृद्ध, भीरु आदि में दारण (औषध से फाड़ना) करें।",
+"xe": "Statements 1 and 2 are correct. Over marmas and in weak patients, use chemical opening (darana).",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "सद्योव्रण के भेदों पर कौन-से कथन सही हैं?",
+"e": "Which are types of sadyovrana?",
+"s": [
+"छिन्न, भिन्न, विद्ध",
+"क्षत, पिच्चित, घृष्ट",
+"दग्ध, विषजन्य"
+],
+"se": [
+"Chhinna, bhinna, viddha",
+"Kshata, picchita, ghrishta",
+"Burn, poison-born"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। सद्योव्रण के 6 भेद पहले दोनों विकल्पों में हैं; दग्ध, विष अलग विषय हैं।",
+"xe": "Statements 1 and 2 are correct. The six are in the first two; burns and poison are separate.",
+"r": "सु.चि. 2 (सद्योव्रणचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "भग्न रोगी के पथ्य-अपथ्य पर कौन-से कथन सही हैं?",
+"e": "Which statements about diet in fractures are correct?",
+"s": [
+"लवण, कटु, क्षार, अम्ल से बचें",
+"शालि, मांसरस, दूध, घी दें",
+"व्यायाम और धूप सेवन लाभकारी है"
+],
+"se": [
+"Avoid salt, pungent, alkali, sour",
+"Give rice, meat soup, milk, ghee",
+"Exercise and sun are beneficial"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। भग्न में व्यायाम, धूप, मैथुन और रूक्ष अन्न वर्जित हैं।",
+"xe": "Statements 1 and 2 are correct. Exercise, sun, sex and dry food are avoided.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "भग्न के कष्टसाध्य होने पर कौन-से कथन सही हैं?",
+"e": "Which make a fracture hard to heal?",
+"s": [
+"अल्पाहारी, असंयमी रोगी",
+"वातप्रकृति रोगी",
+"शिशिर काल"
+],
+"se": [
+"Poor eater, intemperate patient",
+"Vata constitution",
+"Winter season"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। शिशिर काल में भग्न सुखसाध्य होता है।",
+"xe": "Statements 1 and 2 are correct. Fractures heal easily in winter.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "वात के स्थान अनुसार चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about site-wise vata treatment are correct?",
+"s": [
+"पक्वाशयगत में स्नेह-विरेचन और शोधनीय बस्ति",
+"त्वक्-मांस-असृक्-सिरा गत में रक्तमोक्षण",
+"स्नायु-सन्धि-अस्थि गत में केवल वमन"
+],
+"se": [
+"Colon: unctuous purgation and cleansing basti",
+"Skin, flesh, blood, vessels: bloodletting",
+"Sinew, joint, bone: only emesis"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। स्नायु-सन्धि-अस्थिगत में स्नेह, उपनाह, अग्निकर्म, बन्धन, उन्मर्दन।",
+"xe": "Statements 1 and 2 are correct. For sinew, joint and bone: oil, poultice, cautery, bandage, massage.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "साल्वण उपनाह पर कौन-से कथन सही हैं?",
+"e": "Which statements about salvana poultice are correct?",
+"s": [
+"इसमें काकोल्यादि गण और अम्ल द्रव्य होते हैं",
+"आनूप-औदक मांस व स्नेह होते हैं",
+"इसमें लवण वर्जित है"
+],
+"se": [
+"It has kakolyadi group and sour items",
+"It has marshy and aquatic meat and fats",
+"Salt is excluded"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। साल्वण में स्पष्ट लवण होता है, इसलिए यह नाम है।",
+"xe": "Statements 1 and 2 are correct. Salvana contains distinct salt, hence its name.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "वातरक्त पर कौन-से कथन सही हैं?",
+"e": "Which statements about vatarakta are correct?",
+"s": [
+"सुश्रुत उत्तान-गम्भीर दो भेद नहीं मानते",
+"गुड़-हरीतकी का सेवन हितकर",
+"वर्धमान पिप्पली दी जाती है"
+],
+"se": [
+"Sushruta rejects the two types uttana and gambhira",
+"Jaggery with haritaki is useful",
+"Increasing-dose pippali is given"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। तीनों कथन सुश्रुत चिकित्सा 5 के अनुसार सही हैं।",
+"xe": "All three statements are correct. All three are correct per Chikitsa 5.",
+"r": "सु.चि. 5 (महावातव्याधिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "कफाक्रान्त वायु की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which are used for vata covered by kapha?",
+"s": [
+"मूत्र के साथ गुग्गुलु",
+"मूत्र के साथ शिलाजतु",
+"मधुर स्निग्ध भोजन"
+],
+"se": [
+"Guggulu with urine",
+"Shilajatu with urine",
+"Sweet unctuous diet"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मधुर-स्निग्ध भोजन कफ बढ़ाता है; गुग्गुलु या शिलाजतु मूत्र से।",
+"xe": "Statements 1 and 2 are correct. Sweet unctuous diet increases kapha.",
+"r": "सु.चि. 5 (महावातव्याधिचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अर्श के उपायों पर कौन-से कथन सही हैं?",
+"e": "Which statements about treatment of piles are correct?",
+"s": [
+"मृदु, फैले, गहरे, उभरे अर्श में क्षार",
+"कठिन, स्थिर, बड़े अर्श में अग्नि",
+"सभी अर्श में पहले शस्त्र"
+],
+"se": [
+"Soft, spread, deep, raised: alkali",
+"Hard, firm, large: cautery",
+"Surgery first in all piles"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। शस्त्र पतले मूल वाले, उभरे, क्लेदयुक्त अर्श में; सब में पहले नहीं।",
+"xe": "Statements 1 and 2 are correct. Surgery is for thin-based, raised, moist piles, not all.",
+"r": "सु.चि. 6 (अर्शश्चिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अश्मरी छेदन पर कौन-से कथन सही हैं?",
+"e": "Which statements about lithotomy are correct?",
+"s": [
+"यह अन्तिम (जघन्य) उपक्रम है",
+"अश्मरी टूटनी या चूर्ण नहीं होनी चाहिए",
+"मृत तुल्य लक्षण वाले से भी निकालें"
+],
+"se": [
+"It is the last resort",
+"The stone should not break or crumble",
+"Remove even from a moribund patient"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। मृत तुल्य लक्षण हों तो शल्य न निकालें, रोगी मर जाएगा।",
+"xe": "Statements 1 and 2 are correct. Do not operate on a moribund patient.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अश्मरी छेदन में स्रोत क्षति के परिणाम पर कौन-से कथन सही हैं?",
+"e": "Which statements about injury to channels in lithotomy are correct?",
+"s": [
+"मूत्रवह छेद से मूत्रपूर्ण बस्ति से मृत्यु",
+"शुक्रवह छेद से मृत्यु या क्लैब्य",
+"सेवनी छेद से कोई हानि नहीं"
+],
+"se": [
+"Cutting urinary channel: death with filled bladder",
+"Cutting seminal channel: death or impotence",
+"Cutting the raphe is harmless"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। सेवनी भी आठ में से एक है; छेद से पीड़ा होती है।",
+"xe": "Statements 1 and 2 are correct. The raphe is one of the eight to protect.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "शतपोनक भगन्दर पर कौन-से कथन सही हैं?",
+"e": "Which statements about shataponaka fistula are correct?",
+"s": [
+"नाड़ियों के बीच-बीच व्रण करें",
+"अर्धलाङ्गलक, लाङ्गलक, सर्वतोभद्र या गोतीर्थक छेद",
+"सब नाड़ियाँ एक साथ काटकर खुला व्रण करें"
+],
+"se": [
+"Make cuts between the tracts in stages",
+"Use half-plough, plough, sarvatobhadra or gotirthaka cuts",
+"Cut all tracts together into one open wound"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। सब असम्बद्ध नाड़ियाँ एक साथ काटने से गुदा फटती है; खुला व्रण न करें।",
+"xe": "Statements 1 and 2 are correct. Cutting all at once tears the anus; avoid an open wound.",
+"r": "सु.चि. 8 (भगन्दरचिकित्सित)"
+},
+{
+"t": "match",
+"q": "उपक्रम और उसके प्रयोग का मिलान करें:",
+"e": "Match the measure with its use:",
+"A": [
+"विम्लापन",
+"उपनाह",
+"वमन",
+"विरेचन"
+],
+"Ae": [
+"Vimlapana",
+"Upanaha",
+"Vamana",
+"Virechana"
+],
+"B": [
+"वात-पित्त दूषित व्रण",
+"आम और विदग्ध शोफ",
+"उत्सन्न मांस, कफयुक्त व्रण",
+"स्थिर, मन्द पीड़ा वाला शोफ"
+],
+"Be": [
+"Vata-pitta vitiated wound",
+"Raw and ripening swelling",
+"Raised, kapha-laden wound",
+"Firm, mildly painful swelling"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 2,
+"xh": "विम्लापन स्थिर शोफ में, उपनाह आम-विदग्ध में, वमन कफयुक्त उत्सन्न में, विरेचन वात-पित्त दूषित में।",
+"xe": "Vimlapana firm, upanaha raw, vamana kapha, virechana vata-pitta.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "match",
+"q": "भग्न बन्धन परिवर्तन के लिए ऋतु और अन्तराल का मिलान करें:",
+"e": "Match the season with the interval for changing a fracture bandage:",
+"A": [
+"सौम्य ऋतु",
+"साधारण ऋतु",
+"आग्नेय ऋतु",
+"उत्तर वय में सन्धि"
+],
+"Ae": [
+"Cool season",
+"Moderate season",
+"Hot season",
+"Union in old age"
+],
+"B": [
+"3 दिन",
+"5 दिन",
+"7 दिन",
+"3 मास"
+],
+"Be": [
+"3 days",
+"5 days",
+"7 days",
+"3 months"
+],
+"o": [
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+]
+],
+"a": 2,
+"xh": "7, 5, 3 दिन; और वृद्धावस्था में 3 मास।",
+"xe": "7, 5, 3 days; 3 months in old age.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "match",
+"q": "अर्श और उपयुक्त उपाय का मिलान करें:",
+"e": "Match the type of pile with the suitable means:",
+"A": [
+"नया, अल्प दोष",
+"मृदु, फैला, गहरा",
+"कठिन, स्थिर, बड़ा",
+"पतला मूल, उभरा"
+],
+"Ae": [
+"Recent, mild",
+"Soft, spread, deep",
+"Hard, firm, large",
+"Thin base, raised"
+],
+"B": [
+"शस्त्र",
+"अग्नि",
+"भेषज",
+"क्षार"
+],
+"Be": [
+"Surgery",
+"Cautery",
+"Medicine",
+"Alkali"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+]
+],
+"a": 2,
+"xh": "भेषज, क्षार, अग्नि और शस्त्र क्रमशः।",
+"xe": "Medicine, alkali, cautery and surgery respectively.",
+"r": "सु.चि. 6 (अर्शश्चिकित्सित)"
+},
+{
+"t": "match",
+"q": "वात के स्थान और चिकित्सा का मिलान करें:",
+"e": "Match the site of vata with its treatment:",
+"A": [
+"आमाशय",
+"शिर",
+"स्कन्ध, वक्ष, त्रिक",
+"एकाङ्ग"
+],
+"Ae": [
+"Stomach",
+"Head",
+"Shoulder, chest, sacrum",
+"One limb"
+],
+"B": [
+"वमन और नस्य",
+"शिरोबस्ति या रक्तमोक्षण",
+"वमन, षड्धरण",
+"शृङ्ग से रक्तमोक्षण"
+],
+"Be": [
+"Emesis and nasya",
+"Shirobasti or bloodletting",
+"Emesis, shaddharana",
+"Bloodletting by horn"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "आमाशय वमन-षड्धरण, शिर शिरोबस्ति, स्कन्धादि वमन-नस्य और एकाङ्ग में शृङ्ग।",
+"xe": "As listed in Chikitsa 4.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "match",
+"q": "सद्योव्रण और उसके लक्षण का मिलान करें:",
+"e": "Match the fresh wound with its description:",
+"A": [
+"छिन्न",
+"भिन्न",
+"घृष्ट",
+"पिच्चित"
+],
+"Ae": [
+"Chhinna",
+"Bhinna",
+"Ghrishta",
+"Picchita"
+],
+"B": [
+"कुन्त-शक्ति से कोष्ठ भेदन, कुछ स्राव",
+"तिरछा या सीधा विस्तृत, अङ्ग पृथक्",
+"रगड़ से त्वचा उतरना",
+"दबकर कुचला अङ्ग"
+],
+"Be": [
+"Spear wound into a cavity",
+"Long cut, or part severed",
+"Abrasion",
+"Crushed part"
+],
+"o": [
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 0,
+"xh": "छिन्न कटा, भिन्न भेदित, घृष्ट रगड़ा और पिच्चित कुचला।",
+"xe": "Cut, penetrated, abraded and crushed.",
+"r": "सु.चि. 2 (सद्योव्रणचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "व्रण पर बन्धन करना चाहिए।",
+"Ae": "Wounds should be bandaged.",
+"R": "बन्धन से व्रण शुद्ध, मृदु होता है और निःशङ्क भरता है।",
+"Re": "Bandaging cleans, softens and heals the wound safely.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 1 (द्विव्रणीयचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "भग्न में अति गाढ़ बन्धन उचित है।",
+"Ae": "A very tight bandage is right for fractures.",
+"R": "अति गाढ़ बन्धन से त्वचा आदि में शोफ, पीड़ा और पाक होता है।",
+"Re": "A tight bandage causes swelling, pain and suppuration.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है, इसलिए सम बन्धन प्रशस्त है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 3 (भग्नचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अस्थिगत वायु में पाणिमन्थ से अस्थि फाड़कर नाड़ी से वायु चूसी जाती है।",
+"Ae": "For vata in bone, the bone is opened and the air is sucked out with a tube.",
+"R": "पक्वाशयगत वात में शोधनीय बस्तियाँ दी जाती हैं।",
+"Re": "Cleansing enemas are given for vata in the colon.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.चि. 4 (वातव्याधिचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अश्मरी छेदन अन्तिम उपक्रम माना गया है।",
+"Ae": "Lithotomy is regarded as the last resort.",
+"R": "कुशल वैद्य की भी इसमें सिद्धि अनिश्चित है।",
+"Re": "Even a skilled surgeon is not sure of success.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 7 (अश्मरीचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "शतपोनक में खुला व्रण करना चाहिए।",
+"Ae": "An open wound should be made in shataponaka.",
+"R": "असम्बद्ध नाड़ियाँ एक साथ काटने से गुदा से मल-मूत्र बहने लगते हैं।",
+"Re": "Cutting unconnected tracts together makes stool and urine leak.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है और यही खुला व्रण न करने का कारण है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 8 (भगन्दरचिकित्सित)"
+}
+]
+}

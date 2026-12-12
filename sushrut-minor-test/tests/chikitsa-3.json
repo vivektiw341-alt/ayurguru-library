@@ -1,0 +1,1654 @@
+{
+"id": "chikitsa-3",
+"sthana": "चिकित्सा स्थान",
+"en": "Chikitsa Sthana",
+"test": 3,
+"chapters": [
+17,
+24
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "विसर्प में श्रेष्ठ चिकित्सा कौन-सी कही गई है?",
+"e": "What is called the best treatment for visarpa?",
+"o": [
+[
+"उपनाह",
+"Poultice"
+],
+[
+"अग्निकर्म",
+"Cautery"
+],
+[
+"स्वेदन",
+"Sudation"
+],
+[
+"संशोधन और रक्तमोक्षण",
+"Cleansing and bloodletting"
+]
+],
+"a": 3,
+"xh": "संशोधन और रक्तमोक्षण विसर्पों में श्रेष्ठ चिकित्सा है।",
+"xe": "Cleansing and bloodletting are best for visarpa.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "कृश, दुर्बल, भीरु और मर्माश्रित नाड़ीव्रण में किससे छेदन करना चाहिए?",
+"e": "For sinus in lean, weak, timid patients or over marmas, what is used?",
+"o": [
+[
+"क्षारसूत्र",
+"Ksharasutra"
+],
+[
+"अग्नि",
+"Cautery"
+],
+[
+"जलौका",
+"Leech"
+],
+[
+"शस्त्र",
+"Knife"
+]
+],
+"a": 0,
+"xh": "ऐसी नाड़ी को क्षारसूत्र से काटें, शस्त्र से नहीं।",
+"xe": "Use ksharasutra, not the knife.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "क्षारसूत्र डालने से पहले गति (मार्ग) किससे ढूँढी जाती है?",
+"e": "With what is the tract located before passing ksharasutra?",
+"o": [
+[
+"एषणी",
+"Probe (eshani)"
+],
+[
+"अङ्गुली",
+"Finger"
+],
+[
+"शलाका",
+"Rod"
+],
+[
+"सन्दंश",
+"Forceps"
+]
+],
+"a": 0,
+"xh": "एषणी से गति ढूँढकर क्षारसूत्र युक्त सूची गति के अन्त तक रखते हैं।",
+"xe": "A probe locates the tract; a needle carries the thread.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "स्तन्य शोधन हेतु कौन-सी औषध पिलाई जाती है?",
+"e": "Which herb is given to purify breast milk?",
+"o": [
+[
+"भार्गी",
+"Bharngi"
+],
+[
+"शतावरी",
+"Shatavari"
+],
+[
+"विदारी",
+"Vidari"
+],
+[
+"यष्टीमधु",
+"Yashtimadhu"
+]
+],
+"a": 0,
+"xh": "दूध शोधन हेतु भार्गी या आरग्वधादि कषाय मधु सहित।",
+"xe": "Bharngi or aragvadhadi decoction with honey.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अपची निवृत्ति हेतु पार्ष्णि से कितने अङ्गुल मापकर जालवत् ग्रन्थियाँ निकाली जाती हैं?",
+"e": "For apachi, the net-like nodes are removed how many fingers above the heel?",
+"o": [
+[
+"4 अङ्गुल",
+"4 fingers"
+],
+[
+"8 अङ्गुल",
+"8 fingers"
+],
+[
+"12 अङ्गुल",
+"12 fingers"
+],
+[
+"16 अङ्गुल",
+"16 fingers"
+]
+],
+"a": 2,
+"xh": "पार्ष्णि से 12 अङ्गुल मापकर, इन्द्रबस्ति बचाकर।",
+"xe": "Twelve fingers above the heel, sparing indrabasti.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अपची में मणिबन्ध के ऊपर कितनी रेखाएँ दग्ध की जाती हैं?",
+"e": "For apachi, how many lines are cauterised above the wrist?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"2",
+"2"
+],
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+]
+],
+"a": 0,
+"xh": "मणिबन्ध के ऊपर अङ्गुली के अन्तर पर तीन रेखाएँ।",
+"xe": "Three lines a finger apart above the wrist.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "one",
+"q": "मेदोज ग्रन्थि में तिल कल्क लगाकर किससे मसला जाता है?",
+"e": "In medoja granthi, after sesame paste, what is it rubbed with?",
+"o": [
+[
+"पत्थर से",
+"A stone"
+],
+[
+"हाथ से",
+"The hand"
+],
+[
+"अग्नितप्त लोहे से (वस्त्र के ऊपर)",
+"A heated iron over cloth"
+],
+[
+"शृङ्ग से",
+"A horn"
+]
+],
+"a": 2,
+"xh": "दोहरा वस्त्र रखकर अग्नितप्त लोहे से बिना जलाए बार-बार मसलें।",
+"xe": "Rub repeatedly with a heated iron over double cloth without burning.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अर्बुद को पूर्णतः न निकालने पर शेष भाग क्या करता है?",
+"e": "If an arbuda is not removed completely, what does the remnant do?",
+"o": [
+[
+"स्वयं सूख जाता है",
+"Dries up"
+],
+[
+"अग्नि के समान मारता है",
+"Kills like fire"
+],
+[
+"पककर निकल जाता है",
+"Suppurates out"
+],
+[
+"कोई हानि नहीं",
+"No harm"
+]
+],
+"a": 1,
+"xh": "अतः पूर्णतः निकालें; शेष रहे अग्नि के समान मारते हैं।",
+"xe": "Remove fully; remnants kill like fire.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "one",
+"q": "वङ्क्षण में स्थित आन्त्रवृद्धि में किस आकार का दहन किया जाता है?",
+"e": "For inguinal antravriddhi, cautery is done in what shape?",
+"o": [
+[
+"रेखा",
+"Line"
+],
+[
+"स्वस्तिक",
+"Swastika"
+],
+[
+"वृत्त",
+"Circle"
+],
+[
+"अर्धचन्द्र",
+"Half-moon"
+]
+],
+"a": 3,
+"xh": "वङ्क्षण में हो तो अर्धचन्द्र आकार से दग्ध करें।",
+"xe": "Cauterise in a half-moon shape in the groin.",
+"r": "सु.चि. 19 (वृद्ध्युपदंशश्लीपदचिकित्सित)"
+},
+{
+"t": "one",
+"q": "वातज श्लीपद में सिरावेध कहाँ किया जाता है?",
+"e": "Where is venesection done in vataja shlipada?",
+"o": [
+[
+"जानु के नीचे",
+"Below the knee"
+],
+[
+"वङ्क्षण में",
+"In the groin"
+],
+[
+"क्षिप्र मर्म पर",
+"At kshipra"
+],
+[
+"गुल्फ के ऊपर चार अङ्गुल",
+"Four fingers above the ankle"
+]
+],
+"a": 3,
+"xh": "वातज श्लीपद में स्नेह-स्वेद कर गुल्फ के ऊपर चार अङ्गुल पर।",
+"xe": "Four fingers above the ankle after oleation and sudation.",
+"r": "सु.चि. 19 (वृद्ध्युपदंशश्लीपदचिकित्सित)"
+},
+{
+"t": "one",
+"q": "उपदंश को नष्ट करने वाले योग की उपमा किससे दी गई है?",
+"e": "The formula that destroys upadamsha is likened to what?",
+"o": [
+[
+"जल",
+"Water"
+],
+[
+"अग्नि",
+"Fire"
+],
+[
+"सूर्य",
+"The sun"
+],
+[
+"इन्द्र का वज्र",
+"Indra's thunderbolt"
+]
+],
+"a": 3,
+"xh": "उपदंश को ऐसे नष्ट करता है जैसे इन्द्र का वज्र वृक्ष को।",
+"xe": "It destroys upadamsha as Indra's bolt fells a tree.",
+"r": "सु.चि. 19 (वृद्ध्युपदंशश्लीपदचिकित्सित)"
+},
+{
+"t": "one",
+"q": "चिप्प में काटकर स्राव कराने के बाद किस तैल से अभ्यङ्ग किया जाता है?",
+"e": "After draining chippa, which oil is applied?",
+"o": [
+[
+"चक्रतैल",
+"Chakra taila"
+],
+[
+"सर्षप तैल",
+"Mustard oil"
+],
+[
+"वज्रक तैल",
+"Vajraka taila"
+],
+[
+"बला तैल",
+"Bala taila"
+]
+],
+"a": 0,
+"xh": "चक्रतैल अभ्यङ्ग कर सर्ज चूर्ण छिड़कें।",
+"xe": "Apply chakra oil and dust with sarja powder.",
+"r": "सु.चि. 20 (क्षुद्ररोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "दारुणक में धोने के लिए कौन-सा जल प्रशस्त है?",
+"e": "Which wash is best for darunaka (dandruff)?",
+"o": [
+[
+"त्रिफला जल",
+"Triphala water"
+],
+[
+"कोद्रव तृण क्षार जल",
+"Kodrava straw alkali water"
+],
+[
+"निम्ब जल",
+"Neem water"
+],
+[
+"दुग्ध",
+"Milk"
+]
+],
+"a": 1,
+"xh": "दारुणक में सिरावेध, शिरोबस्ति, अभ्यङ्ग; धोने में कोद्रव तृण क्षार जल।",
+"xe": "Kodrava straw alkali water is the wash.",
+"r": "सु.चि. 20 (क्षुद्ररोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "अरुंषिका में रक्त निकालकर किस जल से सींचा जाता है?",
+"e": "After bloodletting in arumshika, it is washed with?",
+"o": [
+[
+"तक्र",
+"Buttermilk"
+],
+[
+"दुग्ध",
+"Milk"
+],
+[
+"निम्ब जल",
+"Neem water"
+],
+[
+"क्षार जल",
+"Alkali water"
+]
+],
+"a": 2,
+"xh": "अरुंषिका में रक्त निकालकर निम्ब जल से सींचें।",
+"xe": "Wash with neem water after bloodletting.",
+"r": "सु.चि. 20 (क्षुद्ररोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "वातज ओष्ठरोग में किस युक्त स्नेह से अभ्यङ्ग किया जाता है?",
+"e": "In vataja lip disease, oil with what is used for massage?",
+"o": [
+[
+"सैन्धव",
+"Rock salt"
+],
+[
+"कर्पूर",
+"Camphor"
+],
+[
+"मधु",
+"Honey"
+],
+[
+"मधूच्छिष्ट (मोम)",
+"Beeswax"
+]
+],
+"a": 3,
+"xh": "मधूच्छिष्ट युक्त चतुर्विध स्नेह से अभ्यङ्ग और नाड़ीस्वेद।",
+"xe": "Four fats with beeswax, then tube sudation.",
+"r": "सु.चि. 22 (मुखरोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "दन्तरोगी को क्या त्यागना चाहिए?",
+"e": "What should a patient with dental disease avoid?",
+"o": [
+[
+"मृदु भोजन",
+"Soft food"
+],
+[
+"अम्ल फल, शीत जल, दन्तधावन",
+"Sour fruit, cold water, brushing"
+],
+[
+"घृत",
+"Ghee"
+],
+[
+"गण्डूष",
+"Gargles"
+]
+],
+"a": 1,
+"xh": "दन्तरोगी अम्ल फल, शीत जल, रूक्ष अन्न, दन्तधावन और कठिन भक्ष्य त्यागे।",
+"xe": "Avoid sour fruit, cold water, dry food, brushing, hard food.",
+"r": "सु.चि. 22 (मुखरोगचिकित्सित)"
+},
+{
+"t": "one",
+"q": "सर्वसर शोफ कितने प्रकार का है?",
+"e": "How many types of generalised swelling are described?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"3",
+"3"
+],
+[
+"9",
+"9"
+],
+[
+"6",
+"6"
+]
+],
+"a": 0,
+"xh": "वात, पित्त, श्लेष्म, सन्निपात और विषनिमित्तज: 5।",
+"xe": "Vata, pitta, kapha, sannipata, poison: 5.",
+"r": "सु.चि. 23 (शोफचिकित्सित)"
+},
+{
+"t": "one",
+"q": "दन्तपवन (दातुन) कितने अङ्गुल लम्बा होना चाहिए?",
+"e": "How long should a tooth-stick be?",
+"o": [
+[
+"8 अङ्गुल",
+"8 fingers"
+],
+[
+"12 अङ्गुल",
+"12 fingers"
+],
+[
+"16 अङ्गुल",
+"16 fingers"
+],
+[
+"6 अङ्गुल",
+"6 fingers"
+]
+],
+"a": 1,
+"xh": "बारह अङ्गुल लम्बा, कनिष्ठिका जितना मोटा, सीधा, गाँठ रहित।",
+"xe": "Twelve fingers long, little-finger thick, straight.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "तिक्त रस वाले दातुनों में श्रेष्ठ कौन-सा है?",
+"e": "Which is best among bitter tooth-sticks?",
+"o": [
+[
+"मधूक",
+"Madhuka"
+],
+[
+"खदिर",
+"Khadira"
+],
+[
+"निम्ब",
+"Neem"
+],
+[
+"करञ्ज",
+"Karanja"
+]
+],
+"a": 2,
+"xh": "तिक्त में निम्ब, कषाय में खदिर, मधुर में मधूक, कटु में करञ्ज श्रेष्ठ।",
+"xe": "Neem bitter, khadira astringent, madhuka sweet, karanja pungent.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कषाय रस वाले दातुनों में श्रेष्ठ कौन-सा है?",
+"e": "Which is best among astringent tooth-sticks?",
+"o": [
+[
+"खदिर",
+"Khadira"
+],
+[
+"निम्ब",
+"Neem"
+],
+[
+"करञ्ज",
+"Karanja"
+],
+[
+"अर्क",
+"Arka"
+]
+],
+"a": 0,
+"xh": "कषाय में खदिर श्रेष्ठ।",
+"xe": "Khadira is best among astringent ones.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "जिह्वा निर्लेखन किस धातु का प्रशस्त है?",
+"e": "A tongue scraper of what material is recommended?",
+"o": [
+[
+"ताम्र",
+"Copper"
+],
+[
+"सीसा",
+"Lead"
+],
+[
+"चाँदी, सोना या वृक्ष",
+"Silver, gold or wood"
+],
+[
+"लोहा",
+"Iron"
+]
+],
+"a": 2,
+"xh": "जिह्वा निर्लेखन चाँदी, सोने या वृक्ष का, मृदु, चिकना।",
+"xe": "Silver, gold or wood, soft and smooth.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार श्रेष्ठ स्रोतोञ्जन कहाँ से उत्पन्न होता है?",
+"e": "Per Sushruta, the best srotonjana comes from where?",
+"o": [
+[
+"हिमालय",
+"Himalaya"
+],
+[
+"कलिङ्ग",
+"Kalinga"
+],
+[
+"मगध",
+"Magadha"
+],
+[
+"सिन्धु",
+"Sindhu"
+]
+],
+"a": 3,
+"xh": "सिन्धु से उत्पन्न विशुद्ध स्रोतोञ्जन श्रेष्ठ।",
+"xe": "Pure srotonjana from Sindhu is best.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "तरुण ज्वरी और अजीर्णी को क्या नहीं करना चाहिए?",
+"e": "What should not be done to a patient with fresh fever or indigestion?",
+"o": [
+[
+"विश्राम",
+"Rest"
+],
+[
+"अभ्यङ्ग",
+"Oil massage"
+],
+[
+"उष्ण जल",
+"Warm water"
+],
+[
+"लङ्घन",
+"Fasting"
+]
+],
+"a": 1,
+"xh": "तरुण ज्वरी और अजीर्णी को अभ्यङ्ग कदापि न करें।",
+"xe": "Never massage in fresh fever or indigestion.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "व्यायाम कितनी शक्ति तक करना चाहिए?",
+"e": "Up to what limit should exercise be done?",
+"o": [
+[
+"थकान तक",
+"Till exhaustion"
+],
+[
+"चौथाई शक्ति",
+"A quarter"
+],
+[
+"बलार्ध (आधी शक्ति)",
+"Half of one's strength"
+],
+[
+"पूर्ण शक्ति",
+"Full strength"
+]
+],
+"a": 2,
+"xh": "व्यायाम बलार्ध तक करना चाहिए।",
+"xe": "Exercise up to half one's strength.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "व्यायामी के पास रोग किस प्रकार नहीं आते?",
+"e": "Diseases do not come near one who exercises, like what?",
+"o": [
+[
+"जैसे सिंह के पास मृग",
+"Like deer near a lion"
+],
+[
+"जैसे गरुड़ के पास सर्प",
+"Like snakes near Garuda"
+],
+[
+"जैसे सूर्य के पास अन्धकार",
+"Like darkness near the sun"
+],
+[
+"जैसे अग्नि के पास जल",
+"Like water near fire"
+]
+],
+"a": 1,
+"xh": "व्यायाम से स्विन्न के पास रोग नहीं आते, जैसे गरुड़ के पास सर्प।",
+"xe": "Diseases avoid him as snakes avoid Garuda.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "क्षारसूत्र विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about the ksharasutra method are correct?",
+"s": [
+"सूत्र के दोनों सिरे मिलाकर गाढ़ बाँधते हैं",
+"क्षार बल देखकर दूसरा सूत्र डालते हैं",
+"एक बार सूत्र डालना पर्याप्त है"
+],
+"se": [
+"Ends of the thread are tied tightly",
+"A new thread is passed as needed",
+"One thread is always enough"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। क्षार बल घटने पर सूत्र बदलते हैं।",
+"xe": "Statements 1 and 2 are correct. The thread is changed as its potency wanes.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "वातज नाड़ी की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about vataja sinus are correct?",
+"s": [
+"पहले उपनाह करें",
+"पूय गति पूरी फाड़ें",
+"केवल शीत लेप करें"
+],
+"se": [
+"First apply poultice",
+"Fully lay open the pus tract",
+"Apply only cold paste"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। फिर तिल-अपामार्ग फल सैन्धव सहित बाँधते हैं।",
+"xe": "Statements 1 and 2 are correct. Then sesame-apamarga with salt is bandaged.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अपची चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about apachi treatment are correct?",
+"s": [
+"पार्ष्णि से 12 अङ्गुल पर जालवत् ग्रन्थि निकालें",
+"इन्द्रबस्ति बचाएँ",
+"मणिबन्ध पर पाँच रेखाएँ दग्ध"
+],
+"se": [
+"Remove net-like nodes 12 fingers above the heel",
+"Spare indrabasti",
+"Five lines cauterised at the wrist"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मणिबन्ध के ऊपर तीन रेखाएँ।",
+"xe": "Statements 1 and 2 are correct. Three lines above the wrist.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "मेदोर्बुद पर कौन-से कथन सही हैं?",
+"e": "Which statements about medoja arbuda are correct?",
+"s": [
+"स्वेदन कर फाड़कर शोधन करें",
+"रक्त निकलने पर शीघ्र सीएँ",
+"इसे कभी न छुएँ"
+],
+"se": [
+"Sweat, incise and cleanse",
+"Suture quickly after bleeding",
+"Never touch it"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। फिर हरिद्रा, गृहधूम, लोध्र आदि चूर्ण लगाते हैं।",
+"xe": "Statements 1 and 2 are correct. Then turmeric, soot, lodhra powder is applied.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "वृद्धि रोगी के अपथ्य पर कौन-से कथन सही हैं?",
+"e": "What should a vriddhi patient avoid?",
+"s": [
+"अश्वादि यान, व्यायाम",
+"मैथुन, वेगनिग्रह",
+"हल्का सुपाच्य भोजन"
+],
+"se": [
+"Riding horses, exercise",
+"Sex, suppressing urges",
+"Light digestible food"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। गुरु भोजन, उपवास, अधिक चलना-बैठना भी त्यागें; हल्का भोजन पथ्य।",
+"xe": "Statements 1 and 2 are correct. Light food is fine.",
+"r": "सु.चि. 19 (वृद्ध्युपदंशश्लीपदचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "उपदंश पर कौन-से कथन सही हैं?",
+"e": "Which statements about upadamsha are correct?",
+"s": [
+"दो उपदंश असाध्य हैं",
+"असाध्य में प्रत्याख्यान कर क्रिया करें",
+"सब उपदंश सुखसाध्य हैं"
+],
+"se": [
+"Two upadamshas are incurable",
+"Treat incurable ones after warning",
+"All are easily curable"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। दो असाध्य कहे गए हैं।",
+"xe": "Statements 1 and 2 are correct. Two are incurable.",
+"r": "सु.चि. 19 (वृद्ध्युपदंशश्लीपदचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "क्षुद्ररोगों की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about minor disease treatment are correct?",
+"s": [
+"विदारिका में विम्लापन और लेप",
+"पाददारी में सिरावेध कर स्वेद-अभ्यङ्ग",
+"इन्द्रलुप्त में केवल वमन"
+],
+"se": [
+"Vidarika: vimlapana and paste",
+"Padadari: venesection, sudation, oil",
+"Indralupta: only emesis"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। इन्द्रलुप्त में तैल अभ्यङ्ग, लेप आदि।",
+"xe": "Statements 1 and 2 are correct. Indralupta uses oils and pastes.",
+"r": "सु.चि. 20 (क्षुद्ररोगचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "परिवर्तिका की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about treating paraphimosis are correct?",
+"s": [
+"घृताभ्यक्त कर स्वेदन और उपनाह",
+"धीरे-धीरे चर्म आगे लाएँ, मणि दबाएँ",
+"तुरन्त शस्त्र से चर्म काटें"
+],
+"se": [
+"Ghee, sudation and poultice",
+"Gently bring the skin forward, press the glans",
+"Cut the skin at once"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। पहले मृदु उपाय, शस्त्र तुरन्त नहीं।",
+"xe": "Statements 1 and 2 are correct. Gentle measures first, not immediate cutting.",
+"r": "सु.चि. 20 (क्षुद्ररोगचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "मुखरोग चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about mouth disease treatment are correct?",
+"s": [
+"शीताद में रक्त निकालकर गण्डूष",
+"गलशुण्डिका को सन्दंश से खींचकर",
+"सब मुखरोग साध्य हैं"
+],
+"se": [
+"Shitada: bloodletting then gargle",
+"Galashundika: pull with forceps",
+"All mouth diseases are curable"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कुछ मुखरोग असाध्य कहे गए हैं।",
+"xe": "Statements 1 and 2 are correct. Some mouth diseases are incurable.",
+"r": "सु.चि. 22 (मुखरोगचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "शोफ के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about features of swelling are correct?",
+"s": [
+"वात शोफ अरुण या कृष्ण, मृदु, अस्थिर",
+"पित्त शोफ पीत या रक्त, शीघ्र फैलने वाला",
+"कफ शोफ शीघ्र फैलने वाला, उष्ण"
+],
+"se": [
+"Vata swelling dark-red, soft, unstable",
+"Pitta swelling yellow-red, spreads fast",
+"Kapha swelling spreads fast and is hot"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कफ शोफ पाण्डु, कठिन, शीत और मन्द फैलने वाला।",
+"xe": "Statements 1 and 2 are correct. Kapha swelling is pale, hard, cold and slow.",
+"r": "सु.चि. 23 (शोफचिकित्सित)"
+},
+{
+"t": "stmt",
+"q": "अभ्यङ्ग के लाभ पर कौन-से कथन सही हैं?",
+"e": "Which are benefits of abhyanga?",
+"s": [
+"मृदुता करता है",
+"कफ-वात रोकता है",
+"कफ बढ़ाता है"
+],
+"se": [
+"Gives softness",
+"Checks kapha and vata",
+"Increases kapha"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। अभ्यङ्ग कफ-वात रोकता है, धातु पुष्टि, मृजा, वर्ण, बल देता है।",
+"xe": "Statements 1 and 2 are correct. It checks kapha-vata and nourishes.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "व्यायाम के लाभों पर कौन-से कथन सही हैं?",
+"e": "Which are benefits of exercise?",
+"s": [
+"स्थौल्य घटाने में उसके समान कुछ नहीं",
+"जरा अचानक नहीं दबाती",
+"विरुद्ध भोजन नहीं पचता"
+],
+"se": [
+"Nothing equals it in reducing obesity",
+"Old age does not come suddenly",
+"Incompatible food cannot be digested"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। नित्य व्यायामी का विरुद्ध भोजन भी पच जाता है।",
+"xe": "Statements 1 and 2 are correct. Even incompatible food is digested by the exerciser.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "व्यायाम किसको नहीं करना चाहिए?",
+"e": "Who should not exercise?",
+"s": [
+"अभी भोजन किया व्यक्ति",
+"स्त्री से क्षीण, तृष्णा-भ्रम पीड़ित",
+"बलवान, स्निग्ध भोजी"
+],
+"se": [
+"One who has just eaten",
+"One depleted by sex, thirsty or giddy",
+"A strong person on unctuous diet"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। बलवान, स्निग्ध भोजी के लिए व्यायाम सदा पथ्य।",
+"xe": "Statements 1 and 2 are correct. Exercise is always good for the strong on unctuous diet.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "दिनचर्या के अन्य अङ्गों पर कौन-से कथन सही हैं?",
+"e": "Which statements about daily routine are correct?",
+"s": [
+"कर्णपूरण कर्ण, शिर, हनु, मन्या शूल नाशक",
+"पादाभ्यङ्ग निद्राकर, चक्षुष्य",
+"शिरोऽभ्यङ्ग से केश झड़ते हैं"
+],
+"se": [
+"Ear oiling relieves ear, head, jaw, neck pain",
+"Foot massage aids sleep and eyes",
+"Head oil makes hair fall"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शिरोऽभ्यङ्ग केश मृदु, लम्बे और घने करता है।",
+"xe": "Statements 1 and 2 are correct. Head oiling makes hair soft, long and thick.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "दातुन पर कौन-से कथन सही हैं?",
+"e": "Which statements about tooth-sticks are correct?",
+"s": [
+"कनिष्ठिका जितना मोटा",
+"सीधा, गाँठ रहित",
+"मधुर में करञ्ज श्रेष्ठ"
+],
+"se": [
+"As thick as the little finger",
+"Straight and knot-free",
+"Karanja is best among sweet ones"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मधुर में मधूक, कटु में करञ्ज।",
+"xe": "Statements 1 and 2 are correct. Madhuka for sweet; karanja for pungent.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "दातुन के रस और श्रेष्ठ वृक्ष का मिलान करें:",
+"e": "Match the taste of tooth-stick with the best tree:",
+"A": [
+"तिक्त",
+"कषाय",
+"मधुर",
+"कटु"
+],
+"Ae": [
+"Bitter",
+"Astringent",
+"Sweet",
+"Pungent"
+],
+"B": [
+"करञ्ज",
+"निम्ब",
+"मधूक",
+"खदिर"
+],
+"Be": [
+"Karanja",
+"Neem",
+"Madhuka",
+"Khadira"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 0,
+"xh": "तिक्त निम्ब, कषाय खदिर, मधुर मधूक, कटु करञ्ज।",
+"xe": "Neem, khadira, madhuka, karanja.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "रोग और विशेष उपाय का मिलान करें:",
+"e": "Match the disease with its special measure:",
+"A": [
+"मर्माश्रित नाड़ी",
+"अपची",
+"वातज श्लीपद",
+"वङ्क्षणगत आन्त्रवृद्धि"
+],
+"Ae": [
+"Sinus over a marma",
+"Apachi",
+"Vataja shlipada",
+"Inguinal hernia"
+],
+"B": [
+"मणिबन्ध पर तीन रेखा दहन",
+"अर्धचन्द्र दहन",
+"गुल्फ से चार अङ्गुल ऊपर सिरावेध",
+"क्षारसूत्र"
+],
+"Be": [
+"Three cautery lines at wrist",
+"Half-moon cautery",
+"Venesection 4 fingers above ankle",
+"Ksharasutra"
+],
+"o": [
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 0,
+"xh": "मर्म नाड़ी क्षारसूत्र, अपची तीन रेखा, श्लीपद सिरावेध, आन्त्रवृद्धि अर्धचन्द्र दहन।",
+"xe": "As in Chikitsa 17–19.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "match",
+"q": "दोष और शोफ के लक्षण का मिलान करें:",
+"e": "Match the dosha with the feature of swelling:",
+"A": [
+"वात",
+"पित्त",
+"कफ",
+"विष"
+],
+"Ae": [
+"Vata",
+"Pitta",
+"Kapha",
+"Poison"
+],
+"B": [
+"पीत-रक्त, शीघ्र फैले, दाह",
+"अरुण-कृष्ण, अस्थिर, तोद",
+"पाण्डु, कठिन, शीत, कण्डू",
+"सर्वसर शोफ का पाँचवाँ भेद"
+],
+"Be": [
+"Yellow-red, fast, burning",
+"Dark-red, shifting, pricking",
+"Pale, hard, cold, itchy",
+"Fifth kind of general swelling"
+],
+"o": [
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+]
+],
+"a": 0,
+"xh": "वात अरुण-अस्थिर, पित्त पीत-शीघ्र, कफ पाण्डु-कठिन; विषज पाँचवाँ।",
+"xe": "As in Chikitsa 23.",
+"r": "सु.चि. 23 (शोफचिकित्सित)"
+},
+{
+"t": "match",
+"q": "दिनचर्या कर्म और लाभ का मिलान करें:",
+"e": "Match the daily practice with its benefit:",
+"A": [
+"कर्णपूरण",
+"पादाभ्यङ्ग",
+"केश प्रसाधनी",
+"व्यायाम"
+],
+"Ae": [
+"Ear oiling",
+"Foot massage",
+"Combing",
+"Exercise"
+],
+"B": [
+"स्थौल्य नाशक",
+"निद्राकर, चक्षुष्य",
+"रज, जन्तु, मल हटाती",
+"हनु, मन्या, कर्ण शूल नाशक"
+],
+"Be": [
+"Reduces obesity",
+"Aids sleep and eyes",
+"Removes dust, lice, dirt",
+"Relieves jaw, neck, ear pain"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+]
+],
+"a": 2,
+"xh": "कर्णपूरण शूल नाशक, पादाभ्यङ्ग निद्राकर, कङ्घी मल हटाती, व्यायाम स्थौल्य घटाता।",
+"xe": "As in Chikitsa 24.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "क्षुद्ररोग और उपाय का मिलान करें:",
+"e": "Match the minor disease with its treatment:",
+"A": [
+"चिप्प",
+"अरुंषिका",
+"दारुणक",
+"विदारिका"
+],
+"Ae": [
+"Chippa",
+"Arumshika",
+"Darunaka",
+"Vidarika"
+],
+"B": [
+"कोद्रव तृण क्षार जल से धोना",
+"रक्त निकालकर निम्ब जल",
+"विम्लापन, लेप",
+"काटकर स्राव, चक्रतैल"
+],
+"Be": [
+"Wash with kodrava alkali",
+"Bloodletting, neem wash",
+"Kneading, paste",
+"Drain, chakra oil"
+],
+"o": [
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+]
+],
+"a": 2,
+"xh": "चिप्प चक्रतैल, अरुंषिका निम्ब जल, दारुणक क्षार जल, विदारिका विम्लापन।",
+"xe": "As in Chikitsa 20.",
+"r": "सु.चि. 20 (क्षुद्ररोगचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मर्माश्रित नाड़ी को शस्त्र से नहीं काटना चाहिए।",
+"Ae": "A sinus over a marma should not be cut with a knife.",
+"R": "क्षारसूत्र धीरे-धीरे काटता है, इसलिए मर्म क्षति का भय कम है।",
+"Re": "Ksharasutra cuts slowly, so marma injury is less likely.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 17 (विसर्पनाडीस्तनरोगचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अर्बुद को पूर्णतः निकालना चाहिए।",
+"Ae": "An arbuda should be removed completely.",
+"R": "शेष रहे अर्बुद अग्नि के समान मारते हैं।",
+"Re": "Remnants kill like fire.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 18 (ग्रन्थ्यपच्यर्बुदगलगण्डचिकित्सित)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "तरुण ज्वरी को अभ्यङ्ग करना चाहिए।",
+"Ae": "A patient with fresh fever should be massaged.",
+"R": "साम दोषों में केवल स्नेह कभी नहीं देना चाहिए।",
+"Re": "Oil alone must never be given when doshas are with ama.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "व्यायामी को शत्रु भी नहीं दबा सकते।",
+"Ae": "Even enemies cannot overpower one who exercises.",
+"R": "दातुन बारह अङ्गुल लम्बा होना चाहिए।",
+"Re": "A tooth-stick should be twelve fingers long.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.चि. 24 (अनागताबाधाप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दन्तरोगी को दन्तधावन नहीं करना चाहिए।",
+"Ae": "A patient with dental disease should not brush the teeth.",
+"R": "दन्तधावन से रोगग्रस्त दन्तमूल में क्षति और पीड़ा बढ़ती है।",
+"Re": "Brushing irritates diseased gums and increases pain.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं; R उचित व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.चि. 22 (मुखरोगचिकित्सित)"
+}
+]
+}
