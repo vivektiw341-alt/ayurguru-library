@@ -1,0 +1,1654 @@
+{
+"id": "kalpa-2",
+"sthana": "कल्प स्थान",
+"en": "Kalpa Sthana",
+"test": 2,
+"chapters": [
+5,
+8
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "शाखा में सर्पदंश होने पर अरिष्टा (बन्धन) कहाँ बाँधी जाती है?",
+"e": "Where is the arishta (tourniquet) tied for a bite on a limb?",
+"o": [
+[
+"दंश के नीचे",
+"Below the bite"
+],
+[
+"हृदय के पास",
+"Near the heart"
+],
+[
+"दंश पर ही",
+"On the bite"
+],
+[
+"दंश के ऊपर चार अङ्गुल",
+"Four fingers above the bite"
+]
+],
+"a": 3,
+"xh": "दंश के ऊपर चार अङ्गुल पर पहले अरिष्टा बाँधें।",
+"xe": "Tie it four fingers above the bite.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "किस सर्प के दंश को कभी दग्ध नहीं करना चाहिए?",
+"e": "Which snake's bite must never be cauterised?",
+"o": [
+[
+"मण्डली",
+"Mandali"
+],
+[
+"राजिमान्",
+"Rajimant"
+],
+[
+"वैकरञ्ज",
+"Vaikaranja"
+],
+[
+"दर्वीकर",
+"Darvikara"
+]
+],
+"a": 0,
+"xh": "पित्त बहुल विष से दंश दाह से फैलता है, अतः मण्डली दंश दग्ध न करें।",
+"xe": "Mandali venom is pitta-rich and spreads with heat.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "सर्प विष में परम क्रिया क्या कही गई है?",
+"e": "What is called the supreme measure in snake poisoning?",
+"o": [
+[
+"रक्त विस्रावण",
+"Bloodletting"
+],
+[
+"अभ्यङ्ग",
+"Massage"
+],
+[
+"स्वेदन",
+"Sudation"
+],
+[
+"लङ्घन",
+"Fasting"
+]
+],
+"a": 0,
+"xh": "रक्त निकालने पर विष निकल जाता है; यही परम क्रिया है।",
+"xe": "Letting blood removes the poison; it is supreme.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "अगद न मिलने पर सर्पदष्ट को क्या दिया जा सकता है?",
+"e": "If antidotes are unavailable, what may be given?",
+"o": [
+[
+"कृष्ण वल्मीक मृत्तिका",
+"Black anthill soil"
+],
+[
+"गोमूत्र",
+"Cow urine"
+],
+[
+"तैल",
+"Oil"
+],
+[
+"सुरा",
+"Wine"
+]
+],
+"a": 0,
+"xh": "अगद के अभाव में कृष्ण वल्मीक मृत्तिका हितकर।",
+"xe": "Black anthill soil is useful.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "दर्वीकर के प्रथम विष वेग में क्या करना चाहिए?",
+"e": "What should be done in the first stage of darvikara venom?",
+"o": [
+[
+"नस्य",
+"Nasya"
+],
+[
+"वमन",
+"Emesis"
+],
+[
+"रक्त निकालें",
+"Let blood"
+],
+[
+"अवपीड",
+"Avapida"
+]
+],
+"a": 2,
+"xh": "प्रथम वेग में रक्त निकालें; द्वितीय में मधु-सर्पि सहित अगद।",
+"xe": "Bloodletting first; antidote with honey-ghee second.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "राजिमान् के प्रथम वेग में रक्त किससे निकाला जाता है?",
+"e": "In rajimant bite, first stage, blood is drawn with what?",
+"o": [
+[
+"अलाबु",
+"Gourd (alabu)"
+],
+[
+"जलौका",
+"Leech"
+],
+[
+"सिरावेध",
+"Venesection"
+],
+[
+"शृङ्ग",
+"Horn"
+]
+],
+"a": 0,
+"xh": "राजिमानों के प्रथम वेग में अलाबु से रक्त निकालें।",
+"xe": "Draw blood with a gourd.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "सर्पदष्ट को क्या नहीं पीना चाहिए?",
+"e": "What should a snake-bitten person not drink?",
+"o": [
+[
+"मधु",
+"Honey"
+],
+[
+"दूध",
+"Milk"
+],
+[
+"तैल, कुलत्थ, मद्य",
+"Oil, horse gram, alcohol"
+],
+[
+"घृत",
+"Ghee"
+]
+],
+"a": 2,
+"xh": "तैल, कुलत्थ, मद्य, सौवीरक न पिए।",
+"xe": "Avoid oil, horse gram, liquor, sauviraka.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "महागद को किसमें रखा जाता है?",
+"e": "In what is mahagada stored?",
+"o": [
+[
+"ताम्र पात्र",
+"A copper pot"
+],
+[
+"गो शृङ्ग",
+"A cow's horn"
+],
+[
+"मिट्टी का घड़ा",
+"An earthen pot"
+],
+[
+"काँच",
+"Glass"
+]
+],
+"a": 1,
+"xh": "चूर्ण मधु युक्त गो शृङ्ग में शृङ्ग ढक्कन से 15 दिन रखें।",
+"xe": "Kept in a cow horn for 15 days.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "one",
+"q": "दुन्दुभि, पताका, तोरण पर लेपने वाला अगद कौन-सा है?",
+"e": "Which antidote is smeared on drums, flags and arches?",
+"o": [
+[
+"कल्याणक घृत",
+"Kalyanaka ghee"
+],
+[
+"महासुगन्धि",
+"Mahasugandhi"
+],
+[
+"महागद",
+"Mahagada"
+],
+[
+"क्षारागद",
+"Ksharagada"
+]
+],
+"a": 3,
+"xh": "क्षारागद से दुन्दुभि लेपकर उसे सुनने, देखने, छूने से विष मुक्ति।",
+"xe": "Ksharagada on drums cures by hearing them.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "one",
+"q": "तक्षक आदि सर्पों के दर्प का अङ्कुश किसे कहा गया है?",
+"e": "Which antidote is called the goad of Takshaka's pride?",
+"o": [
+[
+"कल्याणक घृत",
+"Kalyanaka ghee"
+],
+[
+"ऋषभ अगद",
+"Rishabha agada"
+],
+[
+"अजित अगद",
+"Ajita agada"
+],
+[
+"क्षारागद",
+"Ksharagada"
+]
+],
+"a": 3,
+"xh": "क्षारागद तक्षक आदि मुख्य सर्पों के दर्प का अङ्कुश।",
+"xe": "Ksharagada curbs even Takshaka.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "one",
+"q": "'महासुगन्धि' अगद में कितने अङ्ग (द्रव्य) हैं?",
+"e": "How many ingredients does mahasugandhi agada have?",
+"o": [
+[
+"64",
+"64"
+],
+[
+"108",
+"108"
+],
+[
+"55",
+"55"
+],
+[
+"85",
+"85"
+]
+],
+"a": 3,
+"xh": "पचासी अङ्ग वाला महासुगन्धि सब राज अगदों का राजा।",
+"xe": "Eighty-five ingredients; the king of royal antidotes.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "one",
+"q": "कल्याणक सर्पि किसमें विशेष प्रशस्त है?",
+"e": "In whom is kalyanaka ghee especially praised?",
+"o": [
+[
+"शोषी, अल्पशुक्र, वन्ध्या",
+"Wasting, low semen, infertile women"
+],
+[
+"अर्श",
+"Piles"
+],
+[
+"अतिसार",
+"Diarrhoea"
+],
+[
+"केवल बालक",
+"Only children"
+]
+],
+"a": 0,
+"xh": "कल्याणक शोषी, अल्पशुक्र और वन्ध्याओं में प्रशस्त।",
+"xe": "Praised in wasting, low semen and infertility.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "one",
+"q": "विषार्त में उष्ण छोड़ने का नियम किस विष में लागू नहीं?",
+"e": "The rule of avoiding heat in poisoning does not apply to which?",
+"o": [
+[
+"मूषक विष",
+"Rat poison"
+],
+[
+"कीट विष",
+"Insect poison"
+],
+[
+"सर्प विष",
+"Snake venom"
+],
+[
+"स्थावर विष",
+"Plant poison"
+]
+],
+"a": 1,
+"xh": "कीट विष शीत से बढ़ता है, अतः उसमें उष्ण छोड़ने का नियम नहीं।",
+"xe": "Insect poison grows with cold.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मूषक कितने हैं?",
+"e": "How many kinds of rats does Sushruta list?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"18",
+"18"
+],
+[
+"24",
+"24"
+]
+],
+"a": 2,
+"xh": "लालन, पुत्रक, कृष्ण आदि अठारह मूषक।",
+"xe": "Eighteen rats.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "one",
+"q": "मूषक का विष मुख्यतः किसमें होता है?",
+"e": "Rat poison mainly resides in what?",
+"o": [
+[
+"लाला",
+"Saliva"
+],
+[
+"दृष्टि",
+"Sight"
+],
+[
+"दंष्ट्रा",
+"Fangs"
+],
+[
+"शुक्र",
+"Semen"
+]
+],
+"a": 3,
+"xh": "मूषक शुक्र विष वाले कहे गए।",
+"xe": "Rats are semen-poisoned.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "one",
+"q": "लालन मूषक के दंश से क्या होता है?",
+"e": "What does a lalana rat bite cause?",
+"o": [
+[
+"अन्धता",
+"Blindness"
+],
+[
+"लालास्राव, हिक्का, छर्दि",
+"Salivation, hiccup, vomiting"
+],
+[
+"अतिसार",
+"Diarrhoea"
+],
+[
+"पक्षाघात",
+"Paralysis"
+]
+],
+"a": 1,
+"xh": "लालन से लालास्राव, हिक्का, छर्दि।",
+"xe": "Salivation, hiccup and vomiting.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "one",
+"q": "बिना दष्ट हुए भी जलत्रास वाला रोगी कैसा है?",
+"e": "A patient with hydrophobia even without a bite is?",
+"o": [
+[
+"असाध्य",
+"Incurable"
+],
+[
+"कृच्छ्रसाध्य",
+"Difficult"
+],
+[
+"याप्य",
+"Manageable"
+],
+[
+"सुखसाध्य",
+"Easily curable"
+]
+],
+"a": 0,
+"xh": "बिना दष्ट जलत्रासी भी किसी प्रकार सिद्ध नहीं होता।",
+"xe": "He never recovers.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "one",
+"q": "श्वान आदि का विष संज्ञावह स्रोतों में किस दोष से दूषित वायु से होता है?",
+"e": "In rabid animals, vayu is vitiated by which dosha?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"श्लेष्मा",
+"Kapha"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"मेद",
+"Meda"
+]
+],
+"a": 1,
+"xh": "वायु श्लेष्मा से दूषित होकर संज्ञावह स्रोतों से संज्ञा हरती है।",
+"xe": "Vayu vitiated by kapha clouds consciousness.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कीट कितने प्रकार के हैं?",
+"e": "Sushruta classifies insects into how many groups?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"3",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"2",
+"2"
+]
+],
+"a": 2,
+"xh": "सब कीट चार प्रकार के (वायव्य, आग्नेय, सौम्य, सान्निपातिक)।",
+"xe": "Four groups by dosha.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "one",
+"q": "वायव्य कीट कितने हैं?",
+"e": "How many vata-type insects are there?",
+"o": [
+[
+"18",
+"18"
+],
+[
+"13",
+"13"
+],
+[
+"12",
+"12"
+],
+[
+"24",
+"24"
+]
+],
+"a": 0,
+"xh": "अठारह वायव्य कीट वातप्रकोपक।",
+"xe": "Eighteen vata-type insects.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "one",
+"q": "सौम्य कीट कितने हैं?",
+"e": "How many saumya (kapha-type) insects are there?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"8",
+"8"
+],
+[
+"13",
+"13"
+],
+[
+"18",
+"18"
+]
+],
+"a": 2,
+"xh": "तेरह सौम्य कीट श्लेष्म प्रकोपक।",
+"xe": "Thirteen kapha-type insects.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "one",
+"q": "प्राणनाशक (सान्निपातिक) कीट कितने हैं?",
+"e": "How many life-threatening insects are there?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"4",
+"4"
+],
+[
+"18",
+"18"
+],
+[
+"12",
+"12"
+]
+],
+"a": 3,
+"xh": "बारह प्राणनाशक, जिनके दंश में सर्प समान वेग।",
+"xe": "Twelve, with snake-like stages.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "one",
+"q": "शतपदी कितने प्रकार की है?",
+"e": "How many kinds of centipede are there?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+]
+],
+"a": 1,
+"xh": "परुषा, कृष्णा, चित्रा आदि आठ शतपदी।",
+"xe": "Eight centipedes.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "one",
+"q": "मशक कितने प्रकार के हैं?",
+"e": "How many kinds of mosquito are there?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+]
+],
+"a": 2,
+"xh": "सामुद्र, परिमण्डल, हस्तिमशक, कृष्ण, पार्वतीय: पाँच।",
+"xe": "Five mosquitoes.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "one",
+"q": "किस दंश को स्वेदित नहीं करना चाहिए?",
+"e": "Which sting must not be fomented?",
+"o": [
+[
+"मशक",
+"Mosquito"
+],
+[
+"वृश्चिक",
+"Scorpion"
+],
+[
+"मक्षिका",
+"Fly"
+],
+[
+"मण्डूक",
+"Frog"
+]
+],
+"a": 1,
+"xh": "वृश्चिक दंश को स्वेदित न करें।",
+"xe": "Do not foment a scorpion sting.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "stmt",
+"q": "अरिष्टा बन्धन पर कौन-से कथन सही हैं?",
+"e": "Which statements about arishta are correct?",
+"s": [
+"प्लोत, चर्म या अन्तर्वल्क से बाँधें",
+"अरिष्टा से रोका विष देह में नहीं जाता",
+"रस्सी से बाँधना वर्जित"
+],
+"se": [
+"Tie with cloth, leather or inner bark",
+"Arrested poison does not spread",
+"Tying with rope is forbidden"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मन्त्र से अभिमन्त्रित रस्सी से भी अरिष्टा बाँधते हैं।",
+"xe": "Statements 1 and 2 are correct. A rope with mantras may be used.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "stmt",
+"q": "सर्पदंश की स्थानिक चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about local treatment of snakebite are correct?",
+"s": [
+"आचूषण, छेदन, दाह सर्वत्र पूजित",
+"बन्धन न हो सके तो दंश काटकर दग्ध करें",
+"मण्डली दंश अवश्य दग्ध करें"
+],
+"se": [
+"Suction, excision, cautery are praised",
+"If no tourniquet possible, excise and burn",
+"Always burn a mandali bite"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मण्डली दंश दग्ध न करें।",
+"xe": "Statements 1 and 2 are correct. Never burn a mandali bite.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "stmt",
+"q": "मन्त्र चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about mantra therapy are correct?",
+"s": [
+"सत्य-तप मय मन्त्र अति दुस्तर विष शीघ्र नष्ट करते हैं",
+"मन्त्र ग्रहण में स्त्री, मांस, मधु त्यागें",
+"स्वर-वर्ण हीन मन्त्र भी सिद्ध होते हैं"
+],
+"se": [
+"Mantras of truth and penance destroy poison fast",
+"Learner avoids women, meat, wine",
+"Faulty mantras also work"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। स्वर-वर्ण हीन मन्त्र सिद्ध नहीं होते; अतः अगद क्रम भी योज्य।",
+"xe": "Statements 1 and 2 are correct. Faulty mantras fail; hence antidotes too.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "stmt",
+"q": "सिरावेध पर कौन-से कथन सही हैं?",
+"e": "Which statements about venesection in snakebite are correct?",
+"s": [
+"दंश के चारों ओर सिरा वेध",
+"विष फैलने पर शाखाग्र या ललाट की सिरा",
+"कभी रक्त न निकालें"
+],
+"se": [
+"Puncture veins around the bite",
+"When spread, veins of limb ends or forehead",
+"Never let blood"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रक्त निकालना परम क्रिया है।",
+"xe": "Statements 1 and 2 are correct. Bloodletting is the supreme measure.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "stmt",
+"q": "दर्वीकर वेगों की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about darvikara stage-wise treatment are correct?",
+"s": [
+"तृतीय वेग में नस्य-अञ्जन",
+"चतुर्थ वेग में वमन और यवागू",
+"सप्तम वेग में केवल विश्राम"
+],
+"se": [
+"3rd: nasya and collyrium",
+"4th: emesis and gruel",
+"7th: only rest"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। सप्तम में तीक्ष्ण अवपीड, तीक्ष्ण अञ्जन, मूर्धा पर शस्त्र।",
+"xe": "Statements 1 and 2 are correct. 7th stage needs strong avapida and more.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "stmt",
+"q": "सर्पदष्ट के पथ्य पर कौन-से कथन सही हैं?",
+"e": "Which are wholesome for a snakebite patient?",
+"s": [
+"कोविदार, शिरीष, अर्क खाएँ",
+"दूध, मधु, घृत से अगद",
+"कुलत्थ और मद्य"
+],
+"se": [
+"Eat kovidara, shirisha, arka",
+"Antidotes with milk, honey, ghee",
+"Horse gram and liquor"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कुलत्थ और मद्य वर्जित।",
+"xe": "Statements 1 and 2 are correct. Horse gram and liquor are forbidden.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "stmt",
+"q": "क्षारागद के प्रयोग पर कौन-से कथन सही हैं?",
+"e": "Which are uses of ksharagada?",
+"s": [
+"शर्करा, अश्मरी, अर्श",
+"वातगुल्म, कास, शूल, उदर",
+"केवल नेत्ररोग"
+],
+"se": [
+"Gravel, stone, piles",
+"Vata gulma, cough, colic, udara",
+"Only eye disease"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। क्षारागद अनेक रोगों में और सब विषार्तों में देय।",
+"xe": "Statements 1 and 2 are correct. It is used in many diseases and all poisonings.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "विषार्त के अपथ्य पर कौन-से कथन सही हैं?",
+"e": "What should a poisoned patient avoid?",
+"s": [
+"दिवास्वप्न, मैथुन, व्यायाम",
+"क्रोध, आतप, सुरा, तिल",
+"शीतल जल परिषेक"
+],
+"se": [
+"Day sleep, sex, exercise",
+"Anger, sun, liquor, sesame",
+"Cold water affusion"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। शीत उपचार विषार्त में हितकर (कीट विष छोड़कर)।",
+"xe": "Statements 1 and 2 are correct. Cooling is good except in insect poison.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "महासुगन्धि अगद पर कौन-से कथन सही हैं?",
+"e": "Which statements about mahasugandhi are correct?",
+"s": [
+"यह सब राज अगदों का राजा है",
+"वासुकि के विष को भी नष्ट करता है",
+"इसमें केवल पाँच द्रव्य हैं"
+],
+"se": [
+"It is the king of royal antidotes",
+"It destroys even Vasuki's venom",
+"It has only five ingredients"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। इसमें पचासी द्रव्य हैं।",
+"xe": "Statements 1 and 2 are correct. It has eighty-five ingredients.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "मूषक विष के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of rat poison?",
+"s": [
+"रक्त दूषित होकर ग्रन्थियाँ, शोथ, मण्डल",
+"ज्वर, अरुचि, रोमहर्ष",
+"तत्काल मृत्यु"
+],
+"se": [
+"Vitiated blood with lumps, swelling, patches",
+"Fever, anorexia, horripilation",
+"Instant death"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। मूषक विष सामान्यतः तत्काल नहीं मारता।",
+"xe": "Statements 1 and 2 are correct. Rat poison usually does not kill at once.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "stmt",
+"q": "अलर्क (पागल श्वान) विष पर कौन-से कथन सही हैं?",
+"e": "Which statements about alarka poisoning are correct?",
+"s": [
+"जलत्रास रिष्ट लक्षण है",
+"स्नान के बाद तीक्ष्ण संशोधन दें",
+"व्रण भरने पर विष स्वतः नष्ट हो जाता है"
+],
+"se": [
+"Hydrophobia is a fatal sign",
+"Give strong purification after the bath",
+"Poison vanishes when the wound heals"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अशुद्ध का व्रण भरने पर भी विष कुपित होता है।",
+"xe": "Statements 1 and 2 are correct. In the unpurified, poison flares even after healing.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "stmt",
+"q": "कीटों की उत्पत्ति पर कौन-से कथन सही हैं?",
+"e": "Which statements about the origin of insects are correct?",
+"s": [
+"सर्पों के शुक्र, विष्ठा, मूत्र से",
+"सड़े अण्डे और शव से",
+"केवल जल से"
+],
+"se": [
+"From snakes' semen, feces, urine",
+"From rotten eggs and corpses",
+"Only from water"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कीट सर्पों के शुक्र, विष्ठा, मूत्र, शव, सड़े अण्डे से उत्पन्न।",
+"xe": "Statements 1 and 2 are correct. Insects arise from snake products.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "stmt",
+"q": "मण्डूक दंश पर कौन-से कथन सही हैं?",
+"e": "Which statements about frog bites are correct?",
+"s": [
+"मण्डूक आठ प्रकार के",
+"दंश में कण्डू और मुख से पीला झाग",
+"मण्डूक विष तुरन्त प्राणहर"
+],
+"se": [
+"Frogs are of eight kinds",
+"Itching and yellow froth from mouth",
+"Frog venom kills at once"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। भृकुटी-कोटिक से दाह, छर्दि; सामान्यतः तुरन्त प्राणहर नहीं।",
+"xe": "Statements 1 and 2 are correct. Severe only with bhrikuti-kotika; not instantly fatal.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "stmt",
+"q": "लूता (मकड़ी) पर कौन-से कथन सही हैं?",
+"e": "Which statements about spiders are correct?",
+"s": [
+"आठ कृच्छ्रसाध्य, आठ वर्ज्य",
+"सात प्रकार से विष छोड़ती हैं",
+"सब लूता सुखसाध्य"
+],
+"se": [
+"Eight difficult, eight incurable",
+"Release poison in seven ways",
+"All spiders are easy to treat"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। लूताएँ कृच्छ्रसाध्य और असाध्य दो प्रकार की।",
+"xe": "Statements 1 and 2 are correct. Spiders are difficult or incurable.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "stmt",
+"q": "मक्षिका पर कौन-से कथन सही हैं?",
+"e": "Which statements about flies are correct?",
+"s": [
+"मक्षिका छः प्रकार की",
+"स्थालिका-काषायी से श्याव पिडका, ज्वर",
+"मक्षिका दंश में कोई कण्डू नहीं"
+],
+"se": [
+"Flies are of six kinds",
+"Sthalika-kashayi cause dusky boils, fever",
+"Fly bites never itch"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मक्षिका दंश में कण्डू, शोफ, दाह, रुजा होते हैं।",
+"xe": "Statements 1 and 2 are correct. Fly bites cause itching and swelling.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "match",
+"q": "दर्वीकर विष वेग और चिकित्सा का मिलान करें:",
+"e": "Match the darvikara stage with the treatment:",
+"A": [
+"प्रथम",
+"द्वितीय",
+"तृतीय",
+"चतुर्थ"
+],
+"Ae": [
+"1st",
+"2nd",
+"3rd",
+"4th"
+],
+"B": [
+"वमन, यवागू",
+"मधु-सर्पि सहित अगद",
+"नस्य-अञ्जन",
+"रक्त निकालना"
+],
+"Be": [
+"Emesis, gruel",
+"Antidote with honey-ghee",
+"Nasya and collyrium",
+"Bloodletting"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 0,
+"xh": "सु.क. 5 के अनुसार वेगानुसार चिकित्सा।",
+"xe": "Stage-wise as in Kalpa 5.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "match",
+"q": "कीट वर्ग और संख्या का मिलान करें:",
+"e": "Match the insect group with its number:",
+"A": [
+"वायव्य",
+"सौम्य",
+"प्राणनाशक",
+"मूषक"
+],
+"Ae": [
+"Vata type",
+"Kapha type",
+"Fatal",
+"Rats"
+],
+"B": [
+"13",
+"12",
+"18",
+"18 (मूषक कल्प)"
+],
+"Be": [
+"13",
+"12",
+"18",
+"18 (rat chapter)"
+],
+"o": [
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 3,
+"xh": "वायव्य 18, सौम्य 13, प्राणनाशक 12; मूषक भी 18।",
+"xe": "As in Kalpa 7–8.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "match",
+"q": "जीव और भेद संख्या का मिलान करें:",
+"e": "Match the creature with its number of kinds:",
+"A": [
+"शतपदी",
+"मक्षिका",
+"मशक",
+"कणभ (तीव्र वेदना)"
+],
+"Ae": [
+"Centipede",
+"Fly",
+"Mosquito",
+"Kanabha (severe pain)"
+],
+"B": [
+"5",
+"6",
+"4",
+"8"
+],
+"Be": [
+"5",
+"6",
+"4",
+"8"
+],
+"o": [
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+]
+],
+"a": 1,
+"xh": "शतपदी 8, मक्षिका 6, मशक 5, तीव्र वेदना वाले कणभ 4।",
+"xe": "As in Kalpa 8.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "match",
+"q": "अगद और विशेषता का मिलान करें:",
+"e": "Match the antidote with its feature:",
+"A": [
+"क्षारागद",
+"महासुगन्धि",
+"कल्याणक",
+"महागद"
+],
+"Ae": [
+"Ksharagada",
+"Mahasugandhi",
+"Kalyanaka",
+"Mahagada"
+],
+"B": [
+"85 द्रव्य, राज अगद",
+"ग्रह-अपस्मार नाशक सर्पि",
+"दुन्दुभि पर लेप",
+"गो शृङ्ग में 15 दिन"
+],
+"Be": [
+"85 drugs, royal antidote",
+"Ghee against graha and epilepsy",
+"Smeared on drums",
+"Kept 15 days in cow horn"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 3,
+"xh": "सु.क. 5–6 के अनुसार।",
+"xe": "As in Kalpa 5–6.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "match",
+"q": "जीव और उसके अगद का मिलान करें:",
+"e": "Match the creature with its antidote:",
+"A": [
+"शतपदी",
+"मण्डूक",
+"पिपीलिका-मशक",
+"वृश्चिक"
+],
+"Ae": [
+"Centipede",
+"Frog",
+"Ant and mosquito",
+"Scorpion"
+],
+"B": [
+"गोमूत्र युक्त वल्मीक मृत्तिका",
+"कुङ्कुम, तगर, शिग्रु, हरिद्रा",
+"मेषशृङ्गी, वचा, पाठा",
+"स्वेद वर्जित"
+],
+"Be": [
+"Anthill soil with cow urine",
+"Saffron, tagara, shigru, turmeric",
+"Meshashringi, vacha, patha",
+"No fomentation"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+]
+],
+"a": 1,
+"xh": "सु.क. 8 के अनुसार।",
+"xe": "As in Kalpa 8.",
+"r": "सु.क. 8 (कीटकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मण्डली दंश को दग्ध नहीं करना चाहिए।",
+"Ae": "A mandali bite should not be cauterised.",
+"R": "पित्त बहुल विष से दंश दाह से फैलता है।",
+"Re": "Pitta-rich venom spreads with heat.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सर्प विष में रक्त विस्रावण परम क्रिया है।",
+"Ae": "Bloodletting is the supreme measure in snakebite.",
+"R": "रक्त निकालने पर विष भी निकल जाता है।",
+"Re": "Removing blood removes the poison.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.क. 5 (सर्पदष्टविषचिकित्सितकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कीट विष में शीत उपचार हितकर है।",
+"Ae": "Cooling is good for insect poison.",
+"R": "कीट विष शीत से बढ़ता है।",
+"Re": "Insect poison increases with cold.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.क. 6 (दुन्दुभिस्वनीयकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अशुद्ध अलर्क दष्ट में व्रण भरने पर भी विष कुपित हो सकता है।",
+"Ae": "In an unpurified rabid-dog bite, poison may flare after healing.",
+"R": "मूषक अठारह प्रकार के हैं।",
+"Re": "Rats are of eighteen kinds.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.क. 7 (मूषिककल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "वृश्चिक दंश को स्वेदित करना चाहिए।",
+"Ae": "A scorpion sting should be fomented.",
+"R": "वृश्चिक दंश में वेदना, कम्पन, गात्र स्तम्भ होते हैं।",
+"Re": "Scorpion stings cause pain, tremor and stiffness.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.क. 8 (कीटकल्प)"
+}
+]
+}

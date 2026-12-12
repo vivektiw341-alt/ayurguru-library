@@ -1,0 +1,1654 @@
+{
+"id": "kalpa-1",
+"sthana": "कल्प स्थान",
+"en": "Kalpa Sthana",
+"test": 1,
+"chapters": [
+1,
+4
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "राजा की रसोई (महानस) में किसे अध्यक्ष नियुक्त करना चाहिए?",
+"e": "Who should be appointed head of the royal kitchen?",
+"o": [
+[
+"सेनापति",
+"The army chief"
+],
+[
+"पुरोहित",
+"The priest"
+],
+[
+"प्रधान रसोइया",
+"The head cook"
+],
+[
+"गुणवान वैद्य",
+"A qualified physician"
+]
+],
+"a": 3,
+"xh": "सदा अगद पास रखने वाले गुणवान वैद्य को महानस में नियुक्त करें।",
+"xe": "A qualified physician carrying antidotes heads the kitchen.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "one",
+"q": "विषयुक्त अन्न अग्नि में डालने पर ज्वाला कैसी होती है?",
+"e": "What does the flame look like when poisoned food is put in fire?",
+"o": [
+[
+"मयूर कण्ठ जैसी नीली",
+"Blue like a peacock's neck"
+],
+[
+"पीली",
+"Yellow"
+],
+[
+"धूम रहित",
+"Smokeless"
+],
+[
+"श्वेत",
+"White"
+]
+],
+"a": 0,
+"xh": "अग्नि चटचट करती है, मयूर कण्ठ जैसी, भिन्न ज्वाला, तीक्ष्ण धूम।",
+"xe": "It crackles, turns peacock-blue with sharp smoke.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "one",
+"q": "विषयुक्त अन्न देखकर किस पक्षी के नेत्रों की लाली हट जाती है?",
+"e": "Seeing poisoned food, whose eyes lose their redness?",
+"o": [
+[
+"चकोर",
+"Chakora"
+],
+[
+"हंस",
+"Swan"
+],
+[
+"मयूर",
+"Peacock"
+],
+[
+"कोकिल",
+"Cuckoo"
+]
+],
+"a": 0,
+"xh": "चकोर के नेत्रों का वैराग्य (लाली हटना) होता है।",
+"xe": "The chakora's eyes lose colour.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "one",
+"q": "विषयुक्त अन्न देखकर कौन-सा पक्षी मर जाता है?",
+"e": "Which bird dies on seeing poisoned food?",
+"o": [
+[
+"जीवजीवक",
+"Jivajivaka"
+],
+[
+"शुक",
+"Parrot"
+],
+[
+"हंस",
+"Swan"
+],
+[
+"क्रौञ्च",
+"Krauncha"
+]
+],
+"a": 0,
+"xh": "विषयुक्त अन्न देखकर जीवजीवक मरते हैं।",
+"xe": "The jivajivaka dies.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "one",
+"q": "विषयुक्त अन्न देखकर कौन-सा पशु विष्ठा छोड़ता है?",
+"e": "Which animal passes stool on seeing poisoned food?",
+"o": [
+[
+"मयूर",
+"Peacock"
+],
+[
+"पृषत",
+"Spotted deer"
+],
+[
+"मर्कट",
+"Monkey"
+],
+[
+"बिडाल",
+"Cat"
+]
+],
+"a": 2,
+"xh": "पृषत आँसू छोड़ता है, मर्कट विष्ठा छोड़ता है।",
+"xe": "The deer sheds tears; the monkey passes stool.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "one",
+"q": "हाथ में विषयुक्त अन्न आने पर क्या होता है?",
+"e": "What happens when poisoned food touches the hand?",
+"o": [
+[
+"हाथ में दाह, नख गिरना",
+"Burning of hand, nails fall"
+],
+[
+"कोई लक्षण नहीं",
+"No sign"
+],
+[
+"हाथ शीतल",
+"Hand turns cold"
+],
+[
+"केवल कण्डू",
+"Only itching"
+]
+],
+"a": 0,
+"xh": "हाथ में दाह और नखों का गिरना होता है।",
+"xe": "Burning of the hand and shedding of nails.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार विष के दो प्रकार कौन-से हैं?",
+"e": "Per Sushruta, what are the two kinds of poison?",
+"o": [
+[
+"तीक्ष्ण और मृदु",
+"Sharp and mild"
+],
+[
+"कृत्रिम और अकृत्रिम",
+"Artificial and natural"
+],
+[
+"स्थावर और जङ्गम",
+"Sthavara and jangama"
+],
+[
+"दिव्य और भौम",
+"Divine and earthly"
+]
+],
+"a": 2,
+"xh": "विष दो प्रकार: स्थावर (वनस्पति-खनिज) और जङ्गम (प्राणिज)।",
+"xe": "Plant-mineral (sthavara) and animal (jangama).",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "स्थावर विष के अधिष्ठान कितने हैं?",
+"e": "How many sources (adhishthana) of sthavara poison are there?",
+"o": [
+[
+"16",
+"16"
+],
+[
+"10",
+"10"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xh": "मूल, पत्र, फल, पुष्प, त्वक्, क्षीर, सार, निर्यास, धातु, कन्द: 10।",
+"xe": "Root, leaf, fruit, flower, bark, latex, heartwood, resin, mineral, tuber.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार स्थावर विष कुल कितने हैं?",
+"e": "How many sthavara poisons in all does Sushruta list?",
+"o": [
+[
+"60",
+"60"
+],
+[
+"44",
+"44"
+],
+[
+"50",
+"50"
+],
+[
+"55",
+"55"
+]
+],
+"a": 3,
+"xh": "सब अधिष्ठानों को मिलाकर कुल 55 स्थावर विष।",
+"xe": "55 plant and mineral poisons in all.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "कन्द विष कितने हैं?",
+"e": "How many tuber (kanda) poisons are there?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"7",
+"7"
+],
+[
+"8",
+"8"
+],
+[
+"13",
+"13"
+]
+],
+"a": 3,
+"xh": "कालकूट, वत्सनाभ आदि 13 कन्द विष।",
+"xe": "Thirteen, including kalakuta and vatsanabha.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "मूल विष कितने हैं?",
+"e": "How many root poisons are there?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"12",
+"12"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+]
+],
+"a": 3,
+"xh": "क्लीतक, अश्वमार, गुञ्जा आदि 8 मूल विष।",
+"xe": "Eight root poisons.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "वत्सनाभ कितने प्रकार का कहा गया है?",
+"e": "Vatsanabha is said to be of how many kinds?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"1",
+"1"
+],
+[
+"6",
+"6"
+],
+[
+"2",
+"2"
+]
+],
+"a": 0,
+"xh": "वत्सनाभ चार, मुस्तक दो, सर्षप छः प्रकार।",
+"xe": "Vatsanabha 4, mustaka 2, sarshapa 6.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "कालकूट विष का विशेष लक्षण क्या है?",
+"e": "What is the special sign of kalakuta poison?",
+"o": [
+[
+"हृदय में ग्रन्थि",
+"Lump in the heart"
+],
+[
+"स्पर्श अज्ञान, कम्प, स्तम्भ",
+"Loss of touch, tremor, stiffness"
+],
+[
+"ग्रीवा स्तम्भ, पीत नेत्र",
+"Neck stiffness, yellow eyes"
+],
+[
+"उदर वृद्धि",
+"Abdominal swelling"
+]
+],
+"a": 1,
+"xh": "कालकूट में स्पर्श अज्ञान, कम्प, स्तम्भ।",
+"xe": "Kalakuta: numbness, tremor, stiffness.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "वत्सनाभ विष का विशेष लक्षण क्या है?",
+"e": "What is the special sign of vatsanabha poison?",
+"o": [
+[
+"वाक्सङ्ग",
+"Speech arrest"
+],
+[
+"स्पर्श अज्ञान",
+"Numbness"
+],
+[
+"ग्रीवा स्तम्भ, मल-मूत्र-नेत्र पीतता",
+"Neck stiffness, yellow stool, urine, eyes"
+],
+[
+"देर से श्वास",
+"Slow breathing"
+]
+],
+"a": 2,
+"xh": "वत्सनाभ में ग्रीवा स्तम्भ और मल-मूत्र-नेत्र पीतता।",
+"xe": "Vatsanabha: neck stiffness and yellowness.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "विष के कितने गुण बताए गए हैं?",
+"e": "How many properties of poison are described?",
+"o": [
+[
+"20",
+"20"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+],
+[
+"10",
+"10"
+]
+],
+"a": 3,
+"xh": "रूक्ष, उष्ण, तीक्ष्ण, सूक्ष्म, आशु, व्यवायी, विकाशी, विशद, लघु, अपाकी: 10।",
+"xe": "Ten properties.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "अल्प वीर्य होने से न मारने वाला, कफ से आवृत होकर वर्षों रहने वाला विष क्या कहलाता है?",
+"e": "A weak poison that does not kill but stays for years covered by kapha is called?",
+"o": [
+[
+"गरविष",
+"Garavisha"
+],
+[
+"दूषीविष",
+"Dushivisha"
+],
+[
+"कन्द विष",
+"Tuber poison"
+],
+[
+"कृत्रिम विष",
+"Artificial poison"
+]
+],
+"a": 1,
+"xh": "ऐसा विष दूषीविष बन जाता है।",
+"xe": "It becomes dushivisha.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "स्थावर विष के प्रथम वेग में क्या होता है?",
+"e": "What occurs in the first stage of sthavara poisoning?",
+"o": [
+[
+"जीभ श्याव, स्तब्ध, मूर्च्छा, श्वास",
+"Dusky stiff tongue, fainting, dyspnoea"
+],
+[
+"हिक्का",
+"Hiccup"
+],
+[
+"मृत्यु",
+"Death"
+],
+[
+"शिर अति भारी",
+"Very heavy head"
+]
+],
+"a": 0,
+"xh": "प्रथम वेग में जीभ श्याव, स्तब्ध, मूर्च्छा और श्वास।",
+"xe": "Dusky stiff tongue, fainting and dyspnoea.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "जङ्गम विष के कितने अधिष्ठान हैं?",
+"e": "How many sources of animal poison are there?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"16",
+"16"
+],
+[
+"12",
+"12"
+],
+[
+"8",
+"8"
+]
+],
+"a": 1,
+"xh": "दृष्टि, निःश्वास, दंष्ट्रा, नख आदि 16 अधिष्ठान।",
+"xe": "Sixteen, from sight and breath to corpse.",
+"r": "सु.क. 3 (जङ्गमविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "दृष्टि और निःश्वास विष किसमें होता है?",
+"e": "Poison in sight and breath belongs to which?",
+"o": [
+[
+"वृश्चिक",
+"Scorpions"
+],
+[
+"भौम सर्प",
+"Earthly snakes"
+],
+[
+"दिव्य सर्प",
+"Divine serpents"
+],
+[
+"मूषक",
+"Rats"
+]
+],
+"a": 2,
+"xh": "दृष्टि-निःश्वास विष दिव्य सर्पों में; भौम सर्पों में दंष्ट्रा विष।",
+"xe": "Divine serpents; earthly ones have fang poison.",
+"r": "सु.क. 3 (जङ्गमविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "'विष' नाम का कारण क्या बताया गया है?",
+"e": "What is given as the reason for the name 'visha'?",
+"o": [
+[
+"विषाद उत्पन्न करना",
+"It causes despair (vishada)"
+],
+[
+"विष्णु से उत्पत्ति",
+"Origin from Vishnu"
+],
+[
+"विशेष गुण",
+"Special quality"
+],
+[
+"विस्तार",
+"Spreading"
+]
+],
+"a": 0,
+"xh": "देवताओं को विषाद उत्पन्न करने से 'विष' कहलाया।",
+"xe": "It caused despair to the gods, hence 'visha'.",
+"r": "सु.क. 3 (जङ्गमविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार सर्प कुल कितने हैं?",
+"e": "According to Sushruta, how many kinds of snakes are there?",
+"o": [
+[
+"100",
+"100"
+],
+[
+"64",
+"64"
+],
+[
+"80",
+"80"
+],
+[
+"70",
+"70"
+]
+],
+"a": 2,
+"xh": "सर्प अस्सी हैं, पाँच प्रकार से विभक्त।",
+"xe": "Eighty snakes in five groups.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "दर्वीकर सर्प कितने हैं?",
+"e": "How many darvikara snakes are there?",
+"o": [
+[
+"22",
+"22"
+],
+[
+"12",
+"12"
+],
+[
+"10",
+"10"
+],
+[
+"26",
+"26"
+]
+],
+"a": 3,
+"xh": "दर्वीकर 26, मण्डली 22, राजिमान् 10, निर्विष 12, वैकरञ्ज 3।",
+"xe": "Darvikara 26, mandali 22, rajimant 10, non-poisonous 12, vaikaranja 3.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "मण्डली सर्पों का विष किस दोष को कुपित करता है?",
+"e": "Mandali snake venom aggravates which dosha?",
+"o": [
+[
+"कफ",
+"Kapha"
+],
+[
+"पित्त",
+"Pitta"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"वात",
+"Vata"
+]
+],
+"a": 1,
+"xh": "दर्वीकर वात, मण्डली पित्त, राजिमान् कफ।",
+"xe": "Darvikara vata, mandali pitta, rajimant kapha.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "दिन में कौन-से सर्प घूमते हैं?",
+"e": "Which snakes roam during the day?",
+"o": [
+[
+"वैकरञ्ज",
+"Vaikaranja"
+],
+[
+"राजिमान्",
+"Rajimant"
+],
+[
+"दर्वीकर",
+"Darvikara"
+],
+[
+"मण्डली",
+"Mandali"
+]
+],
+"a": 2,
+"xh": "दिन में दर्वीकर, रात्रि में मण्डली, अन्तिम प्रहर में राजिमान्।",
+"xe": "Darvikara by day, mandali at night, rajimant late night.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "one",
+"q": "सब सर्पों के विष के कितने वेग हैं?",
+"e": "How many stages (vega) of snake venom are there?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"7",
+"7"
+],
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+]
+],
+"a": 1,
+"xh": "सब सर्पों के विष के सात वेग।",
+"xe": "Seven stages for all snakes.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "विषदाता के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of a poisoner?",
+"s": [
+"पूछने पर उत्तर नहीं देता",
+"अङ्गुलियाँ चटकाता, भूमि कुरेदता",
+"शान्त और स्थिर रहता है"
+],
+"se": [
+"Does not answer when asked",
+"Cracks fingers, scratches the ground",
+"Remains calm and steady"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। विषदाता घबराता, काँपता, विवर्ण मुख होता है।",
+"xe": "Statements 1 and 2 are correct. He is nervous, trembling and pale.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "stmt",
+"q": "विष के प्रति पशु-पक्षियों की प्रतिक्रिया पर कौन-से कथन सही हैं?",
+"e": "Which statements about reactions of animals to poison are correct?",
+"s": [
+"कोकिल का स्वर विकृत",
+"क्रौञ्च मद को प्राप्त",
+"हंस मौन हो जाता है"
+],
+"se": [
+"The cuckoo's voice changes",
+"The krauncha becomes intoxicated",
+"The swan falls silent"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। हंस अधिक क्ष्वेड (शब्द) करता है।",
+"xe": "Statements 1 and 2 are correct. The swan cries more.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "stmt",
+"q": "विषयुक्त अन्न की भाप से कौन-से लक्षण होते हैं?",
+"e": "Which signs arise from vapour of poisoned food?",
+"s": [
+"हृदय पीड़ा",
+"नेत्र भ्रम, शिरोदुःख",
+"अतिसार"
+],
+"se": [
+"Chest pain",
+"Giddy eyes, headache",
+"Diarrhoea"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। भाप से हृदय पीड़ा, नेत्र भ्रम, शिरोदुःख होते हैं।",
+"xe": "Statements 1 and 2 are correct. Vapour causes chest pain, giddiness, headache.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "stmt",
+"q": "स्थावर विषों की संख्या पर कौन-से कथन सही हैं?",
+"e": "Which statements about counts of sthavara poisons are correct?",
+"s": [
+"फल विष 12",
+"पत्र विष 5",
+"धातु विष 5"
+],
+"se": [
+"12 fruit poisons",
+"5 leaf poisons",
+"5 mineral poisons"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। धातु विष 2 हैं: फेनाश्म भस्म और हरताल।",
+"xe": "Statements 1 and 2 are correct. Mineral poisons are 2.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "अधिष्ठान अनुसार विष लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about signs by source are correct?",
+"s": [
+"मूल विष से उद्वेष्टन, प्रलाप, मोह",
+"फल विष से मुष्कशोफ, दाह, अन्नद्वेष",
+"पुष्प विष से ग्रीवा स्तम्भ"
+],
+"se": [
+"Root: writhing, delirium, stupor",
+"Fruit: scrotal swelling, burning, anorexia",
+"Flower: neck stiffness"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। पुष्प विष से छर्दि, आध्मान, मोह।",
+"xe": "Statements 1 and 2 are correct. Flower poisons cause vomiting, bloating, stupor.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "विष के गुणों के कर्म पर कौन-से कथन सही हैं?",
+"e": "Which statements about actions of poison's properties are correct?",
+"s": [
+"रूक्षता से वायु कुपित",
+"उष्णता से रक्त सहित पित्त कुपित",
+"लघुता से सुचिकित्स्य"
+],
+"se": [
+"Dryness aggravates vata",
+"Heat aggravates pitta with blood",
+"Lightness makes it easy to treat"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। लघुता से दुश्चिकित्स्य होता है।",
+"xe": "Statements 1 and 2 are correct. Lightness makes it hard to treat.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "दूषीविष पर कौन-से कथन सही हैं?",
+"e": "Which statements about dushivisha are correct?",
+"s": [
+"कफ से आवृत होकर वर्षों रहता है",
+"शीत, वायु, दुर्दिन में शीघ्र कुपित",
+"यह तुरन्त मारता है"
+],
+"se": [
+"Stays for years covered by kapha",
+"Flares in cold, wind, cloudy days",
+"It kills at once"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। अल्प वीर्य होने से मारता नहीं।",
+"xe": "Statements 1 and 2 are correct. Being weak, it does not kill.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "कन्द विषों के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about tuber poisons are correct?",
+"s": [
+"हालाहल से देर से श्वास, श्यावता",
+"महाविष से हृदय में ग्रन्थि, शूल",
+"मुस्तक से मल भेद"
+],
+"se": [
+"Halahala: slow breathing, duskiness",
+"Mahavisha: lump in heart, pain",
+"Mustaka: loose stools"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मुस्तक से गात्र स्तम्भ और कम्प।",
+"xe": "Statements 1 and 2 are correct. Mustaka causes stiffness and tremor.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "जङ्गम विष के अधिष्ठानों पर कौन-से कथन सही हैं?",
+"e": "Which are sources of animal poison?",
+"s": [
+"दृष्टि, निःश्वास, दंष्ट्रा",
+"लाला, आर्तव, शव",
+"मूल, पत्र, फल"
+],
+"se": [
+"Sight, breath, fang",
+"Saliva, menses, corpse",
+"Root, leaf, fruit"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मूल, पत्र, फल स्थावर विष के अधिष्ठान हैं।",
+"xe": "Statements 1 and 2 are correct. Root, leaf and fruit are plant sources.",
+"r": "सु.क. 3 (जङ्गमविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "असाध्य विष रोगी के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of an incurable poisoned patient?",
+"s": [
+"शस्त्र क्षत से रक्त न निकले",
+"कशा से रेखाएँ न उठें",
+"दंश स्थान पर सामान्य शोथ"
+],
+"se": [
+"No bleeding from a knife cut",
+"No weals from a whip",
+"Ordinary swelling at the bite"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। सामान्य शोथ असाध्यता का लक्षण नहीं।",
+"xe": "Statements 1 and 2 are correct. Ordinary swelling is not a sign of incurability.",
+"r": "सु.क. 3 (जङ्गमविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "दंश के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about kinds of bite are correct?",
+"s": [
+"सर्पित: गहरे दन्त पद, शोथ",
+"रदित: लाल-नीली रेखाएँ, अल्प विष",
+"निर्विष: अत्यधिक शोथ"
+],
+"se": [
+"Sarpita: deep fang marks, swelling",
+"Radita: coloured lines, little venom",
+"Nirvisha: severe swelling"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। निर्विष दंश शोथ रहित होता है।",
+"xe": "Statements 1 and 2 are correct. A non-venomous bite has no swelling.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "अल्प विष वाले सर्प कौन-से हैं?",
+"e": "Which snakes have little venom?",
+"s": [
+"नकुल से घबराए, जल से आहत",
+"केंचुली छोड़े, वृद्ध, बाल",
+"क्रुद्ध और भोजनार्थी"
+],
+"se": [
+"Scared by mongoose, hit by water",
+"Moulting, old, young",
+"Angry and hungry"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। क्रुद्ध, भोजनार्थी सर्प अधिक घातक होते हैं।",
+"xe": "Statements 1 and 2 are correct. Angry and hungry snakes are more dangerous.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "सर्प के चिह्नों पर कौन-से कथन सही हैं?",
+"e": "Which statements about snake markings are correct?",
+"s": [
+"दर्वीकर: चक्र, हल, छत्र, स्वस्तिक चिह्न, फण",
+"मण्डली: मण्डलों से चित्रित, मन्दगामी",
+"राजिमान्: फण वाले, शीघ्रगामी"
+],
+"se": [
+"Darvikara: wheel, plough, umbrella marks, hood",
+"Mandali: spotted, slow",
+"Rajimant: hooded, fast"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। राजिमान् रेखाओं से चित्रित होते हैं; फण दर्वीकर में।",
+"xe": "Statements 1 and 2 are correct. Rajimant are striped; hoods belong to darvikara.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "सर्प और मृत्यु कारक वय पर कौन-से कथन सही हैं?",
+"e": "Which statements about the age of snakes that kill are correct?",
+"s": [
+"दर्वीकर तरुण अवस्था में",
+"मण्डली वृद्ध अवस्था में",
+"राजिमान् बाल अवस्था में"
+],
+"se": [
+"Darvikara when young",
+"Mandali when old",
+"Rajimant when infant"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। राजिमान् मध्य वय में मृत्यु के कारण होते हैं।",
+"xe": "Statements 1 and 2 are correct. Rajimant kill in middle age.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "stmt",
+"q": "दर्वीकर विष के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of darvikara venom?",
+"s": [
+"त्वचा, नेत्र, नख की कृष्णता",
+"जम्भाई, कम्प, स्वर अवसाद",
+"पीतता और दाह"
+],
+"se": [
+"Blackening of skin, eyes, nails",
+"Yawning, tremor, weak voice",
+"Yellowness and burning"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। पीतता-दाह मण्डली (पित्त) विष के लक्षण।",
+"xe": "Statements 1 and 2 are correct. Yellowness and burning belong to mandali venom.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "match",
+"q": "स्थावर विष अधिष्ठान और संख्या का मिलान करें:",
+"e": "Match the source with the number of poisons:",
+"A": [
+"मूल",
+"फल",
+"कन्द",
+"क्षीर"
+],
+"Ae": [
+"Root",
+"Fruit",
+"Tuber",
+"Latex"
+],
+"B": [
+"8",
+"13",
+"3",
+"12"
+],
+"Be": [
+"8",
+"13",
+"3",
+"12"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 3,
+"xh": "मूल 8, फल 12, कन्द 13, क्षीर 3।",
+"xe": "Root 8, fruit 12, tuber 13, latex 3.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "match",
+"q": "कन्द विष और लक्षण का मिलान करें:",
+"e": "Match the tuber poison with its sign:",
+"A": [
+"सर्षप",
+"पालक",
+"वैराटक",
+"मूलक"
+],
+"Ae": [
+"Sarshapa",
+"Palaka",
+"Vairataka",
+"Mulaka"
+],
+"B": [
+"वैवर्ण्य, छर्दि, हिक्का",
+"आनाह, ग्रन्थि",
+"ग्रीवा दौर्बल्य, वाक्सङ्ग",
+"अङ्ग दुःख, शिरोरोग"
+],
+"Be": [
+"Discolour, vomiting, hiccup",
+"Distension, lumps",
+"Neck weakness, speech arrest",
+"Body ache, head disease"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 1,
+"xh": "सु.क. 2 के अनुसार।",
+"xe": "As in Kalpa 2.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "match",
+"q": "सर्प वर्ग और संख्या का मिलान करें:",
+"e": "Match the snake group with its number:",
+"A": [
+"मण्डली",
+"राजिमान्",
+"निर्विष",
+"वैकरञ्ज"
+],
+"Ae": [
+"Mandali",
+"Rajimant",
+"Non-venomous",
+"Vaikaranja"
+],
+"B": [
+"12",
+"10",
+"22",
+"3"
+],
+"Be": [
+"12",
+"10",
+"22",
+"3"
+],
+"o": [
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 0,
+"xh": "मण्डली 22, राजिमान् 10, निर्विष 12, वैकरञ्ज 3।",
+"xe": "As in Kalpa 4.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "match",
+"q": "सर्प वर्ग और दोष का मिलान करें:",
+"e": "Match the snake group with the dosha it aggravates:",
+"A": [
+"दर्वीकर",
+"मण्डली",
+"राजिमान्",
+"असवर्ण सन्तान"
+],
+"Ae": [
+"Darvikara",
+"Mandali",
+"Rajimant",
+"Hybrid offspring"
+],
+"B": [
+"पित्त",
+"द्विदोष",
+"कफ",
+"वात"
+],
+"Be": [
+"Pitta",
+"Two doshas",
+"Kapha",
+"Vata"
+],
+"o": [
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+]
+],
+"a": 3,
+"xh": "दर्वीकर वात, मण्डली पित्त, राजिमान् कफ, असवर्ण द्विदोष।",
+"xe": "As in Kalpa 4.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+},
+{
+"t": "match",
+"q": "विष गुण और कर्म का मिलान करें:",
+"e": "Match the property of poison with its action:",
+"A": [
+"तीक्ष्ण",
+"सूक्ष्म",
+"आशु",
+"अपाकी"
+],
+"Ae": [
+"Sharp",
+"Subtle",
+"Quick",
+"Indigestible"
+],
+"B": [
+"अवयवों में प्रवेश",
+"शीघ्र मारता है",
+"बुद्धि मोह, मर्मबन्ध छेदन",
+"दुर्हर, देर तक कष्ट"
+],
+"Be": [
+"Enters body parts",
+"Kills fast",
+"Clouds mind, cuts vital bonds",
+"Hard to remove, long suffering"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 3,
+"xh": "सु.क. 2 में विष गुणों के कर्म।",
+"xe": "As in Kalpa 2.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "राजा को कभी किसी पर पूर्ण विश्वास नहीं करना चाहिए।",
+"Ae": "A king should never fully trust anyone.",
+"R": "मनुष्यों का चित्त घोड़े के समान अस्थिर होता है।",
+"Re": "The human mind is unsteady like a horse.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.क. 1 (अन्नपानरक्षाकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "विष लघु होने से सुचिकित्स्य है।",
+"Ae": "Being light, poison is easy to treat.",
+"R": "विष विशद होने से रुकता नहीं।",
+"Re": "Being non-slimy, poison does not stay.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: लघुता से दुश्चिकित्स्य। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दूषीविष तुरन्त नहीं मारता।",
+"Ae": "Dushivisha does not kill at once.",
+"R": "अल्प वीर्य होने से यह कफ से आवृत होकर वर्षों रहता है।",
+"Re": "Being weak, it stays for years covered by kapha.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.क. 2 (स्थावरविषविज्ञानीयकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दिव्य सर्पों का विष दृष्टि और निःश्वास में होता है।",
+"Ae": "Divine serpents have poison in sight and breath.",
+"R": "सर्प अस्सी प्रकार के हैं।",
+"Re": "Snakes are of eighty kinds.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.क. 3 (जङ्गमविषविज्ञानीयकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "जल से आहत और केंचुली छोड़ा सर्प अत्यन्त घातक होता है।",
+"Ae": "A snake hit by water or moulting is very deadly.",
+"R": "नकुल से घबराए, कृश, वृद्ध सर्प अल्प विष होते हैं।",
+"Re": "Snakes scared by mongoose, lean or old have little venom.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; ऐसे सर्प अल्प विष होते हैं। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.क. 4 (सर्पदष्टविषविज्ञानीयकल्प)"
+}
+]
+}
