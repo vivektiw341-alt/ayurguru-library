@@ -33,9 +33,13 @@ button:disabled{opacity:.45;cursor:default}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips div{background:rgba(255,255,255,.14);border-radius:14px;padding:8px 14px;font-size:14px;line-height:1.25}
 .chips b{display:block;font-size:24px}
-.emb{width:min(100%,300px);justify-self:center;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35));animation:spin 60s linear infinite}
+.vis{position:relative;justify-self:center;width:min(100%,320px)}
+.ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:5px solid #fff6ec;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.spin{position:absolute;left:-44px;bottom:-34px;width:150px;aspect-ratio:1;border-radius:50%;background:#fff6ec;border:4px solid #f4b400;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.35);animation:spin 18s linear infinite}
+.spin img,.spin svg{display:block;width:100%;height:100%;object-fit:contain}
+.vis:not(:has(.ph)) .spin{position:static;width:min(100%,280px);margin:auto}
 @keyframes spin{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.emb{animation:none}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
 /* sthana */
 .sec{padding:8px 0 40px}
 .sec h2{font-size:clamp(26px,4vw,34px);color:var(--mr2)}
@@ -103,7 +107,7 @@ ol.sts{margin:0 0 14px;padding-left:24px}ol.sts li{margin-bottom:6px}ol.sts smal
 .pg button.a{background:var(--ok);color:#fff}.pg button.c{outline:2.5px solid var(--sa)}
 .lg{display:flex;gap:12px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
 .lg i{display:inline-block;width:12px;height:12px;border-radius:4px;vertical-align:-1px;margin-right:4px}
-@media(max-width:820px){.exam{grid-template-columns:1fr}.pal{position:static}.hgrid{grid-template-columns:1fr;padding-top:26px}.emb{width:150px;order:-1;justify-self:start}}
+@media(max-width:820px){.exam{grid-template-columns:1fr}.pal{position:static}.hgrid{grid-template-columns:1fr;padding-top:26px}.vis{width:min(70%,240px);order:-1;margin:0 0 30px 44px;justify-self:start}.spin{width:110px;left:-36px;bottom:-26px}}
 /* modal */
 .mod{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;place-items:center;z-index:20;padding:16px}
 .mod.on{display:grid}.mod div.box{background:var(--card);border-radius:20px;padding:22px;max-width:420px}
@@ -135,6 +139,10 @@ ol.sts{margin:0 0 14px;padding-left:24px}ol.sts li{margin-bottom:6px}ol.sts smal
 .ex{background:var(--soft);border-radius:14px;padding:12px 14px;margin-top:10px}.ex p{margin:4px 0 8px}
 .ex .lb2{display:block;font-size:12px;font-weight:800;color:var(--sa)}
 .ex .ref{font-size:14px;font-weight:600}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text}
+.noprint{display:none}
+@media print{body>*{display:none!important}body>.noprint{display:block!important;padding:40px;font:20px Mukta,sans-serif;text-align:center}}
 </style>
 </head>
 <body>
@@ -147,23 +155,18 @@ ol.sts{margin:0 0 14px;padding-left:24px}ol.sts li{margin-bottom:6px}ol.sts smal
 <h1>Sushrut Samhita <span>Minor Test 2027</span></h1>
 <div class="hi">सुश्रुत संहिता माइनर टेस्ट 2027</div>
 <p class="tag">Boost your preparation, one chapter at a time. Take the test, see where you stand on the leaderboard and learn from every answer.</p>
-<div class="chips"><div><b>28</b>Minor tests</div><div><b>50</b>Questions each</div><div><b>186</b>Chapters</div></div>
+<div class="chips"><div><b>28</b>Minor tests</div><div><b>6</b>Sthanas</div><div><b>186</b>Chapters</div></div>
 </div>
-<svg class="emb" viewBox="0 0 200 200" role="img" aria-label="Sushrut Samhita emblem"><defs><path id="pt" d="M100 26c15 19 15 40 0 55c-15-15-15-36 0-55z"/></defs>
+<div class="vis"><img class="ph" src="photo.jpg" alt="" onerror="this.remove()"><div class="spin"><img src="logo.png" alt="Ayurveda Library" onload="this.nextElementSibling.remove()" onerror="this.remove()"><svg viewBox="0 0 200 200" role="img" aria-label="Sushrut Samhita emblem"><defs><path id="pt" d="M100 26c15 19 15 40 0 55c-15-15-15-36 0-55z"/></defs>
 <circle cx="100" cy="100" r="97" fill="#fff6ec"/><circle cx="100" cy="100" r="88" fill="none" stroke="#f4b400" stroke-width="3"/><circle cx="100" cy="100" r="82" fill="none" stroke="#f4b400" stroke-width="1" stroke-dasharray="2 5"/>
 <g fill="#e0701f"><use href="#pt"/><use href="#pt" transform="rotate(45 100 100)"/><use href="#pt" transform="rotate(90 100 100)"/><use href="#pt" transform="rotate(135 100 100)"/><use href="#pt" transform="rotate(180 100 100)"/><use href="#pt" transform="rotate(225 100 100)"/><use href="#pt" transform="rotate(270 100 100)"/><use href="#pt" transform="rotate(315 100 100)"/></g>
-<circle cx="100" cy="100" r="31" fill="#6e1423"/><path d="M100 75l6 19-6 34-6-34z" fill="#fff6ec"/><rect x="96" y="124" width="8" height="14" rx="2" fill="#f4b400"/></svg>
+<circle cx="100" cy="100" r="31" fill="#6e1423"/><path d="M100 75l6 19-6 34-6-34z" fill="#fff6ec"/><rect x="96" y="124" width="8" height="14" rx="2" fill="#f4b400"/></svg></div></div>
 </div></header>
 <main class="wrap">
 <section class="sec">
 <h2>स्थान चुनें · Choose a sthana</h2>
 <p class="sub">स्थान पर टैप करें, उसके सभी माइनर टेस्ट और अध्याय दिखेंगे।</p>
 <div class="grid" id="sth"></div>
-</section>
-<section class="sec">
-<h2>हर टेस्ट में · Every test has</h2>
-<p class="sub">50 प्रश्न, 4 प्रकार के। सबमिट के बाद हर उत्तर की हिंदी और इंग्लिश व्याख्या, संदर्भ के साथ।</p>
-<div class="how"><div><b>25</b>वन लाइनर · One-liner MCQ</div><div><b>15</b>स्टेटमेंट आधारित · Statement based</div><div><b>5</b>मैच द फॉलोइंग · Match the following</div><div><b>5</b>असर्शन-रीज़न · Assertion–Reason</div></div>
 </section>
 </main>
 <footer>Sushrut Samhita Minor Test 2027 · Ayurveda Library</footer>
@@ -204,8 +207,12 @@ ol.sts{margin:0 0 14px;padding-left:24px}ol.sts li{margin-bottom:6px}ol.sts smal
 
 <div class="mod" id="mod"><div class="box"><h3 style="font-size:22px">टेस्ट सबमिट करें?</h3><p id="mod-t"></p><div class="row"><button class="alt" id="mod-n">वापस जाएँ</button><button id="mod-y">हाँ, सबमिट</button></div></div></div>
 
+<div class="noprint">यह टेस्ट प्रिंट नहीं किया जा सकता · Printing is disabled.</div>
 <script>
 {
+// Block copy, cut, right-click, drag and print/save shortcuts
+["copy","cut","contextmenu","dragstart","selectstart"].forEach(ev=>document.addEventListener(ev,e=>{if(!(e.target.closest&&e.target.closest("input")))e.preventDefault()}));
+document.addEventListener("keydown",e=>{const k=(e.key||"").toLowerCase();if((e.ctrlKey||e.metaKey)&&["c","x","p","s","a","u"].includes(k)){e.preventDefault()}if(k==="printscreen"){try{navigator.clipboard.writeText("")}catch(_){}}});
 // Paste the Google Apps Script web app URL here to turn on the shared leaderboard.
 const LB_URL = 'https://script.google.com/macros/s/AKfycbwlopQezeiNSMBG2wdGEAvT9JucJeVskWpsFmOS2BIPVO_2N3vIsfLPKpg359chqTwfjQ/exec';
 
@@ -231,7 +238,7 @@ function show(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggl
 const cache={};
 async function load(id){if(cache[id])return cache[id];const r=await fetch('tests/'+id+'.json');if(!r.ok)throw 0;return cache[id]=await r.json()}
 
-let T=null,ans=[],cur=0,t0=0,tick=null,me=null,mode='';
+let QS=[],T=null,ans=[],cur=0,t0=0,tick=null,me=null,mode='';
 function meta(id){const [sid,n]=id.split('-');const s=S.find(x=>x.id===sid);return s&&s.r[n-1]?{s,n:+n,r:s.r[n-1]}:null}
 
 async function start(id){
@@ -241,7 +248,7 @@ async function start(id){
  $('s-body').innerHTML='<p class="note">लोड हो रहा है…</p>';
  try{T=await load(id)}catch(e){$('s-body').innerHTML='<p>टेस्ट लोड नहीं हुआ, इंटरनेट जाँचें और पेज रीफ्रेश करें।</p>';return}
  const prof=store.get('sm-prof',{}),done=store.get('sm-done-'+id,null);
- $('s-body').innerHTML=`<div class="mix"><span>50 प्रश्न</span><span>25 वन लाइनर</span><span>15 स्टेटमेंट</span><span>5 मैच</span><span>5 असर्शन-रीज़न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span><span>छोड़ा गया 0</span><span>कुल ${T.questions.length*T.marks} अंक</span></div>
+ $('s-body').innerHTML=`<div class="mix"><span>${T.questions.length} प्रश्न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span><span>छोड़ा गया 0</span><span>कुल ${T.questions.length*T.marks} अंक</span></div>
  ${done?`<p class="note">आप यह टेस्ट पहले दे चुके हैं (स्कोर ${done.score}/${done.total})। लीडरबोर्ड में पहला प्रयास ही गिना जाता है; अब का प्रयास अभ्यास रहेगा।</p>`:''}
  <form id="sf"><label class="f" for="nm">आपका नाम · Your name</label><input class="t" id="nm" required maxlength="40" autocomplete="name" value="${esc(prof.name||'')}">
  <label class="f" for="cl">कॉलेज / शहर · College or city</label><input class="t" id="cl" maxlength="60" value="${esc(prof.college||'')}">
@@ -250,36 +257,37 @@ async function start(id){
  $('sf').onsubmit=e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,college:$('cl').value.trim()};store.set('sm-prof',me);mode=done?'practice':'ranked';begin(id)};
 }
 function begin(id){
- ans=Array(T.questions.length).fill(null);cur=0;t0=Date.now();
+ QS=T.questions.slice();for(let i=QS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[QS[i],QS[j]]=[QS[j],QS[i]]}
+ ans=Array(QS.length).fill(null);cur=0;t0=Date.now();
  $('e-title').textContent=`${T.sthana} · Minor Test ${T.test}`;
  clearInterval(tick);tick=setInterval(()=>$('e-time').textContent=mmss(Math.floor((Date.now()-t0)/1000)),1000);$('e-time').textContent='00:00';
  show('exam');draw();
 }
 function body(q,i,name){
- let h=`<div class="qtop"><span class="qno">प्रश्न ${i+1} / ${T.questions.length}</span><span class="ty ${q.t}">${TY[q.t][0]} · ${TY[q.t][1]}</span></div><p class="qh">${q.q}</p><p class="qe">${q.e}</p>`;
+ let h=`<div class="qtop"><span class="qno">प्रश्न ${i+1} / ${QS.length}</span></div><p class="qh">${q.q}</p><p class="qe">${q.e}</p>`;
  if(q.t==='stmt')h+=`<ol class="sts">${q.s.map((s,k)=>`<li>${s}<small>${q.se[k]}</small></li>`).join('')}</ol>`;
  if(q.t==='match')h+=`<table class="mt"><tr><th>सूची I · List I</th><th>सूची II · List II</th></tr>${q.A.map((a,k)=>`<tr><td>${L(97+k)}. ${a}<small>${q.Ae[k]}</small></td><td>${k+1}. ${q.B[k]}<small>${q.Be[k]}</small></td></tr>`).join('')}</table>`;
  if(q.t==='ar')h+=`<div class="ar"><p><b>कथन (A):</b> ${q.A}<small>${q.Ae}</small></p><p><b>कारण (R):</b> ${q.R}<small>${q.Re}</small></p></div>`;
  return h;
 }
 function draw(){
- const q=T.questions[cur];
+ const q=QS[cur];
  $('e-q').innerHTML=body(q,cur)+q.o.map((o,j)=>`<label class="op"><input type="radio" name="o" value="${j}" ${ans[cur]===j?'checked':''}><span class="k">${L(65+j)}</span><span>${o[0]}${o[1]!==o[0]?`<small>${o[1]}</small>`:''}</span></label>`).join('');
- $('e-prev').disabled=cur===0;$('e-next').textContent=cur===T.questions.length-1?'सबमिट करें →':'अगला →';
- const n=ans.filter(x=>x!==null).length;$('e-cnt').textContent=`उत्तर दिए: ${n} / ${T.questions.length}`;$('e-prog').style.width=n/T.questions.length*100+'%';
+ $('e-prev').disabled=cur===0;$('e-next').textContent=cur===QS.length-1?'सबमिट करें →':'अगला →';
+ const n=ans.filter(x=>x!==null).length;$('e-cnt').textContent=`उत्तर दिए: ${n} / ${QS.length}`;$('e-prog').style.width=n/QS.length*100+'%';
  $('e-pal').innerHTML=ans.map((a,k)=>`<button class="${a!==null?'a':''} ${k===cur?'c':''}" data-k="${k}" aria-label="प्रश्न ${k+1}">${k+1}</button>`).join('');
 }
 $('e-q').addEventListener('change',e=>{if(e.target.name==='o'){ans[cur]=+e.target.value;draw()}});
 $('e-pal').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.k;draw();$('e-q').scrollIntoView({block:'nearest'})}});
 $('e-prev').onclick=()=>{if(cur>0){cur--;draw()}};
-$('e-next').onclick=()=>{if(cur<T.questions.length-1){cur++;draw();scrollTo(0,0)}else ask()};
+$('e-next').onclick=()=>{if(cur<QS.length-1){cur++;draw();scrollTo(0,0)}else ask()};
 $('e-sub').onclick=ask;
 function ask(){const left=ans.filter(x=>x===null).length;$('mod-t').textContent=left?`अभी ${left} प्रश्न बाकी हैं। फिर भी सबमिट करें?`:'सभी प्रश्नों के उत्तर दे दिए गए हैं।';$('mod').classList.add('on');$('mod-y').focus()}
 $('mod-n').onclick=()=>$('mod').classList.remove('on');
 $('mod-y').onclick=()=>{$('mod').classList.remove('on');finish()};
 
 async function finish(){
- clearInterval(tick);const sec=Math.floor((Date.now()-t0)/1000),qs=T.questions;
+ clearInterval(tick);const sec=Math.floor((Date.now()-t0)/1000),qs=QS;
  const ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
  const pct=Math.max(0,Math.round(score/(total*T.marks)*100)),uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
  const res={id:uid,test:T.id,name:me.name,college:me.college,score,total:total*T.marks,sec,at:Date.now()};
@@ -307,7 +315,7 @@ async function board(res){
  $('r-lb').innerHTML='<tr><th>#</th><th>नाम · Name</th><th>अंक</th><th>समय</th></tr>'+rows.slice(0,50).map((r,i)=>`<tr class="${res&&r.id===res.id?'me':''}"><td>${i<3?`<span class="med" style="background:${md[i]}">${i+1}</span>`:i+1}</td><td>${esc(r.name)}<small>${esc(r.college||'')}</small></td><td>${esc(r.score)}/${esc(r.total)}</td><td>${mmss(+r.sec||0)}</td></tr>`).join('');
 }
 function rv(f){
- const qs=T.questions;
+ const qs=QS;
  $('r-list').innerHTML=qs.map((q,i)=>{const a=ans[i],st=a===null?'sk':a===q.a?'ok':'no';if(f!=='all'&&f!==st)return'';
   return `<div class="rv">${body(q,i)}${q.o.map((o,j)=>`<div class="op ${j===q.a?'right':j===a?'wrong':''}"><span class="k">${L(65+j)}</span><span>${o[0]}${o[1]!==o[0]?`<small>${o[1]}</small>`:''}</span></div>`).join('')}
   <div class="st2 ${st}">${st==='ok'?'✓ सही उत्तर · Correct':st==='no'?`✗ आपका उत्तर ${L(65+a)} गलत · सही उत्तर ${L(65+q.a)}`:`— छोड़ा गया · सही उत्तर ${L(65+q.a)}`}</div>
