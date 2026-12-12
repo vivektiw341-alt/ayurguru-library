@@ -142,6 +142,22 @@ ol.sts{margin:0 0 14px;padding-left:24px}ol.sts li{margin-bottom:6px}ol.sts smal
 body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 input{-webkit-user-select:text;user-select:text}
 .noprint{display:none}
+.pdfbox{position:fixed;left:-10000px;top:0;width:794px}
+.pdfpg{--bg:#fff;--card:#fff;--ink:#1f1412;--mute:#5d4a44;--line:#e9d9cc;--ok:#1d7a3c;--okb:#e2f4e7;--no:#b3261e;--nob:#fbe3e1;--soft:#fdf1e6;width:794px;height:1123px;position:relative;overflow:hidden;background:#fff;color:var(--ink);padding:28px 36px 0;font-family:Mukta,sans-serif;font-size:13px}
+.pdfpg .pg-hd{display:flex;align-items:center;gap:12px;border-bottom:3px solid #6e1423;padding-bottom:10px}
+.pdfpg .pg-hd img{width:54px;height:54px}.pdfpg .pg-hd b{display:block;font-size:17px;letter-spacing:1.5px;color:#6e1423}.pdfpg .pg-hd span{font-size:12.5px;color:#5d4a44}
+.pdfpg .pg-sum{display:flex;gap:10px;margin-top:12px}.pdfpg .pg-sum div{flex:1;background:#fdf1e6;border:1px solid #efdccd;border-radius:10px;padding:7px 12px}.pdfpg .pg-sum small{display:block;color:#6f544c;font-size:11px}.pdfpg .pg-sum b{font-size:17px;color:#6e1423}
+.pdfpg .pg-t{margin:12px 0 0;font-size:16px;color:#6e1423}
+.pdfpg .pg-in{position:relative;z-index:1;padding-top:10px}
+.pdfpg .rv{padding:9px 13px;margin-bottom:8px;border-radius:12px}
+.pdfpg .ops{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px;margin-top:4px}.pdfpg .ops .op{margin:0}
+.pdfpg ol.sts{margin:0 0 4px;padding-left:20px;font-size:13px}.pdfpg ol.sts li{margin-bottom:1px}.pdfpg .ar p{margin:2px 0;font-size:13px}
+.pdfpg .qtop{margin-bottom:2px}.pdfpg .ex .lb2{display:inline;font-size:12px}
+.pdfpg .qh{font-size:14.5px;line-height:1.35}.pdfpg .qe{font-size:12px;margin:1px 0 4px}.pdfpg .op{min-height:0;padding:4px 9px;gap:8px;border-radius:8px;font-size:12.5px;line-height:1.3}.pdfpg .op .k{width:20px;height:20px;font-size:10.5px}.pdfpg .op small,.pdfpg ol.sts small,.pdfpg .mt small,.pdfpg .ar small{font-size:11px;line-height:1.25}
+.pdfpg .mt{font-size:13px;margin-bottom:8px}.pdfpg .mt th{background:#6e1423;color:#fff;padding:5px 8px}.pdfpg .mt th small{color:#f4dcc0}.pdfpg .mt td{padding:5px 8px}
+.pdfpg .ex{padding:6px 11px;margin-top:5px;border-radius:9px}.pdfpg .ex p{margin:1px 0 3px;font-size:12.5px;line-height:1.35}.pdfpg .ex .ref{font-size:12px}.pdfpg .st2{font-size:13px;margin:4px 0}
+.pdfpg .pg-ft{position:absolute;left:36px;right:36px;bottom:0;height:40px;border-top:2px solid #f4b400;display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:#6f544c;background:#fff;z-index:2}
+.pdfpg .pg-wm{position:absolute;left:50%;top:52%;width:420px;height:420px;margin:-210px 0 0 -210px;opacity:.05;z-index:0}
 @media print{body>*{display:none!important}body>.noprint{display:block!important;padding:40px;font:20px Mukta,sans-serif;text-align:center}}
 
 /* CBT (computer based test) */
@@ -272,6 +288,7 @@ body.cbt{overflow:hidden}
 <div class="panel"><h2>लीडरबोर्ड · Leaderboard</h2><p class="note" id="r-lbn"></p><div style="overflow-x:auto"><table class="lb" id="r-lb"></table></div></div>
 <div class="sec"><h2>सभी उत्तर और व्याख्या · Answers &amp; explanations</h2>
 <div class="tabs" id="r-tabs"><button class="on" data-f="all">सभी</button><button data-f="no">गलत</button><button data-f="sk">छोड़े गए</button><button data-f="ok">सही</button></div>
+<div style="text-align:center;margin:4px 0 14px"><button id="r-pdf">⬇ गलत प्रश्नों का PDF डाउनलोड करें · Download wrong answers PDF</button><p class="note" id="r-pdfn" style="margin-top:6px"></p></div>
 <div id="r-list"></div>
 </div>
 </main></div>
@@ -320,6 +337,7 @@ async function start(id){
  try{T=await load(id)}catch(e){$('s-body').innerHTML='<p>टेस्ट लोड नहीं हुआ, इंटरनेट जाँचें और पेज रीफ्रेश करें।</p>';return}
  const prof=store.get('sm-prof',{}),done=store.get('sm-done-'+id,null),run=store.get('sm-run-'+id,null);
  if(run&&!done){me=run.me;mode='ranked';begin(id,run);return}
+ if(done&&done.order){viewDone(done);return}
  if(done){$('s-body').innerHTML=`<div class="mix"><span>${T.questions.length} प्रश्न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span></div>
  <p class="note"><b>आप यह टेस्ट दे चुके हैं।</b> हर टेस्ट केवल एक बार दिया जा सकता है। You have already taken this test (score ${esc(done.score)}/${esc(done.total)}). Each test can be taken only once.</p>
  ${done.order?'<button id="s-view">अपना परिणाम और उत्तर देखें · View your result</button>':''}`;
@@ -427,7 +445,9 @@ async function finish(){
  showRes(sec,'रैंक निकाली जा रही है…');
  await board(res,true);
 }
-function viewDone(d){QS=d.order.map(i=>T.questions[i]);ans=d.ans;me={name:d.name};showRes(d.sec,'');board(d,false)}
+function viewDone(d){QS=d.order.map(i=>T.questions[i]);ans=d.ans;me={name:d.name};showRes(d.sec,'');
+ $('r-top').insertAdjacentHTML('afterbegin','<p class="note" style="grid-column:1/-1;margin:0 0 6px"><b>आप यह टेस्ट दे चुके हैं।</b> नीचे आपके उत्तर और सही उत्तर हैं। दोबारा attempt नहीं किया जा सकता। · You have already taken this test; review your answers below.</p>');
+ board(d,false)}
 function showRes(sec,rk){
  const qs=QS,ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
  const pct=Math.max(0,Math.round(score/(total*T.marks)*100));
@@ -460,6 +480,37 @@ function rv(f){
   <div class="st2 ${st}">${st==='ok'?'✓ सही उत्तर · Correct':st==='no'?`✗ आपका उत्तर ${L(65+a)} गलत · सही उत्तर ${L(65+q.a)}`:`— छोड़ा गया · सही उत्तर ${L(65+q.a)}`}</div>
   <div class="ex"><span class="lb2">व्याख्या (हिंदी)</span><p>${q.xh}</p><span class="lb2">Explanation (English)</span><p>${q.xe}</p><span class="ref">संदर्भ · Reference: ${q.r}</span></div></div>`}).join('')||'<p class="note">इस श्रेणी में कोई प्रश्न नहीं।</p>';
 }
+const ldjs=src=>new Promise((ok,no)=>{if(document.querySelector('script[src="'+src+'"]'))return ok();const x=document.createElement('script');x.src=src;x.onload=ok;x.onerror=no;document.head.appendChild(x)});
+async function wrongPdf(){
+ const W=QS.map((q,i)=>({q,i,a:ans[i]})).filter(o=>o.a!==null&&o.a!==o.q.a);
+ const n=$('r-pdfn'),b=$('r-pdf');
+ if(!W.length){n.textContent='आपका कोई उत्तर गलत नहीं है! · No wrong answers.';return}
+ b.disabled=true;n.textContent='PDF बन रहा है, कृपया प्रतीक्षा करें… · Preparing PDF…';
+ const box=document.createElement('div');box.className='pdfbox';document.body.appendChild(box);
+ try{
+  await Promise.all([ldjs('vendor/html2canvas.min.js'),ldjs('vendor/jspdf.umd.min.js')]);
+  const ok=QS.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,wr=QS.length-ok-sk,score=ok*T.marks-wr*T.neg;
+  const hd=(first)=>`<div class="pg-hd"><img src="logo.png" alt=""><div><b>AYURVEDA LIBRARY ONLINE CLASSES</b><span>Sushrut Samhita Minor Test 2027 · ${esc(T.sthana)} · Minor Test ${T.test} (अध्याय ${T.chapters[0]}–${T.chapters[1]})</span></div></div>`+
+   (first?`<div class="pg-sum"><div><small>Student · छात्र</small><b>${esc(me.name)}</b></div><div><small>Score · अंक</small><b>${score} / ${QS.length*T.marks}</b></div><div><small>Wrong · गलत</small><b>${W.length}</b></div></div><h3 class="pg-t">गलत हुए प्रश्न और सही उत्तर · Your wrong answers with explanations</h3>`:'');
+  const pages=[];let pg=null,used=0;const H=1123-52;
+  const newPg=first=>{pg=document.createElement('div');pg.className='pdfpg';pg.innerHTML=hd(first)+'<div class="pg-in"></div><div class="pg-ft"><span>ayugurulibrary.com · Call/WhatsApp 842-842-0057</span><span class="pn"></span></div><img class="pg-wm" src="logo.png" alt="">';box.appendChild(pg);pages.push(pg);used=pg.querySelector('.pg-in').offsetTop};
+  newPg(true);
+  for(const [k,o] of W.entries()){
+   const el=document.createElement('div');el.className='rv';
+   el.innerHTML=`<div class="qtop"><span class="qno">${k+1}. (Q${o.i+1})</span></div>`+body(o.q,o.i,'both').replace(/<div class="qtop">.*?<\/div>/,'')+'<div class="ops">'+o.q.o.map((x,j)=>`<div class="op ${j===o.q.a?'right':j===o.a?'wrong':''}"><span class="k">${L(65+j)}</span><span>${x[0]}${x[1]!==x[0]?`<small>${x[1]}</small>`:''}</span></div>`).join('')+'</div>'+
+    `<div class="st2 no">✗ आपका उत्तर ${L(65+o.a)} · सही उत्तर ${L(65+o.q.a)}</div><div class="ex"><p><b class="lb2">व्याख्या:</b> ${o.q.xh}</p><p><b class="lb2">Explanation:</b> ${o.q.xe}</p><span class="ref">संदर्भ · Reference: ${o.q.r}</span></div>`;
+   pg.querySelector('.pg-in').appendChild(el);
+   const pin=pg.querySelector('.pg-in');if(pin.offsetTop+el.offsetTop+el.offsetHeight>H&&pg.querySelector('.pg-in').children.length>1){el.remove();newPg(false);pg.querySelector('.pg-in').appendChild(el)}
+  }
+  pages.forEach((p,k)=>p.querySelector('.pn').textContent=`Page ${k+1} / ${pages.length}`);
+  if(document.fonts&&document.fonts.ready)await document.fonts.ready;
+  const {jsPDF}=window.jspdf;const doc=new jsPDF({unit:'mm',format:'a4',compress:true});
+  for(const [k,p] of pages.entries()){const c=await html2canvas(p,{scale:1.6,backgroundColor:'#ffffff',useCORS:true,logging:false});if(k)doc.addPage();doc.addImage(c.toDataURL('image/jpeg',0.8),'JPEG',0,0,210,297)}
+  doc.save(`${T.id}-wrong-answers.pdf`);n.textContent='PDF डाउनलोड हो गया। · PDF downloaded.';
+ }catch(e){n.textContent='PDF नहीं बन पाया, इंटरनेट जाँचकर फिर कोशिश करें। · Could not create the PDF, please try again.'}
+ finally{box.remove();b.disabled=false}
+}
+$('r-pdf').onclick=wrongPdf;
 $('r-tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#r-tabs button').forEach(x=>x.classList.toggle('on',x===b));rv(b.dataset.f)});
 
 
