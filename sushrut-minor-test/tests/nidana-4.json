@@ -1,0 +1,1654 @@
+{
+"id": "nidana-4",
+"sthana": "निदान स्थान",
+"en": "Nidana Sthana",
+"test": 4,
+"chapters": [
+13,
+16
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत ने क्षुद्ररोग कितने बताए हैं?",
+"e": "How many kshudra rogas does Sushruta describe?",
+"o": [
+[
+"36",
+"36"
+],
+[
+"48",
+"48"
+],
+[
+"40",
+"40"
+],
+[
+"44",
+"44"
+]
+],
+"a": 3,
+"xh": "सुश्रुत निदान 13 में 44 क्षुद्ररोग बताए गए हैं।",
+"xe": "Sushruta Nidana 13 lists 44 minor diseases.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "बच्चों में मूँग जैसी, स्निग्ध, सवर्ण, वेदनारहित पिडका किस नाम से जानी जाती है?",
+"e": "A smooth, skin-coloured, painless papule like mung beans in children is called?",
+"o": [
+[
+"अजगल्लिका",
+"Ajagallika"
+],
+[
+"कच्छपिका",
+"Kacchapika"
+],
+[
+"पनसिका",
+"Panasika"
+],
+[
+"यवप्रख्या",
+"Yavaprakhya"
+]
+],
+"a": 0,
+"xh": "अजगल्लिका कफ-वात से बच्चों में मूँग जैसी ग्रथित पिडका है।",
+"xe": "Ajagallika is a kapha-vata papule like mung beans seen in children.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "कछुए जैसी 5–6 ग्रथित पिडकाओं वाला क्षुद्ररोग कौन-सा है?",
+"e": "Which minor disease has 5–6 knotted papules shaped like a tortoise?",
+"o": [
+[
+"कच्छपिका",
+"Kacchapika"
+],
+[
+"इन्द्रवृद्धा",
+"Indravriddha"
+],
+[
+"वल्मीक",
+"Valmika"
+],
+[
+"गर्दभिका",
+"Gardabhika"
+]
+],
+"a": 0,
+"xh": "कच्छपिका कफ-वात से कछुए की पीठ जैसी 5–6 पिडकाओं वाली होती है।",
+"xe": "Kacchapika has 5–6 papules like a tortoise shell, from kapha-vata.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "हथेली, तलवे और गर्दन पर दीमक की बाँबी जैसा रोग कौन-सा है?",
+"e": "Which disease looks like an anthill on palms, soles and neck?",
+"o": [
+[
+"वल्मीक",
+"Valmika"
+],
+[
+"कदर",
+"Kadara"
+],
+[
+"विदारिका",
+"Vidarika"
+],
+[
+"अलस",
+"Alasa"
+]
+],
+"a": 0,
+"xh": "वल्मीक त्रिदोषज है और बाँबी जैसा बहु-छिद्रयुक्त होता है।",
+"xe": "Valmika is tridoshic, anthill-like with many openings.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "कमल के बीजकोष जैसी पिडकाओं वाला क्षुद्ररोग कौन-सा है?",
+"e": "Which minor disease has papules like a lotus seed pod?",
+"o": [
+[
+"इरिवेल्लिका",
+"Irivellika"
+],
+[
+"जालगर्दभ",
+"Jalagardabha"
+],
+[
+"इन्द्रवृद्धा",
+"Indravriddha"
+],
+[
+"गन्धनामा",
+"Gandhanama"
+]
+],
+"a": 2,
+"xh": "इन्द्रवृद्धा वात-पित्तज है और कमल के बीजकोष जैसी होती है।",
+"xe": "Indravriddha is vata-pittaja and looks like a lotus pod.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "हनुसन्धि में होने वाला स्थिर, अल्प वेदना वाला शोथ कौन-सा है?",
+"e": "Which firm, mildly painful swelling occurs at the jaw joint?",
+"o": [
+[
+"पाषाणगर्दभ",
+"Pashanagardabha"
+],
+[
+"पनसिका",
+"Panasika"
+],
+[
+"अनुशयी",
+"Anushayi"
+],
+[
+"गर्दभिका",
+"Gardabhika"
+]
+],
+"a": 0,
+"xh": "पाषाणगर्दभ कफ-वात से हनुसन्धि में स्थिर शोथ है।",
+"xe": "Pashanagardabha is a kapha-vata swelling at the jaw joint.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "सिर पर होने वाली सन्निपातज, पीड़ायुक्त पिडका कौन-सी है?",
+"e": "Which painful sannipataja papule occurs on the head?",
+"o": [
+[
+"इन्द्रलुप्त",
+"Indralupta"
+],
+[
+"दारुणक",
+"Darunaka"
+],
+[
+"इरिवेल्लिका",
+"Irivellika"
+],
+[
+"अरुंषिका",
+"Arumshika"
+]
+],
+"a": 2,
+"xh": "इरिवेल्लिका सिर पर होने वाली त्रिदोषज पिडका है।",
+"xe": "Irivellika is a tridoshic papule on the head.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "जले के समान फफोले वाला, पित्त-रक्तज क्षुद्ररोग कौन-सा है?",
+"e": "Which pitta-rakta minor disease shows blisters like burns?",
+"o": [
+[
+"मसूरिका",
+"Masurika"
+],
+[
+"विस्फोटक",
+"Visphotaka"
+],
+[
+"कक्षा",
+"Kaksha"
+],
+[
+"अलजी",
+"Alaji"
+]
+],
+"a": 1,
+"xh": "विस्फोटक में अग्नि से जले जैसे फफोले होते हैं।",
+"xe": "Visphotaka has blisters like fire burns.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "नख के मांस में होने वाला 'चिप्प' का दूसरा नाम क्या है?",
+"e": "What is the other name of chippa (nail-fold disease)?",
+"o": [
+[
+"अनुशयी",
+"Anushayi"
+],
+[
+"कदर",
+"Kadara"
+],
+[
+"कुनख",
+"Kunakha"
+],
+[
+"उपनख",
+"Upanakha"
+]
+],
+"a": 3,
+"xh": "चिप्प को उपनख भी कहते हैं।",
+"xe": "Chippa is also called upanakha.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "काँटा आदि चुभने से पैर में बेर जितनी कठोर ग्रन्थि को क्या कहते हैं?",
+"e": "A hard bump the size of a jujube on the foot after a thorn prick is called?",
+"o": [
+[
+"अलस",
+"Alasa"
+],
+[
+"वल्मीक",
+"Valmika"
+],
+[
+"पाददारिका",
+"Padadarika"
+],
+[
+"कदर",
+"Kadara"
+]
+],
+"a": 3,
+"xh": "कदर कंकड़-काँटे से पैर में बेर जितनी गाँठ है।",
+"xe": "Kadara is a jujube-sized lump on the foot from thorns or gravel.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "गन्दे कीचड़-जल के सम्पर्क से पैर की अंगुलियों के बीच होने वाला रोग कौन-सा है?",
+"e": "Which disease between the toes arises from contact with muddy water?",
+"o": [
+[
+"पाददारिका",
+"Padadarika"
+],
+[
+"चिप्प",
+"Chippa"
+],
+[
+"कदर",
+"Kadara"
+],
+[
+"अलस",
+"Alasa"
+]
+],
+"a": 3,
+"xh": "अलस दूषित कीचड़ से अंगुलियों के बीच कण्डू, दाह व क्लेद वाला रोग है।",
+"xe": "Alasa is itching, burning and moistness between toes from muddy water.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "बहुत चलने से वायु द्वारा तलवे फटने को क्या कहते हैं?",
+"e": "Cracking of the soles by vata from excessive walking is called?",
+"o": [
+[
+"पाददारिका",
+"Padadarika"
+],
+[
+"वल्मीक",
+"Valmika"
+],
+[
+"अलस",
+"Alasa"
+],
+[
+"कदर",
+"Kadara"
+]
+],
+"a": 0,
+"xh": "पाददारिका वात से तलवों का फटना है।",
+"xe": "Padadarika is vata-caused cracking of the soles.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "इन्द्रलुप्त में कौन-से दोष बालों के पुनः उगने को रोकते हैं?",
+"e": "In indralupta, which doshas block regrowth of hair?",
+"o": [
+[
+"पित्त और रक्त",
+"Pitta and rakta"
+],
+[
+"रक्त और कफ",
+"Rakta and kapha"
+],
+[
+"वात और पित्त",
+"Vata and pitta"
+],
+[
+"वात और कफ",
+"Vata and kapha"
+]
+],
+"a": 1,
+"xh": "पित्त-वात बाल गिराते हैं और रक्त-कफ रोमकूप बन्द कर पुनः उगने से रोकते हैं।",
+"xe": "Pitta and vata shed hair; rakta and kapha block the pores so hair does not regrow.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "युवावस्था में मुख पर शाल्मली काँटे जैसी पिडकाएँ किस नाम से जानी जाती हैं?",
+"e": "Thorn-like papules on the face in youth are called?",
+"o": [
+[
+"पद्मिनीकण्टक",
+"Padminikantaka"
+],
+[
+"व्यङ्ग",
+"Vyanga"
+],
+[
+"मुखदूषिका",
+"Mukhadushika"
+],
+[
+"नीलिका",
+"Nilika"
+]
+],
+"a": 2,
+"xh": "मुखदूषिका (यौवनपिडका) कफ-वात-रक्त से शाल्मली काँटे जैसी होती है।",
+"xe": "Mukhadushika (acne) is from kapha, vata and rakta, like shalmali thorns.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "क्रोध और परिश्रम से मुख पर श्याव, पतला मण्डल किस रोग में होता है?",
+"e": "A thin dusky patch on the face after anger and exertion is seen in?",
+"o": [
+[
+"मषक",
+"Mashaka"
+],
+[
+"न्यच्छ",
+"Nyaccha"
+],
+[
+"जतुमणि",
+"Jatumani"
+],
+[
+"व्यङ्ग",
+"Vyanga"
+]
+],
+"a": 3,
+"xh": "व्यङ्ग में वात-पित्त से मुख पर वेदनारहित श्याव मण्डल होता है।",
+"xe": "In vyanga, vata-pitta cause a painless dusky patch on the face.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "शिशु के गुदा प्रदेश में मल-मूत्र युक्त न धोने से होने वाला रोग कौन-सा है?",
+"e": "Which disease in infants comes from not washing the anal area soiled with stool and urine?",
+"o": [
+[
+"वृषणकच्छू",
+"Vrishanakacchu"
+],
+[
+"अहिपूतन",
+"Ahiputana"
+],
+[
+"गुदभ्रंश",
+"Gudabhramsha"
+],
+[
+"संनिरुद्धगुद",
+"Sanniruddhaguda"
+]
+],
+"a": 1,
+"xh": "अहिपूतन रक्त-कफ से शिशु में मल से सने भाग में कण्डू व व्रण है।",
+"xe": "Ahiputana is a rakta-kapha itchy rash in infants from soiled skin.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "one",
+"q": "शूकदोष कितने बताए गए हैं?",
+"e": "How many shukadoshas are described?",
+"o": [
+[
+"18",
+"18"
+],
+[
+"20",
+"20"
+],
+[
+"12",
+"12"
+],
+[
+"16",
+"16"
+]
+],
+"a": 0,
+"xh": "लिङ्गवृद्धि हेतु शूक के अविधिपूर्वक प्रयोग से 18 रोग होते हैं।",
+"xe": "Improper use of shuka for penile enlargement causes 18 diseases.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "one",
+"q": "जामुन की गुठली जैसी, रक्त-पित्तज शूकदोष पिडका कौन-सी है?",
+"e": "Which rakta-pitta shuka lesion is like a jamun seed?",
+"o": [
+[
+"सर्षपिका",
+"Sarshapika"
+],
+[
+"कुम्भीका",
+"Kumbhika"
+],
+[
+"अष्ठीलिका",
+"Ashthilika"
+],
+[
+"उत्तमा",
+"Uttama"
+]
+],
+"a": 1,
+"xh": "कुम्भीका जामुन की गुठली जैसी रक्त-पित्तज पिडका है।",
+"xe": "Kumbhika is a rakta-pittaja papule like a jamun seed.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "one",
+"q": "अनेक सूक्ष्म छिद्रों वाला वात-रक्तज शूकदोष कौन-सा है?",
+"e": "Which vata-rakta shuka disease has many tiny openings?",
+"o": [
+[
+"अवमन्थ",
+"Avamantha"
+],
+[
+"पुष्करिका",
+"Pushkarika"
+],
+[
+"शतपोनक",
+"Shataponaka"
+],
+[
+"त्वक्पाक",
+"Tvakpaka"
+]
+],
+"a": 2,
+"xh": "शतपोनक में अनेक सूक्ष्म छिद्र होते हैं, वात-रक्त से।",
+"xe": "Shataponaka has many fine holes, from vata-rakta.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार काण्डभग्न कितने प्रकार का है?",
+"e": "According to Sushruta, kandabhagna is of how many types?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+],
+[
+"10",
+"10"
+]
+],
+"a": 0,
+"xh": "सन्धिमुक्त 6 और काण्डभग्न 12 प्रकार का है।",
+"xe": "Sandhimukta is of 6 and kandabhagna of 12 types.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "one",
+"q": "घोड़े के कान की तरह उठा हुआ अस्थिभग्न कौन-सा है?",
+"e": "Which fracture rises up like a horse's ear?",
+"o": [
+[
+"वक्र",
+"Vakra"
+],
+[
+"स्फुटित",
+"Sphutita"
+],
+[
+"अश्वकर्ण",
+"Ashvakarna"
+],
+[
+"कर्कटक",
+"Karkataka"
+]
+],
+"a": 2,
+"xh": "अश्वकर्ण भग्न घोड़े के कान की तरह ऊपर उठा होता है।",
+"xe": "Ashvakarna fracture projects like a horse's ear.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "one",
+"q": "बच्चों (तरुण) की अस्थियाँ चोट लगने पर सामान्यतः क्या करती हैं?",
+"e": "On injury, young (tender) bones usually do what?",
+"o": [
+[
+"टूट जाती हैं",
+"Break"
+],
+[
+"फट जाती हैं",
+"Split"
+],
+[
+"चूर्ण होती हैं",
+"Crumble"
+],
+[
+"मुड़ जाती हैं",
+"Bend"
+]
+],
+"a": 3,
+"xh": "तरुण अस्थियाँ मुड़ती हैं और नलक (नली वाली) अस्थियाँ टूटती हैं।",
+"xe": "Tender bones bend while tubular bones break.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने मुखरोग कुल कितने बताए हैं?",
+"e": "How many mouth diseases does Sushruta describe in total?",
+"o": [
+[
+"72",
+"72"
+],
+[
+"65",
+"65"
+],
+[
+"60",
+"60"
+],
+[
+"67",
+"67"
+]
+],
+"a": 1,
+"xh": "7 स्थानों में कुल 65 मुखरोग बताए गए हैं।",
+"xe": "65 mouth diseases are described across 7 sites.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "one",
+"q": "दाँत शीत, उष्ण और स्पर्श सहन न करें, यह कौन-सा दन्तरोग है?",
+"e": "Teeth intolerant of cold, heat and touch indicate which disease?",
+"o": [
+[
+"भञ्जनक",
+"Bhanjanaka"
+],
+[
+"कृमिदन्तक",
+"Krimidantaka"
+],
+[
+"दन्तहर्ष",
+"Dantaharsha"
+],
+[
+"दालन",
+"Dalana"
+]
+],
+"a": 2,
+"xh": "वात से दन्तहर्ष में दाँत शीत, उष्ण व स्पर्श सहन नहीं करते।",
+"xe": "In dantaharsha (vata), teeth cannot bear cold, heat or touch.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "one",
+"q": "जिह्वा के नीचे कफ-रक्त से होने वाला गहरा शोथ जो जिह्वा को स्तम्भित करे, क्या कहलाता है?",
+"e": "A deep kapha-rakta swelling under the tongue that stiffens it is called?",
+"o": [
+[
+"अधिजिह्व",
+"Adhijihva"
+],
+[
+"अलास",
+"Alasa"
+],
+[
+"कण्टक",
+"Kantaka"
+],
+[
+"उपजिह्विका",
+"Upajihvika"
+]
+],
+"a": 1,
+"xh": "अलास जिह्वा के नीचे गहरा शोथ है जो जिह्वा को स्तम्भित करता है।",
+"xe": "Alasa is a deep sublingual swelling that stiffens the tongue.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "क्षुद्ररोगों के दोष पर कौन-से कथन सही हैं?",
+"e": "Which statements about doshas of minor diseases are correct?",
+"s": [
+"अजगल्लिका कफ-वातज है",
+"विदारिका सन्निपातज है",
+"जालगर्दभ कफज है"
+],
+"se": [
+"Ajagallika is kapha-vataja",
+"Vidarika is sannipataja",
+"Jalagardabha is kaphaja"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। जालगर्दभ पित्तज है और पकता नहीं; पहले दोनों कथन सही हैं।",
+"xe": "Statements 1 and 2 are correct. Jalagardabha is pittaja and does not suppurate; the first two are correct.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "जन्मजात क्षुद्ररोगों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about congenital minor diseases are correct?",
+"s": [
+"जतुमणि जन्मजात है",
+"न्यच्छ जन्मजात है",
+"मषक जन्मजात है"
+],
+"se": [
+"Jatumani is congenital",
+"Nyaccha is congenital",
+"Mashaka is congenital"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। जतुमणि (कफ-रक्त) और न्यच्छ जन्मजात हैं; मषक वात से उड़द जैसा होता है।",
+"xe": "Statements 1 and 2 are correct. Jatumani and nyaccha are congenital; mashaka is a vata growth like black gram.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "पलित के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about palita are correct?",
+"s": [
+"क्रोध, शोक, श्रम इसके कारण हैं",
+"शरीर की ऊष्मा सिर में जाकर बाल पकाती है",
+"यह मुख्यतः कफज है"
+],
+"se": [
+"Anger, grief and exertion cause it",
+"Body heat reaching the head greys hair",
+"It is mainly kaphaja"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। क्रोध-शोक-श्रम से शरीर की ऊष्मा और पित्त सिर में जाकर बाल पकाते हैं; यह कफज नहीं।",
+"xe": "Statements 1 and 2 are correct. Anger, grief and exertion send heat and pitta to the head; it is not kaphaja.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "लिङ्ग के क्षुद्ररोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about penile minor diseases are correct?",
+"s": [
+"परिवर्तिका में चर्म पीछे उलटकर अटक जाता है",
+"अवपाटिका में चर्म फट जाता है",
+"निरुद्धप्रकश में मूत्रधारा पतली हो जाती है"
+],
+"se": [
+"In parivartika the foreskin retracts and gets stuck",
+"In avapatika the foreskin tears",
+"In niruddhaprakasha the urine stream becomes thin"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। परिवर्तिका (paraphimosis), अवपाटिका (फटा चर्म) और निरुद्धप्रकश (phimosis, पतली धारा) तीनों सही।",
+"xe": "All three statements are correct. Parivartika, avapatika and niruddhaprakasha are all correctly described.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "दोषों पर आधारित इन क्षुद्ररोगों में कौन-से कथन सही हैं?",
+"e": "Which statements about doshas of these minor diseases are correct?",
+"s": [
+"अनुशयी कफज है और भीतर पकती है",
+"तिलकालक त्रिदोषज है",
+"वृषणकच्छू वातज है"
+],
+"se": [
+"Anushayi is kaphaja and suppurates inside",
+"Tilakalaka is tridoshic",
+"Vrishanakacchu is vataja"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वृषणकच्छू कफ-रक्तज है; अनुशयी और तिलकालक के कथन सही हैं।",
+"xe": "Statements 1 and 2 are correct. Vrishanakacchu is kapha-raktaja; the other two are correct.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "शूकदोषों पर कौन-से कथन सही हैं?",
+"e": "Which statements about shukadoshas are correct?",
+"s": [
+"सर्षपिका कफ-रक्तज है",
+"अष्ठीलिका वातज है",
+"पुष्करिका कफज है"
+],
+"se": [
+"Sarshapika is kapha-raktaja",
+"Ashthilika is vataja",
+"Pushkarika is kaphaja"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। पुष्करिका पित्त-रक्तज है और कमल के बीजकोष जैसी होती है।",
+"xe": "Statements 1 and 2 are correct. Pushkarika is pitta-raktaja and like a lotus pod.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "stmt",
+"q": "शूकदोषों के दोष पर कौन-से कथन सही हैं?",
+"e": "Which statements about doshas of shukadoshas are correct?",
+"s": [
+"ग्रथित कफज है",
+"अवमन्थ कफ-रक्तज है",
+"मांसपाक सर्वदोषज है"
+],
+"se": [
+"Grathita is kaphaja",
+"Avamantha is kapha-raktaja",
+"Mamsapaka is tridoshic"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। ग्रथित कफज, अवमन्थ कफ-रक्तज और मांसपाक सर्वदोषज है।",
+"xe": "All three statements are correct. Grathita kaphaja, avamantha kapha-raktaja and mamsapaka tridoshic.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "stmt",
+"q": "शूकदोष जन्य तिलकालक के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about tilakalaka of shukadosha are correct?",
+"s": [
+"यह सन्निपातज है",
+"काले या विषैले शूक से होता है",
+"यह सुखसाध्य है"
+],
+"se": [
+"It is sannipataja",
+"It is caused by black or poisonous shuka",
+"It is easily curable"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। तिलकालक सन्निपातज है, काले या विषैले शूक से होता है और असाध्य माना गया है।",
+"xe": "Statements 1 and 2 are correct. Tilakalaka is sannipataja, from black/poisonous shuka, and incurable.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "stmt",
+"q": "भग्न के भेदों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of bhagna are correct?",
+"s": [
+"भग्न दो प्रकार का है: सन्धिमुक्त और काण्डभग्न",
+"सन्धिमुक्त 6 प्रकार का है",
+"काण्डभग्न 8 प्रकार का है"
+],
+"se": [
+"Bhagna is of two kinds: sandhimukta and kandabhagna",
+"Sandhimukta is of 6 types",
+"Kandabhagna is of 8 types"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। काण्डभग्न 12 प्रकार का है, 8 नहीं।",
+"xe": "Statements 1 and 2 are correct. Kandabhagna is of 12 types, not 8.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "stmt",
+"q": "सन्धिमुक्त के भेदों पर कौन-से कथन सही हैं?",
+"e": "Which are types of sandhimukta (dislocation)?",
+"s": [
+"उत्पिष्ट और विश्लिष्ट",
+"विवर्तित और अवक्षिप्त",
+"कर्कटक और अश्वकर्ण"
+],
+"se": [
+"Utpishta and vishlishta",
+"Vivartita and avakshipta",
+"Karkataka and ashvakarna"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कर्कटक और अश्वकर्ण काण्डभग्न के भेद हैं, सन्धिमुक्त के नहीं।",
+"xe": "Statements 1 and 2 are correct. Karkataka and ashvakarna are types of fracture, not dislocation.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "stmt",
+"q": "असाध्य (वर्ज्य) भग्न पर कौन-से कथन सही हैं?",
+"e": "Which statements about fractures to be refused are correct?",
+"s": [
+"कपाल का भग्न",
+"जघन (श्रोणि) का पिसा भग्न",
+"अङ्गुली का सामान्य भग्न"
+],
+"se": [
+"Fracture of the skull",
+"Crushed fracture of the pelvis",
+"Simple fracture of a finger"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कपाल भग्न और जघन का प्रतिपिष्ट भग्न वर्ज्य हैं; अङ्गुली का सामान्य भग्न साध्य है।",
+"xe": "Statements 1 and 2 are correct. Skull and crushed pelvic fractures are refused; a simple finger fracture is curable.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "stmt",
+"q": "काण्डभग्न के भेदों पर कौन-से कथन सही हैं?",
+"e": "Which are types of kandabhagna?",
+"s": [
+"मज्जानुगत",
+"अतिपातित",
+"विवर्तित"
+],
+"se": [
+"Majjanugata",
+"Atipatita",
+"Vivartita"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। विवर्तित सन्धिमुक्त का भेद है; मज्जानुगत और अतिपातित काण्डभग्न के भेद हैं।",
+"xe": "Statements 1 and 2 are correct. Vivartita is a dislocation; the other two are fracture types.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "stmt",
+"q": "ओष्ठरोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about lip diseases are correct?",
+"s": [
+"ओष्ठरोग 8 हैं",
+"रक्तज में खजूर रंग की पिडकाएँ होती हैं",
+"मेदज में घी के ऊपरी भाग जैसा, स्फटिक समान स्राव होता है"
+],
+"se": [
+"Lip diseases are 8",
+"Raktaja shows date-coloured papules",
+"Medaja is like ghee's top layer with crystal-clear discharge"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों कथन सुश्रुत निदान 16 के अनुसार सही हैं।",
+"xe": "All three statements are correct. All three are correct as per Nidana 16.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "दन्तमूल रोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about gum diseases are correct?",
+"s": [
+"दन्तमूल रोग 15 हैं",
+"शीताद कफ-रक्तज है",
+"महाशौषिर कफज है"
+],
+"se": [
+"Gum diseases are 15",
+"Shitada is kapha-raktaja",
+"Mahashaushira is kaphaja"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। महाशौषिर सर्वदोषज है।",
+"xe": "Statements 1 and 2 are correct. Mahashaushira is tridoshic.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "कण्ठरोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about throat diseases are correct?",
+"s": [
+"कण्ठरोग 17 हैं",
+"रोहिणी 5 प्रकार की है",
+"रक्तज रोहिणी सुखसाध्य है"
+],
+"se": [
+"Throat diseases are 17",
+"Rohini is of 5 types",
+"Raktaja rohini is easily curable"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रक्तज रोहिणी असाध्य कही गई है।",
+"xe": "Statements 1 and 2 are correct. Raktaja rohini is said to be incurable.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "match",
+"q": "क्षुद्ररोग और उसकी विशेषता का मिलान करें:",
+"e": "Match the minor disease with its feature:",
+"A": [
+"यवप्रख्या",
+"अन्धालजी",
+"विवृता",
+"कुनख"
+],
+"Ae": [
+"Yavaprakhya",
+"Andhalaji",
+"Vivrita",
+"Kunakha"
+],
+"B": [
+"जौ के आकार की",
+"चोट से नख विकृति",
+"खुले मुख वाली, पित्तज",
+"मुखरहित"
+],
+"Be": [
+"Barley-shaped",
+"Nail deformity after injury",
+"Open-mouthed, pittaja",
+"Without opening"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+]
+],
+"a": 3,
+"xh": "यवप्रख्या जौ जैसी, अन्धालजी मुखरहित, विवृता खुले मुख वाली और कुनख अभिघात से।",
+"xe": "Yavaprakhya barley-like, andhalaji closed, vivrita open, kunakha from injury.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "match",
+"q": "शूकदोष और उसकी आकृति का मिलान करें:",
+"e": "Match the shukadosha with its appearance:",
+"A": [
+"उत्तमा",
+"कुम्भीका",
+"पुष्करिका",
+"शतपोनक"
+],
+"Ae": [
+"Uttama",
+"Kumbhika",
+"Pushkarika",
+"Shataponaka"
+],
+"B": [
+"मूँग या उड़द जैसी",
+"अनेक सूक्ष्म छिद्र",
+"कमल बीजकोष जैसी",
+"जामुन की गुठली जैसी"
+],
+"Be": [
+"Like mung or urad",
+"Many tiny openings",
+"Like a lotus pod",
+"Like a jamun seed"
+],
+"o": [
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+]
+],
+"a": 2,
+"xh": "उत्तमा मूँग-उड़द जैसी, कुम्भीका जामुन गुठली जैसी, पुष्करिका कमल जैसी, शतपोनक बहुछिद्री।",
+"xe": "Uttama like pulses, kumbhika like jamun seed, pushkarika lotus-like, shataponaka many holes.",
+"r": "सु.नि. 14 (शूकदोषनिदान)"
+},
+{
+"t": "match",
+"q": "दन्तरोग और उसके लक्षण का मिलान करें:",
+"e": "Match the dental disease with its feature:",
+"A": [
+"दालन",
+"कृमिदन्तक",
+"दन्तशर्करा",
+"श्यावदन्तक"
+],
+"Ae": [
+"Dalana",
+"Krimidantaka",
+"Dantasharkara",
+"Shyavadantaka"
+],
+"B": [
+"काला, छिद्रयुक्त, हिलता दाँत",
+"तीव्र पीड़ा से दाँत फटें",
+"दाँतों पर शर्करा जैसा मल",
+"पित्त-रक्त से श्याव/नीला दाँत"
+],
+"Be": [
+"Black, holed, loose tooth",
+"Teeth split with severe pain",
+"Gritty tartar on teeth",
+"Dusky blue tooth from pitta-rakta"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 3,
+"xh": "दालन फटना, कृमिदन्तक छिद्र, दन्तशर्करा मल जमाव और श्यावदन्तक नीला दाँत।",
+"xe": "Dalana splitting, krimidantaka cavities, dantasharkara tartar, shyavadantaka discolouration.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "match",
+"q": "कण्ठरोग और उसके लक्षण का मिलान करें:",
+"e": "Match the throat disease with its feature:",
+"A": [
+"कण्ठशालूक",
+"गिलायु",
+"शतघ्नी",
+"गलौघ"
+],
+"Ae": [
+"Kanthashaluka",
+"Gilayu",
+"Shataghni",
+"Galaugha"
+],
+"B": [
+"आमलक गुठली जैसी, भोजन अटके",
+"मांसाङ्कुरों से भरी घन वर्ति",
+"अन्न-जल रोकने वाला बड़ा शोथ",
+"बेर की गुठली जैसी कफज ग्रन्थि"
+],
+"Be": [
+"Amla-seed lump, food feels stuck",
+"Dense mass full of fleshy sprouts",
+"Large swelling blocking food and water",
+"Kaphaja lump like a jujube seed"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+]
+],
+"a": 3,
+"xh": "कण्ठशालूक बेर गुठली जैसी, गिलायु आमलक जैसी, शतघ्नी मांसाङ्कुरयुक्त और गलौघ अन्न-जल रोकता है।",
+"xe": "Kanthashaluka jujube-seed, gilayu amla-seed, shataghni sprouting mass, galaugha obstructing swelling.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "match",
+"q": "मुखरोग स्थान और रोगों की संख्या का मिलान करें:",
+"e": "Match the site in the mouth with the number of diseases:",
+"A": [
+"ओष्ठ",
+"दन्तमूल",
+"जिह्वा",
+"तालु"
+],
+"Ae": [
+"Lips",
+"Gums",
+"Tongue",
+"Palate"
+],
+"B": [
+"15",
+"8",
+"9",
+"5"
+],
+"Be": [
+"15",
+"8",
+"9",
+"5"
+],
+"o": [
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+]
+],
+"a": 3,
+"xh": "ओष्ठ 8, दन्तमूल 15, जिह्वा 5 और तालु 9 रोग।",
+"xe": "Lips 8, gums 15, tongue 5, palate 9.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "खालित्य/इन्द्रलुप्त में गिरे बाल पुनः नहीं उगते।",
+"Ae": "In indralupta the fallen hair does not regrow.",
+"R": "रक्त और कफ रोमकूपों को अवरुद्ध कर देते हैं।",
+"Re": "Rakta and kapha block the hair follicles.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "संनिरुद्धगुद अत्यन्त कष्टसाध्य है।",
+"Ae": "Sanniruddhaguda is very hard to cure.",
+"R": "इसमें गुदमार्ग संकुचित होकर मल कठिनाई से निकलता है।",
+"Re": "In it the anal passage narrows and stool passes with difficulty.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं; मार्ग संकुचित होने से ही यह कष्टसाध्य है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "काण्डभग्न में दबाने पर शब्द (क्रेपिटस) होता है।",
+"Ae": "In kandabhagna there is crepitus on pressing.",
+"R": "सन्धिमुक्त भी 6 प्रकार का होता है।",
+"Re": "Sandhimukta is of 6 types.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.नि. 15 (भग्ननिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "जालगर्दभ पककर पूय बनाता है।",
+"Ae": "Jalagardabha suppurates and forms pus.",
+"R": "जालगर्दभ पित्तज, ज्वर-दाहयुक्त, फैलने वाला शोथ है।",
+"Re": "Jalagardabha is a pittaja spreading swelling with fever and burning.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: जालगर्दभ पकता नहीं। R सही है।",
+"xe": "A is false: jalagardabha does not suppurate. R is true.",
+"r": "सु.नि. 13 (क्षुद्ररोगनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "वलय कण्ठरोग साध्य है।",
+"Ae": "Valaya throat disease is curable.",
+"R": "कफ अन्नमार्ग को रोककर लम्बा, उन्नत शोथ करता है।",
+"Re": "Kapha blocks the food passage forming a long raised swelling.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: वलय सर्वथा वर्ज्य (असाध्य) है। R सही है।",
+"xe": "A is false: valaya is to be refused. R is true.",
+"r": "सु.नि. 16 (मुखरोगनिदान)"
+}
+]
+}

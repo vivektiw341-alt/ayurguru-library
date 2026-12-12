@@ -1,0 +1,1654 @@
+{
+"id": "nidana-2",
+"sthana": "निदान स्थान",
+"en": "Nidana Sthana",
+"test": 2,
+"chapters": [
+5,
+8
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत ने कुल कितने प्रकार के कुष्ठ बताए हैं?",
+"e": "How many types of kushtha does Sushruta describe?",
+"o": [
+[
+"11",
+"11"
+],
+[
+"20",
+"20"
+],
+[
+"7",
+"7"
+],
+[
+"18",
+"18"
+]
+],
+"a": 3,
+"xh": "कुष्ठ 18 हैं: 7 महाकुष्ठ और 11 क्षुद्रकुष्ठ।",
+"xe": "There are 18 kushthas: 7 major and 11 minor.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार वात से कौन-सा महाकुष्ठ होता है?",
+"e": "According to Sushruta, which major kushtha is due to vata?",
+"o": [
+[
+"अरुण",
+"Aruna"
+],
+[
+"औदुम्बर",
+"Audumbara"
+],
+[
+"दद्रु",
+"Dadru"
+],
+[
+"पुण्डरीक",
+"Pundarika"
+]
+],
+"a": 0,
+"xh": "वात से अरुण; पित्त से औदुम्बर, ऋष्यजिह्व, कपाल, काकणक; श्लेष्मा से पुण्डरीक और दद्रु।",
+"xe": "Vata causes aruna; pitta causes audumbara, rishyajihva, kapala, kakanaka; kapha causes pundarika and dadru.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "कौन-से जन्मजात (आदिबल प्रवृत्त) कुष्ठ असाध्य बताए गए हैं?",
+"e": "Which congenital kushthas are incurable?",
+"o": [
+[
+"पौण्डरीक और काकणक",
+"Paundarika and kakanaka"
+],
+[
+"पामा और कच्छू",
+"Pama and kachchhu"
+],
+[
+"सिध्म और दद्रु",
+"Sidhma and dadru"
+],
+[
+"अरुण और कपाल",
+"Aruna and kapala"
+]
+],
+"a": 0,
+"xh": "आदिबल प्रवृत्त पौण्डरीक और काकणक कुष्ठ असाध्य हैं।",
+"xe": "Congenital paundarika and kakanaka are incurable.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "श्वेत, कण्डूयुक्त, खुरचने पर झड़ने वाला और प्रायः ऊर्ध्वकाय में होने वाला क्षुद्रकुष्ठ कौन-सा है?",
+"e": "Which minor kushtha is white, itchy, flakes on scratching and mostly on the upper body?",
+"o": [
+[
+"सिध्म",
+"Sidhma"
+],
+[
+"किटिभ",
+"Kitibha"
+],
+[
+"रकसा",
+"Rakasa"
+],
+[
+"विचर्चिका",
+"Vicharchika"
+]
+],
+"a": 0,
+"xh": "सिध्म कण्डूयुक्त, श्वेत, अपायी, पतला और प्रायः ऊर्ध्वकाय में होता है।",
+"xe": "Sidhma is itchy, white, flaky, thin and mostly on the upper body.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "पैरों में कण्डू, दाह और पीड़ा वाला कुष्ठ क्या कहलाता है?",
+"e": "Kushtha on the feet with itching, burning and pain is called?",
+"o": [
+[
+"चर्मदल",
+"Charmadala"
+],
+[
+"विचर्चिका",
+"Vicharchika"
+],
+[
+"विपादिका",
+"Vipadika"
+],
+[
+"पामा",
+"Pama"
+]
+],
+"a": 2,
+"xh": "अङ्गों पर रेखाएँ, कण्डू, रूक्षता विचर्चिका है; पैरों में यही विपादिका कहलाती है।",
+"xe": "Vicharchika on the limbs is called vipadika when on the feet.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार परिसर्प किस दोष का क्षुद्रकुष्ठ है?",
+"e": "According to Sushruta, parisarpa is a minor kushtha of which dosha?",
+"o": [
+[
+"वात",
+"Vata"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"सन्निपात",
+"Sannipata"
+],
+[
+"पित्त",
+"Pitta"
+]
+],
+"a": 0,
+"xh": "अरुंषि, सिध्म, रकसा, महाकुष्ठ, एककुष्ठ कफज; परिसर्प वातज; शेष पित्तज हैं।",
+"xe": "Arumshi, sidhma, rakasa, mahakushtha, ekakushtha are kaphaja; parisarpa vataja; the rest pittaja.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "संयमी रोगी का कौन-सा कुष्ठ याप्य बताया गया है?",
+"e": "In a self-controlled patient, kushtha in which tissue is yapya?",
+"o": [
+[
+"रक्तगत",
+"Blood"
+],
+[
+"त्वक्गत",
+"Skin"
+],
+[
+"मेदोगत",
+"Medas"
+],
+[
+"अस्थिगत",
+"Bone"
+]
+],
+"a": 2,
+"xh": "त्वक्, रक्त, मांसगत कुष्ठ साध्य, मेदोगत याप्य और उससे आगे असाध्य है।",
+"xe": "Kushtha in skin, blood, muscle is curable; in medas palliable; deeper incurable.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "कुष्ठ के धातुओं में गहरे जाने की उपमा किससे दी गई है?",
+"e": "The spread of kushtha deeper into tissues is compared to what?",
+"o": [
+[
+"आग का फैलना",
+"Spreading fire"
+],
+[
+"वनस्पति की जड़ें जो वर्षा से भूमि में गहरी जाती हैं",
+"Plant roots going deeper into soil after rain"
+],
+[
+"तेल की बूँद",
+"A drop of oil"
+],
+[
+"बादलों का फैलना",
+"Spreading clouds"
+]
+],
+"a": 1,
+"xh": "जैसे वनस्पति की जड़ें वर्षा से बढ़कर भूमि में गहरी जाती हैं, वैसे चिकित्सा न होने पर कुष्ठ धातुओं में व्याप्त होता है।",
+"xe": "Like roots spreading deep after rain, untreated kushtha spreads into deeper tissues.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "one",
+"q": "सभी प्रमेहों का सामान्य लक्षण क्या है?",
+"e": "What is the common feature of all pramehas?",
+"o": [
+[
+"मूत्र का रुकना",
+"Retention of urine"
+],
+[
+"मूत्र में पथरी",
+"Stones in urine"
+],
+[
+"रक्तयुक्त मूत्र",
+"Bloody urine"
+],
+[
+"आविल और प्रभूत मूत्र",
+"Turbid and excessive urine"
+]
+],
+"a": 3,
+"xh": "सभी प्रमेहों का लक्षण आविल (मलिन) और प्रभूत (अधिक) मूत्र है।",
+"xe": "Turbid and profuse urine is common to all pramehas.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "कफज प्रमेह कितने हैं?",
+"e": "How many kaphaja pramehas are there?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"20",
+"20"
+],
+[
+"4",
+"4"
+],
+[
+"10",
+"10"
+]
+],
+"a": 3,
+"xh": "कफ से 10, पित्त से 6 और वात से 4, कुल 20 प्रमेह हैं।",
+"xe": "Kapha causes 10, pitta 6 and vata 4: 20 pramehas.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "मत्त हाथी की तरह निरन्तर मूत्र प्रवृत्ति वाला प्रमेह कौन-सा है?",
+"e": "Which prameha has continuous urination like an intoxicated elephant?",
+"o": [
+[
+"सुरामेह",
+"Surameha"
+],
+[
+"शनैर्मेह",
+"Shanairmeha"
+],
+[
+"उदकमेह",
+"Udakameha"
+],
+[
+"हस्तिमेह",
+"Hastimeha"
+]
+],
+"a": 3,
+"xh": "हस्तिमेह वातज प्रमेह है जिसमें मत्त हाथी की तरह निरन्तर मूत्र आता है।",
+"xe": "Hastimeha is a vataja prameha with continuous urination like a rutting elephant.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "वातज प्रमेह असाध्य क्यों हैं?",
+"e": "Why are vataja pramehas incurable?",
+"o": [
+[
+"वायु मेद, मज्जा, वसा सहित पूरे शरीर को निचोड़कर नीचे ले जाता है",
+"Vata squeezes fat, marrow and lipids from the whole body downward"
+],
+[
+"क्योंकि वे शीघ्र ठीक होते हैं",
+"They heal fast"
+],
+[
+"क्योंकि उनमें दर्द नहीं होता",
+"They are painless"
+],
+[
+"क्योंकि वे बालकों में होते हैं",
+"They occur in children"
+]
+],
+"a": 0,
+"xh": "पूरे शरीर को निचोड़कर मेद, मज्जा, वसा सहित वायु नीचे जाता है, अतः वातज प्रमेह असाध्य हैं।",
+"xe": "Vata drains fat, marrow and lipids from the whole body, so vataja pramehas are incurable.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "सकोरे के आकार की, बीच में दबी प्रमेह पिडका कौन-सी है?",
+"e": "Which prameha boil is saucer-shaped and depressed in the centre?",
+"o": [
+[
+"जालिनी",
+"Jalini"
+],
+[
+"शराविका",
+"Sharavika"
+],
+[
+"कच्छपिका",
+"Kachchhapika"
+],
+[
+"पुत्रिणी",
+"Putrini"
+]
+],
+"a": 1,
+"xh": "शराविका शराव (सकोरे) के आकार-प्रमाण की, बीच में दबी होती है।",
+"xe": "Sharavika is saucer-shaped with a depressed centre.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "प्रमेह पिडकाएँ कुल कितनी बताई गई हैं?",
+"e": "How many prameha boils are described?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+],
+[
+"10",
+"10"
+],
+[
+"12",
+"12"
+]
+],
+"a": 2,
+"xh": "शराविका, सर्षपिका, कच्छपिका, जालिनी, विनता, पुत्रिणी, मसूरिका, अलजी, विदारिका, विद्रधिका, ये 10 पिडकाएँ हैं।",
+"xe": "Ten boils: sharavika, sarshapika, kachchhapika, jalini, vinata, putrini, masurika, alaji, vidarika, vidradhika.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "मधुमेही की कौन-सी प्रवृत्ति बताई गई है?",
+"e": "What tendency of a madhumehi is described?",
+"o": [
+[
+"अधिक व्यायाम करता है",
+"Exercises a lot"
+],
+[
+"जागता रहता है",
+"Stays awake"
+],
+[
+"निरन्तर दौड़ना चाहता है",
+"Wants to keep running"
+],
+[
+"चलने से खड़ा होना, खड़े से बैठना, बैठे से लेटना चाहता है",
+"Prefers standing to walking, sitting to standing, lying to sitting"
+]
+],
+"a": 3,
+"xh": "मधुमेही चलने से खड़ा होना, खड़े से बैठना, बैठे से लेटना और लेटने से सोना चाहता है।",
+"xe": "The diabetic prefers standing to walking, sitting to standing, lying to sitting and sleeping to lying.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने कितने प्रकार के उदर बताए हैं?",
+"e": "How many types of udara does Sushruta describe?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"10",
+"10"
+]
+],
+"a": 1,
+"xh": "उदर 8 हैं: वातज, पित्तज, कफज, सन्निपातज (दूष्योदर), प्लीहोदर, बद्धगुद, परिस्रावी और दकोदर।",
+"xe": "Eight udaras: vataja, pittaja, kaphaja, sannipataja, plihodara, baddhaguda, parisravi and dakodara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "one",
+"q": "शत्रु द्वारा दिए गर विष या दूषीविष से होने वाला उदर कौन-सा है?",
+"e": "Which udara results from poison given by enemies or dushivisha?",
+"o": [
+[
+"दूष्योदर (सन्निपातोदर)",
+"Dushyodara (sannipatodara)"
+],
+[
+"प्लीहोदर",
+"Plihodara"
+],
+[
+"बद्धगुद",
+"Baddhaguda"
+],
+[
+"दकोदर",
+"Dakodara"
+]
+],
+"a": 0,
+"xh": "नख, रोम, मल मिला अन्न, गर विष या दूषीविष से त्रिदोष लक्षणों वाला घोर दूष्योदर होता है।",
+"xe": "Food mixed with nails, hair, faeces, or poison causes the dreadful tridoshaja dushyodara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "one",
+"q": "दाहिनी ओर यकृत् दुष्ट होने से होने वाला उदर क्या कहलाता है?",
+"e": "Udara due to vitiation of the liver on the right side is called?",
+"o": [
+[
+"प्लीहोदर",
+"Plihodara"
+],
+[
+"यकृद्दाल्युदर",
+"Yakriddalyudara"
+],
+[
+"परिस्रावी",
+"Parisravi"
+],
+[
+"बद्धगुद",
+"Baddhaguda"
+]
+],
+"a": 1,
+"xh": "प्लीहोदर बाएँ पार्श्व में बढ़ता है; दाहिनी ओर यकृत् दुष्ट होने पर यकृद्दाल्युदर होता है।",
+"xe": "Plihodara grows on the left; liver enlargement on the right is yakriddalyudara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "one",
+"q": "अन्न में मिला शल्य आन्त्र को भेदे और गुद से जल जैसा स्राव हो, तो कौन-सा उदर?",
+"e": "When a foreign body perforates the intestine and watery fluid leaks from the anus, which udara is it?",
+"o": [
+[
+"दकोदर",
+"Dakodara"
+],
+[
+"बद्धगुद",
+"Baddhaguda"
+],
+[
+"परिस्रावी",
+"Parisravi"
+],
+[
+"वातोदर",
+"Vatodara"
+]
+],
+"a": 2,
+"xh": "शल्य से फटी आन्त्र से जल जैसा स्राव गुद से अधिक निकले और नाभि के नीचे उदर बढ़े, वह परिस्रावी उदर है।",
+"xe": "Perforation by a foreign body with watery anal leakage and lower abdominal distension is parisravi udara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "one",
+"q": "स्नेहपान या पञ्चकर्म के बाद तुरन्त शीतल जल पीने से कौन-सा उदर होता है?",
+"e": "Drinking cold water immediately after oleation or purification causes which udara?",
+"o": [
+[
+"दकोदर",
+"Dakodara"
+],
+[
+"प्लीहोदर",
+"Plihodara"
+],
+[
+"पित्तोदर",
+"Pittodara"
+],
+[
+"परिस्रावी",
+"Parisravi"
+]
+],
+"a": 0,
+"xh": "स्नेहपान, वमन, विरेचन, निरूह के बाद तुरन्त शीतल जल पीने से जलवह स्रोत दूषित होकर दकोदर होता है।",
+"xe": "Cold water right after oleation or purification vitiates water channels causing dakodara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "one",
+"q": "किस मास तक की गर्भच्युति को 'गर्भस्राव' कहते हैं?",
+"e": "Up to which month is loss of pregnancy called garbhasrava?",
+"o": [
+[
+"छठे मास तक",
+"Up to the 6th month"
+],
+[
+"आठवें मास तक",
+"Up to the 8th month"
+],
+[
+"चौथे मास तक",
+"Up to the 4th month"
+],
+[
+"दूसरे मास तक",
+"Up to the 2nd month"
+]
+],
+"a": 2,
+"xh": "चौथे मास तक गर्भस्राव और पाँचवें-छठे मास में गर्भपात कहलाता है।",
+"xe": "Loss up to the 4th month is garbhasrava; in the 5th–6th month garbhapata.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "one",
+"q": "सामान्य प्रसव की उपमा किससे दी गई है?",
+"e": "Normal delivery is compared to what?",
+"o": [
+[
+"नदी की बाढ़",
+"A river flood"
+],
+[
+"तीर का छूटना",
+"An arrow released"
+],
+[
+"बादल की वर्षा",
+"Rain from a cloud"
+],
+[
+"पका फल जो स्वभाव से वृन्त से छूटकर गिरता है",
+"A ripe fruit falling naturally from its stalk"
+]
+],
+"a": 3,
+"xh": "जैसे पका फल समय पर स्वभाव से वृन्त से छूटता है, वैसे काल प्रकर्ष से गर्भ नाडी-बन्धन से मुक्त होकर जन्म लेता है।",
+"xe": "As a ripe fruit drops naturally, the foetus is released at term from its attachments.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "one",
+"q": "मूढगर्भ की कितनी गतियाँ बताई गई हैं?",
+"e": "How many abnormal presentations (gati) of mudhagarbha are described?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+],
+[
+"10",
+"10"
+],
+[
+"4",
+"4"
+]
+],
+"a": 1,
+"xh": "सुश्रुत ने मूढगर्भ की 8 गतियाँ बताई हैं; कुछ आचार्य कील, प्रतिखुर, बीजक, परिघ, ये 4 प्रकार मानते हैं।",
+"xe": "Sushruta describes 8 presentations; some teachers describe 4 types (kila, pratikhura, bijaka, parigha).",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "one",
+"q": "अन्तर्मृत गर्भ का लक्षण क्या है?",
+"e": "What is a sign of intrauterine foetal death?",
+"o": [
+[
+"शरीर गर्म होना",
+"Warm body"
+],
+[
+"भूख बढ़ना",
+"Increased appetite"
+],
+[
+"गर्भ का स्पन्दन न होना और श्वास में दुर्गन्ध",
+"Absence of foetal movement and foul breath"
+],
+[
+"अधिक स्पन्दन",
+"Excessive movement"
+]
+],
+"a": 2,
+"xh": "अन्तर्मृत शिशु में गर्भ स्पन्दन नहीं, प्रसव वेदना नाश, श्याव-पाण्डुता, श्वास में दुर्गन्ध और शूल होता है।",
+"xe": "Signs: no foetal movement, loss of labour pains, pallor, foul breath and colic.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "one",
+"q": "मूढगर्भ में जो पहले हाथ-पैर-सिर से योनिमुख को कील की तरह रोके, उसे क्या कहते हैं?",
+"e": "In mudhagarbha, the type that blocks the passage like a peg is called?",
+"o": [
+[
+"बीजक",
+"Bijaka"
+],
+[
+"कील",
+"Kila"
+],
+[
+"परिघ",
+"Parigha"
+],
+[
+"प्रतिखुर",
+"Pratikhura"
+]
+],
+"a": 1,
+"xh": "कील मूढगर्भ ऊपर हाथ-सिर-पैर से योनिमुख को कील की तरह रोकता है।",
+"xe": "Kila blocks the vaginal opening like a peg with hands, head and feet.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "stmt",
+"q": "कुष्ठ के पूर्वरूप पर कौन-से कथन सही हैं?",
+"e": "Which statements about the prodrome of kushtha are correct?",
+"s": [
+"त्वचा की परुषता और अकस्मात् रोमहर्ष",
+"अधिक स्वेद या अस्वेद और अङ्गों में सुप्ति",
+"क्षत का शीघ्र भरना"
+],
+"se": [
+"Roughness of skin and sudden horripilation",
+"Excess or no sweating and numbness",
+"Quick healing of wounds"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कुष्ठ के पूर्वरूप में क्षत का फैलना होता है, शीघ्र भरना नहीं।",
+"xe": "Statements 1 and 2 are correct. In the prodrome wounds spread; they do not heal quickly.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "stmt",
+"q": "कुष्ठ के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about kushtha are correct?",
+"s": [
+"सभी कुष्ठ वात, पित्त, कफ और कृमि युक्त होते हैं",
+"दोष का निर्धारण उत्सन्नता (प्रबलता) से होता है",
+"कुष्ठ केवल एक दोष से होता है"
+],
+"se": [
+"All kushthas involve vata, pitta, kapha and worms",
+"The dosha is identified by predominance",
+"Kushtha arises from one dosha only"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। सभी कुष्ठ त्रिदोष और कृमि युक्त हैं; नाम दोष की प्रबलता से रखा जाता है।",
+"xe": "Statements 1 and 2 are correct. All kushthas involve all three doshas and worms; the name follows the dominant dosha.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "stmt",
+"q": "धातुगत कुष्ठ के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about kushtha in tissues are correct?",
+"s": [
+"त्वचागत में स्पर्शहानि, वैवर्ण्य",
+"मेदोगत में दुर्गन्ध, पूय, कृमि",
+"अस्थि-मज्जागत में नासाभङ्ग, स्वरोपघात"
+],
+"se": [
+"In skin: loss of touch, discolouration",
+"In medas: foul smell, pus, worms",
+"In bone-marrow: nasal collapse, hoarseness"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। तीनों लक्षण सुश्रुत ने बताए हैं।",
+"xe": "All three statements are correct. All three are described by Sushruta.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "stmt",
+"q": "कुष्ठ के संक्रमण पर कौन-से कथन सही हैं?",
+"e": "Which statements about the spread of kushtha are correct?",
+"s": [
+"सहशय्या और सहभोजन से कुष्ठ फैल सकता है",
+"वस्त्र, माला और अनुलेपन के साझा उपयोग से फैल सकता है",
+"कुष्ठ दोष से दूषित रक्त-शुक्र वाले माता-पिता की सन्तान भी कुष्ठी हो सकती है"
+],
+"se": [
+"It can spread by sharing bed and food",
+"It can spread by sharing clothes, garlands and ointments",
+"Children of parents with vitiated blood and semen may get it"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। सुश्रुत ने प्रसङ्ग, गात्र स्पर्श, सहभोजन, सहशय्या, वस्त्र-माला से और माता-पिता से सन्तान में कुष्ठ जाने की बात कही है।",
+"xe": "All three statements are correct. Sushruta lists contact, sharing food, bed, clothes and transmission to children.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "stmt",
+"q": "प्रमेह के हेतुओं पर कौन-से कथन सही हैं?",
+"e": "Which statements about the causes of prameha are correct?",
+"s": [
+"दिवास्वप्न और अव्यायाम",
+"शीत, स्निग्ध, मधुर, मेद्य, द्रव आहार",
+"अधिक व्यायाम और उपवास"
+],
+"se": [
+"Day sleep and lack of exercise",
+"Cold, unctuous, sweet, fatty, liquid diet",
+"Excess exercise and fasting"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। दिवास्वप्न, अव्यायाम, आलस्य और शीत-स्निग्ध-मधुर-मेद्य आहार प्रमेह के हेतु हैं; व्यायाम और उपवास नहीं।",
+"xe": "Statements 1 and 2 are correct. Day sleep, inactivity and heavy sweet diet cause prameha; exercise and fasting do not.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "stmt",
+"q": "प्रमेह के पूर्वरूप पर कौन-से कथन सही हैं?",
+"e": "Which statements about the prodrome of prameha are correct?",
+"s": [
+"हाथ-पैर तल में दाह",
+"मधुर और शुक्ल मूत्र",
+"दुर्गन्धित श्वास और पिपासा"
+],
+"se": [
+"Burning of palms and soles",
+"Sweet, white urine",
+"Foul breath and thirst"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों प्रमेह के पूर्वरूप हैं।",
+"xe": "All three statements are correct. All three are prodromal signs of prameha.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "stmt",
+"q": "प्रमेह की साध्यता पर कौन-से कथन सही हैं?",
+"e": "Which statements about prognosis of prameha are correct?",
+"s": [
+"कफज प्रमेह साध्य हैं",
+"पित्तज प्रमेह याप्य हैं",
+"वातज प्रमेह सुखसाध्य हैं"
+],
+"se": [
+"Kaphaja pramehas are curable",
+"Pittaja pramehas are palliable",
+"Vataja pramehas are easily curable"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कफज साध्य (दोष-दूष्य की समक्रिया से), पित्तज याप्य और वातज असाध्य हैं।",
+"xe": "Statements 1 and 2 are correct. Kaphaja curable, pittaja palliable, vataja incurable.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "stmt",
+"q": "प्रमेह पिडकाओं के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about prameha boils are correct?",
+"s": [
+"गुद, हृदय, सिर, अंस, पृष्ठ, मर्म की पिडकाएँ असाध्य हैं",
+"पुत्रिणी बड़ी पिडका है जो छोटी पिडकाओं से घिरी होती है",
+"विनता छोटी, श्वेत पिडका है"
+],
+"se": [
+"Boils on anus, heart, head, shoulder, back, marma are incurable",
+"Putrini is a large boil surrounded by small ones",
+"Vinata is a small white boil"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मर्म आदि की पिडकाएँ असाध्य; पुत्रिणी छोटी पिडकाओं से घिरी; विनता बड़ी और नीली होती है।",
+"xe": "Statements 1 and 2 are correct. Boils on vital sites are incurable; putrini has satellite boils; vinata is large and bluish.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "stmt",
+"q": "उदर के पूर्वरूप पर कौन-से कथन सही हैं?",
+"e": "Which statements about the prodrome of udara are correct?",
+"s": [
+"बल, वर्ण और भूख का नाश",
+"उदर की वलियों का नाश और रेखाएँ",
+"पैरों में शोथ"
+],
+"se": [
+"Loss of strength, complexion and appetite",
+"Loss of abdominal folds and appearance of lines",
+"Swelling of feet"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। तीनों उदर के पूर्वरूप हैं।",
+"xe": "All three statements are correct. All three are prodromal signs of udara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "stmt",
+"q": "उदर के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of udara are correct?",
+"s": [
+"वातोदर काली सिराओं से व्याप्त, शूल और उग्र शब्द युक्त",
+"पित्तोदर में आँखें, मल, नख पीले और शीघ्र बढ़ता है",
+"कफोदर शीघ्र बढ़ता है और गर्म होता है"
+],
+"se": [
+"Vatodara has black veins, colic and loud sounds",
+"Pittodara has yellow eyes, faeces, nails and grows quickly",
+"Kaphodara grows quickly and is hot"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कफोदर शीतल, गुरु, स्थिर और धीरे बढ़ता है।",
+"xe": "Statements 1 and 2 are correct. Kaphodara is cold, heavy, stable and grows slowly.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "stmt",
+"q": "बद्धगुदोदर के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about baddhaguda udara are correct?",
+"s": [
+"आन्त्र में उपलेपी अन्न, बाल, पत्थर से मल जमा होता है",
+"उदर हृदय-नाभि के बीच बढ़ता है और मल गन्धी वमन होता है",
+"इसमें गुद से जल जैसा स्राव अधिक निकलता है"
+],
+"se": [
+"Faeces accumulate with sticky food, hair, stones in the intestine",
+"Distension between heart and navel with faecal vomiting",
+"Watery fluid leaks profusely from the anus"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। गुद से जल जैसा स्राव परिस्रावी उदर का लक्षण है।",
+"xe": "Statements 1 and 2 are correct. Watery anal leakage is a feature of parisravi udara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "stmt",
+"q": "सभी उदरों के सामान्य लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about common features of all udaras are correct?",
+"s": [
+"आध्मान और चलने में अशक्ति",
+"दुर्बलाग्नि और शोथ",
+"वात-मल का रुकना और तृष्णा"
+],
+"se": [
+"Distension and inability to walk",
+"Weak digestion and oedema",
+"Retention of flatus and faeces, thirst"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों सभी उदरों के सामान्य लक्षण हैं।",
+"xe": "All three statements are correct. All three are common features of udara.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "stmt",
+"q": "मूढगर्भ के हेतुओं पर कौन-से कथन सही हैं?",
+"e": "Which statements about causes of mudhagarbha are correct?",
+"s": [
+"मैथुन, यान-वाहन, गिरना, अभिघात",
+"उपवास, वेगाघात, अति रूक्ष-कटु भोजन",
+"नियमित हल्का व्यायाम और पौष्टिक आहार"
+],
+"se": [
+"Intercourse, riding, falls, injury",
+"Fasting, suppression of urges, dry pungent food",
+"Regular light exercise and nourishing diet"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। मैथुन, यान, अभिघात, उपवास, वेगाघात, रूक्ष-कटु आहार, शोक आदि हेतु हैं; पौष्टिक आहार नहीं।",
+"xe": "Statements 1 and 2 are correct. Intercourse, travel, injury, fasting, urge suppression, dry food and grief are causes; good diet is not.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "stmt",
+"q": "गर्भिणी के असाध्य लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about fatal signs in a pregnant woman are correct?",
+"s": [
+"जो सिर पटकती है",
+"शीतल अङ्ग और नीली उभरी सिराएँ",
+"सामान्य श्वास और गर्म अङ्ग"
+],
+"se": [
+"She who strikes her head about",
+"Cold limbs and raised blue veins",
+"Normal breathing and warm limbs"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। सिर पटकने वाली, शीतल अङ्ग, निर्लज्ज, नीली उभरी सिराओं वाली स्त्री को गर्भ मारता है और वह गर्भ को।",
+"xe": "Statements 1 and 2 are correct. A woman striking her head, with cold limbs and blue veins, and the foetus kill each other.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "stmt",
+"q": "मूढगर्भ के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of mudhagarbha are correct?",
+"s": [
+"प्रतिखुर में हाथ-पैर-सिर बाहर और शरीर अटका रहता है",
+"बीजक में एक सिर-भुजा से निकलता है",
+"परिघ में गर्भ सीधा सामान्य निकलता है"
+],
+"se": [
+"In pratikhura hands, feet and head come out while the body is stuck",
+"In bijaka it comes with head and one arm",
+"In parigha the foetus comes out normally"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। परिघ में गर्भ योनिमुख पर परिघ (अर्गला) की तरह आड़ा अटकता है, सामान्य नहीं निकलता।",
+"xe": "Statements 1 and 2 are correct. In parigha the foetus lies across the passage like a bar; it does not come out normally.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+},
+{
+"t": "match",
+"q": "वातज प्रमेह और उनके लक्षण का मिलान करें:",
+"e": "Match the vataja prameha with its feature:",
+"A": [
+"सर्पिर्मेह",
+"वसामेह",
+"क्षौद्रमेह",
+"हस्तिमेह"
+],
+"Ae": [
+"Sarpirmeha",
+"Vasameha",
+"Kshaudrameha",
+"Hastimeha"
+],
+"B": [
+"घी जैसा मूत्र",
+"मधु रस-वर्ण",
+"वसा जैसा मूत्र",
+"मत्त हाथी की तरह निरन्तर"
+],
+"Be": [
+"Ghee-like urine",
+"Honey-like taste and colour",
+"Fat-like urine",
+"Continuous like a rutting elephant"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 1,
+"xh": "सर्पिर्मेह घी जैसा, वसामेह वसा जैसा, क्षौद्रमेह मधु जैसा और हस्तिमेह निरन्तर मूत्र वाला है।",
+"xe": "Sarpi: ghee-like; vasa: fat-like; kshaudra: honey-like; hasti: continuous.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "match",
+"q": "पित्तज प्रमेह और लक्षण का मिलान करें:",
+"e": "Match the pittaja prameha with its feature:",
+"A": [
+"नीलमेह",
+"हरिद्रामेह",
+"अम्लमेह",
+"मञ्जिष्ठामेह"
+],
+"Ae": [
+"Nilameha",
+"Haridrameha",
+"Amlameha",
+"Manjishthameha"
+],
+"B": [
+"फेनयुक्त, स्वच्छ, नीला",
+"अम्ल रस-गन्ध",
+"मञ्जिष्ठा जल जैसा",
+"दाहयुक्त, हल्दी जैसा"
+],
+"Be": [
+"Frothy, clear, bluish",
+"Sour taste and smell",
+"Like manjishtha water",
+"Burning, turmeric-coloured"
+],
+"o": [
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 0,
+"xh": "नीलमेह नीला, हरिद्रामेह हल्दी जैसा, अम्लमेह अम्ल और मञ्जिष्ठामेह मञ्जिष्ठा जल जैसा।",
+"xe": "Nila bluish, haridra turmeric-like, amla sour, manjishtha madder-coloured.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "match",
+"q": "प्रमेह पिडका और आकृति का मिलान करें:",
+"e": "Match the prameha boil with its shape:",
+"A": [
+"सर्षपिका",
+"कच्छपिका",
+"मसूरिका",
+"विदारिका"
+],
+"Ae": [
+"Sarshapika",
+"Kachchhapika",
+"Masurika",
+"Vidarika"
+],
+"B": [
+"मसूर के आकार की",
+"गौर सर्षप के आकार की",
+"कछुए के आकार की, दाहयुक्त",
+"विदारीकन्द जैसी गोल, कठिन"
+],
+"Be": [
+"Lentil-sized",
+"Size of white mustard",
+"Tortoise-shaped, burning",
+"Round, hard like vidari tuber"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+]
+],
+"a": 3,
+"xh": "सर्षपिका सर्षप जैसी, कच्छपिका कछुए जैसी, मसूरिका मसूर जैसी, विदारिका विदारीकन्द जैसी।",
+"xe": "Sarshapika mustard-like, kachchhapika tortoise-like, masurika lentil-like, vidarika tuber-like.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "match",
+"q": "क्षुद्रकुष्ठ और लक्षण का मिलान करें:",
+"e": "Match the minor kushtha with its feature:",
+"A": [
+"एककुष्ठ",
+"चर्मदल",
+"किटिभ",
+"पामा"
+],
+"Ae": [
+"Ekakushtha",
+"Charmadala",
+"Kitibha",
+"Pama"
+],
+"B": [
+"स्राव, कण्डू, दाह युक्त सूक्ष्म पिडकाएँ",
+"हथेली-तलवों में कण्डू, ओष",
+"शरीर काला-अरुण",
+"स्रावी, गोल, घन, कृष्ण"
+],
+"Be": [
+"Small oozing, itchy, burning papules",
+"Itching and burning of palms and soles",
+"Body turns blackish-red",
+"Oozing, round, thick, black"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+]
+],
+"a": 3,
+"xh": "एककुष्ठ में शरीर काला-अरुण, चर्मदल हथेली-तलवों में, किटिभ गोल-घन-कृष्ण और पामा सूक्ष्म स्रावी पिडकाएँ।",
+"xe": "Ekakushtha blackish-red, charmadala on palms and soles, kitibha round and dark, pama small oozing papules.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "match",
+"q": "उदर और उसके कारण का मिलान करें:",
+"e": "Match the udara with its cause:",
+"A": [
+"प्लीहोदर",
+"बद्धगुद",
+"परिस्रावी",
+"दकोदर"
+],
+"Ae": [
+"Plihodara",
+"Baddhaguda",
+"Parisravi",
+"Dakodara"
+],
+"B": [
+"शोधन के बाद शीतल जल पीना",
+"दुष्ट रक्त-कफ से प्लीहा वृद्धि",
+"शल्य से आन्त्र भेदन",
+"आन्त्र में मल, बाल, पत्थर का जमना"
+],
+"Be": [
+"Cold water after purification",
+"Spleen enlargement from vitiated blood and kapha",
+"Intestinal perforation by a foreign body",
+"Faeces, hair, stones blocking intestine"
+],
+"o": [
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+]
+],
+"a": 3,
+"xh": "प्लीहोदर प्लीहा वृद्धि से, बद्धगुद मल के रुकने से, परिस्रावी आन्त्र भेदन से और दकोदर शोधन के बाद शीतल जल से।",
+"xe": "Plihodara from spleen, baddhaguda from obstruction, parisravi from perforation, dakodara from cold water after purification.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कुष्ठ जैसा कष्टकारी रोग नहीं कहा गया।",
+"Ae": "No disease is said to be as distressing as kushtha.",
+"R": "सुश्रुत के अनुसार पापकर्मों से पापरोग कुष्ठ उत्पन्न होता है और पुनर्जन्म में भी प्राप्त होता है।",
+"Re": "Per Sushruta, kushtha arises from sinful deeds and follows into the next birth.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही (सुश्रुत के अनुसार) हैं और R, A की व्याख्या करता है।",
+"xe": "Both are as stated by Sushruta and R explains A.",
+"r": "सु.नि. 5 (कुष्ठनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सभी प्रमेह सर्वदोषज होते हैं।",
+"Ae": "All pramehas involve all doshas.",
+"R": "प्रमेह के 20 भेदों का नाम प्रबल दोष के आधार पर होता है।",
+"Re": "The 20 types are named after the dominant dosha.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं, पर R वर्गीकरण बताता है, A का कारण नहीं।",
+"xe": "Both true, but R explains classification, not why all doshas are involved.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कफज प्रमेह साध्य हैं।",
+"Ae": "Kaphaja pramehas are curable.",
+"R": "कफज प्रमेह में दोष और दूष्य की चिकित्सा समान (समक्रिया) होती है।",
+"Re": "In kaphaja prameha, the treatment of dosha and dushya is the same.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 6 (प्रमेहनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "प्लीहोदर दाहिनी ओर बढ़ता है।",
+"Ae": "Plihodara enlarges on the right side.",
+"R": "दाहिनी ओर यकृत् दुष्ट होने पर यकृद्दाल्युदर होता है।",
+"Re": "Liver vitiation on the right causes yakriddalyudara.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: प्लीहोदर बाएँ पार्श्व में बढ़ता है। R सही है।",
+"xe": "A is false: plihodara grows on the left. R is true.",
+"r": "सु.नि. 7 (उदरनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "असमय गर्भच्युति होती है।",
+"Ae": "Untimely loss of pregnancy occurs.",
+"R": "जैसे कृमि, वात, अभिघात से उपद्रुत फल असमय गिरता है।",
+"Re": "Just as fruit damaged by worms, wind or injury falls early.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R उपमा द्वारा A की व्याख्या करता है।",
+"xe": "Both true and R explains A by simile.",
+"r": "सु.नि. 8 (मूढगर्भनिदान)"
+}
+]
+}

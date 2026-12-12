@@ -1,0 +1,1654 @@
+{
+"id": "nidana-1",
+"sthana": "निदान स्थान",
+"en": "Nidana Sthana",
+"test": 1,
+"chapters": [
+1,
+4
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत ने वायु को किस नाम से 'भगवान' कहा है?",
+"e": "By what title does Sushruta describe Vayu as divine?",
+"o": [
+[
+"सौम्य",
+"Saumya"
+],
+[
+"त्रिस्थूण",
+"Tristhuna"
+],
+[
+"अन्तराग्नि",
+"Antaragni"
+],
+[
+"स्वयम्भू",
+"Svayambhu (self-born)"
+]
+],
+"a": 3,
+"xh": "धन्वन्तरि ने कहा कि यह भगवान वायु स्वयम्भू कहलाता है; स्वतन्त्र, नित्य और सर्वगत होने से सबका आत्मा है।",
+"xe": "Dhanvantari says Vayu is called Svayambhu; being independent, eternal and all-pervading it is the soul of all.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "वायु के कितने गुण (भूत गुण) बताए गए हैं?",
+"e": "How many bhuta-qualities does Vayu possess?",
+"o": [
+[
+"दो: शब्द और स्पर्श",
+"Two: sound and touch"
+],
+[
+"तीन: शब्द, स्पर्श, रूप",
+"Three: sound, touch, form"
+],
+[
+"पाँच",
+"Five"
+],
+[
+"एक: स्पर्श",
+"One: touch"
+]
+],
+"a": 0,
+"xh": "वायु द्विगुण है (शब्द और स्पर्श), रजोबहुल, अचिन्त्य वीर्य वाला, दोषों का नेता और रोगों का राजा है।",
+"xe": "Vayu has two qualities (sound and touch), is rich in rajas, of inconceivable power, leader of doshas and king of diseases.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "प्राकृत वायु का मुख्य स्थान कहाँ बताया गया है?",
+"e": "Where is the main seat of Vayu described?",
+"o": [
+[
+"पक्वाधान और गुद",
+"Pakvadhana (colon) and anus"
+],
+[
+"हृदय",
+"Heart"
+],
+[
+"आमाशय",
+"Stomach"
+],
+[
+"शिर",
+"Head"
+]
+],
+"a": 0,
+"xh": "वायु आशुकारी, बार-बार चलने वाला और पक्वाधान व गुद में स्थित है।",
+"xe": "Vayu acts quickly, moves constantly and is seated in the colon and anus.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "कौन-सा वायु अन्न को पचाता और सार-किट्ट को अलग करता है?",
+"e": "Which Vayu digests food and separates essence from waste?",
+"o": [
+[
+"समान",
+"Samana"
+],
+[
+"प्राण",
+"Prana"
+],
+[
+"अपान",
+"Apana"
+],
+[
+"उदान",
+"Udana"
+]
+],
+"a": 0,
+"xh": "समान वायु आमाशय-पक्वाशय में अग्नि के साथ विचरता है; अन्न पचाकर सार और किट्ट को अलग करता है।",
+"xe": "Samana moves in the stomach and intestine with agni, digests food and separates essence from waste.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "भाषण और गीत किस वायु से होते हैं?",
+"e": "Speech and singing are functions of which Vayu?",
+"o": [
+[
+"समान",
+"Samana"
+],
+[
+"व्यान",
+"Vyana"
+],
+[
+"उदान",
+"Udana"
+],
+[
+"अपान",
+"Apana"
+]
+],
+"a": 2,
+"xh": "उदान ऊपर जाने वाला श्रेष्ठ वायु है, इससे भाषण, गीत आदि होते हैं; कुपित होकर ऊर्ध्वजत्रुगत रोग करता है।",
+"xe": "Udana moves upward and enables speech and song; vitiated, it causes diseases above the clavicle.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शुक्रदोष और प्रमेह किन वायुओं के प्रकोप से होते हैं?",
+"e": "According to Sushruta, shukra defects and prameha arise from which Vayus?",
+"o": [
+[
+"व्यान और अपान",
+"Vyana and Apana"
+],
+[
+"प्राण और उदान",
+"Prana and Udana"
+],
+[
+"केवल उदान",
+"Only Udana"
+],
+[
+"समान और प्राण",
+"Samana and Prana"
+]
+],
+"a": 0,
+"xh": "शुक्रदोष और प्रमेह व्यान और अपान वायु के एक साथ प्रकोप से होते हैं।",
+"xe": "Shukra defects and prameha arise from combined vitiation of Vyana and Apana.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "मज्जागत वायु का विशेष लक्षण क्या है?",
+"e": "What is the characteristic feature of Vayu lodged in marrow?",
+"o": [
+[
+"व्रण",
+"Ulcer"
+],
+[
+"सशूल ग्रन्थि",
+"Painful nodule"
+],
+[
+"पीड़ा कभी शान्त नहीं होती",
+"Pain that never subsides"
+],
+[
+"वैवर्ण्य",
+"Discolouration"
+]
+],
+"a": 2,
+"xh": "मज्जागत वायु में पीड़ा कभी शान्त नहीं होती; मांसगत में सशूल ग्रन्थि और रक्तगत में व्रण होते हैं।",
+"xe": "In marrow, pain never subsides; in muscle a painful nodule, in blood ulcers.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "वातरक्त किस विष की तरह शरीर में फैलता है?",
+"e": "Vatarakta spreads in the body like which poison?",
+"o": [
+[
+"सर्पविष",
+"Snake venom"
+],
+[
+"आखुविष (चूहे का विष)",
+"Rat poison (akhu-visha)"
+],
+[
+"वृश्चिक विष",
+"Scorpion venom"
+],
+[
+"गर विष",
+"Artificial poison"
+]
+],
+"a": 1,
+"xh": "वातरक्त पैरों के मूल से आरम्भ होकर आखुविष की तरह कुपित होकर देह में फैलता है।",
+"xe": "Vatarakta starts at the feet and spreads through the body like rat poison.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "कितना पुराना वातरक्त याप्य माना गया है?",
+"e": "Vatarakta of what duration is considered yapya?",
+"o": [
+[
+"सात दिन पुराना",
+"Seven days old"
+],
+[
+"तीन वर्ष पुराना",
+"Three years old"
+],
+[
+"एक मास पुराना",
+"One month old"
+],
+[
+"एक वर्ष पुराना",
+"One year old"
+]
+],
+"a": 3,
+"xh": "एक वर्ष पुराना वातरक्त याप्य है; अधिक उपद्रवों वाला असाध्य।",
+"xe": "Vatarakta of one year's duration is palliable; with complications it is incurable.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "जो धनुष की तरह शरीर को झुका दे, उस वातव्याधि को क्या कहते हैं?",
+"e": "The vata disorder that bends the body like a bow is called?",
+"o": [
+[
+"दण्डापतानक",
+"Dandapatanaka"
+],
+[
+"गृध्रसी",
+"Gridhrasi"
+],
+[
+"अर्दित",
+"Ardita"
+],
+[
+"धनुःस्तम्भ",
+"Dhanuhstambha"
+]
+],
+"a": 3,
+"xh": "जो धनुष की तरह झुकाए वह धनुःस्तम्भ; दण्ड की तरह स्तम्भित करे वह दण्डापतानक है।",
+"xe": "Bending like a bow is dhanuhstambha; stiffening like a rod is dandapatanaka.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "गर्भपात, अति रक्तस्राव और अभिघात से हुआ कौन-सा रोग सिद्ध नहीं होता?",
+"e": "Which disease due to abortion, haemorrhage or injury is incurable?",
+"o": [
+[
+"पादहर्ष",
+"Padaharsha"
+],
+[
+"गृध्रसी",
+"Gridhrasi"
+],
+[
+"अर्दित",
+"Ardita"
+],
+[
+"अपतानक",
+"Apatanaka"
+]
+],
+"a": 3,
+"xh": "गर्भपात, अति रक्तस्राव और अभिघात से हुआ अपतानक सिद्ध नहीं होता।",
+"xe": "Apatanaka arising from abortion, excess bleeding or injury does not get cured.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "कौन-सा पक्षाघात असाध्य बताया गया है?",
+"e": "Which type of pakshaghata is incurable?",
+"o": [
+[
+"क्षयजन्य",
+"Due to depletion (kshaya)"
+],
+[
+"कफ संसृष्ट",
+"Mixed with kapha"
+],
+[
+"पित्त संसृष्ट",
+"Mixed with pitta"
+],
+[
+"शुद्ध वातज",
+"Pure vataja"
+]
+],
+"a": 0,
+"xh": "शुद्ध वातज पक्षाघात कृच्छ्रसाध्यतम, अन्य दोष संसृष्ट साध्य और क्षयजन्य असाध्य है।",
+"xe": "Pure vataja hemiplegia is very difficult, mixed types curable, and that from depletion incurable.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "पार्ष्णि और पैर की अङ्गुलियों की कण्डरा के पीड़ित होने से सक्थि का क्षेप रुकना क्या कहलाता है?",
+"e": "Restricted leg movement due to tendons of heel and toes is called?",
+"o": [
+[
+"खञ्ज",
+"Khanja"
+],
+[
+"गृध्रसी",
+"Gridhrasi (sciatica)"
+],
+[
+"विश्वाची",
+"Vishvachi"
+],
+[
+"वातकण्टक",
+"Vatakantaka"
+]
+],
+"a": 1,
+"xh": "पार्ष्णि और पैर की अङ्गुलियों की कण्डरा वात से पीड़ित होकर सक्थि का क्षेप रोके, वह गृध्रसी है; बाहु में ऐसा हो तो विश्वाची।",
+"xe": "When heel and toe tendons stop leg movement it is gridhrasi; the same in the arm is vishvachi.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "जानु में सियार के सिर जैसा स्थूल, पीड़ायुक्त शोथ क्या कहलाता है?",
+"e": "A painful swelling of the knee like a jackal's head is called?",
+"o": [
+[
+"अंसशोष",
+"Amsashosha"
+],
+[
+"वातकण्टक",
+"Vatakantaka"
+],
+[
+"क्रोष्टुकशीर्ष",
+"Kroshtukashirsha"
+],
+[
+"कलायखञ्ज",
+"Kalayakhanja"
+]
+],
+"a": 2,
+"xh": "वातरक्त जन्य, जानु के बीच महापीड़ा युक्त, सियार के सिर जैसा शोथ क्रोष्टुकशीर्ष है।",
+"xe": "A painful knee swelling from vatarakta, like a jackal's head, is kroshtukashirsha.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "विषम स्थान पर पैर रखने से गुल्फ में पीड़ा को क्या कहते हैं?",
+"e": "Pain in the ankle from stepping on uneven ground is called?",
+"o": [
+[
+"पादहर्ष",
+"Padaharsha"
+],
+[
+"खञ्ज",
+"Khanja"
+],
+[
+"पाददाह",
+"Padadaha"
+],
+[
+"वातकण्टक",
+"Vatakantaka"
+]
+],
+"a": 3,
+"xh": "विषम स्थान पर पैर रखने से वायु खुडुक (गुल्फ सन्धि) में पीड़ा करे तो वातकण्टक कहलाता है।",
+"xe": "Vayu causing pain at the ankle after a misstep is vatakantaka.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "मलाशय-मूत्राशय से उठकर नीचे गुद-उपस्थ तक जाने वाली पीड़ा क्या कहलाती है?",
+"e": "Pain arising from rectum and bladder and shooting down to anus and genitals is called?",
+"o": [
+[
+"प्रतितूनी",
+"Pratituni"
+],
+[
+"तूनी",
+"Tuni"
+],
+[
+"वाताष्ठीला",
+"Vatashthila"
+],
+[
+"आध्मान",
+"Adhmana"
+]
+],
+"a": 1,
+"xh": "नीचे जाने वाली पीड़ा तूनी और गुद-उपस्थ से ऊपर पक्वाशय तक जाने वाली प्रतितूनी है।",
+"xe": "Pain shooting downward is tuni; pain going upward from anus to intestine is pratituni.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने अर्श के कितने प्रकार बताए हैं?",
+"e": "How many types of arsha does Sushruta describe?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+]
+],
+"a": 0,
+"xh": "अर्श 6 प्रकार का है: वातज, पित्तज, कफज, रक्तज, सन्निपातज और सहज।",
+"xe": "Arsha is of 6 types: vataja, pittaja, kaphaja, raktaja, sannipataja and sahaja.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार गुद की लम्बाई कितनी है?",
+"e": "According to Sushruta, what is the length of the anal canal?",
+"o": [
+[
+"6 अङ्गुल",
+"6 angula"
+],
+[
+"4.5 अङ्गुल",
+"4.5 angula"
+],
+[
+"3 अङ्गुल",
+"3 angula"
+],
+[
+"12 अङ्गुल",
+"12 angula"
+]
+],
+"a": 1,
+"xh": "स्थूलान्त्र से जुड़ा गुद 4.5 अङ्गुल लम्बा है, जिसमें प्रवाहणी, विसर्जनी, संवरणी तीन वलियाँ हैं।",
+"xe": "The anal canal attached to the large intestine is 4.5 angula long with three folds.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "one",
+"q": "गुदौष्ठ से 1 अङ्गुल पर स्थित प्रथम वली कौन-सी है?",
+"e": "Which is the first fold, 1 angula from the anal verge?",
+"o": [
+[
+"प्रवाहणी",
+"Pravahani"
+],
+[
+"विसर्जनी",
+"Visarjani"
+],
+[
+"संवरणी",
+"Samvarani"
+],
+[
+"गुदौष्ठ",
+"Gudaushtha"
+]
+],
+"a": 2,
+"xh": "प्रथम वली संवरणी गुदौष्ठ से 1 अङ्गुल पर है; उसके ऊपर विसर्जनी और फिर प्रवाहणी।",
+"xe": "Samvarani, the first fold, lies 1 angula from the anal verge; above it are visarjani and pravahani.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "one",
+"q": "त्वचा पर बाहर स्थिर कील जैसे अर्श को क्या कहते हैं?",
+"e": "Fixed, nail-like growths on the skin outside are called?",
+"o": [
+[
+"चर्मकील",
+"Charmakila"
+],
+[
+"लिङ्गार्श",
+"Lingarsha"
+],
+[
+"सहजार्श",
+"Sahajarsha"
+],
+[
+"वाताष्ठीला",
+"Vatashthila"
+]
+],
+"a": 0,
+"xh": "कुपित व्यान श्लेष्मा को लेकर बाहर स्थिर कील जैसे अर्श करता है, इन्हें चर्मकील कहते हैं।",
+"xe": "Vyana with kapha produces fixed nail-like growths on the skin called charmakila.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार सभी अश्मरियों का अधिष्ठान कौन-सा दोष है?",
+"e": "According to Sushruta, which dosha is the base of all types of ashmari?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"श्लेष्मा",
+"Kapha"
+],
+[
+"वात",
+"Vata"
+]
+],
+"a": 2,
+"xh": "अश्मरी 4 प्रकार की है (श्लेष्मज, वातज, पित्तज, शुक्रज), सभी श्लेष्मा अधिष्ठान वाली हैं।",
+"xe": "Ashmari is of 4 types (kaphaja, vataja, pittaja, shukraja), all based on kapha.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "one",
+"q": "अश्मरी के पूर्वरूप में मूत्र में कैसी गन्ध आती है?",
+"e": "In the prodrome of ashmari, the urine smells like what?",
+"o": [
+[
+"मधु जैसी",
+"Like honey"
+],
+[
+"कोई गन्ध नहीं",
+"No smell"
+],
+[
+"मछली जैसी",
+"Like fish"
+],
+[
+"बकरे की गन्ध",
+"Smell of a goat"
+]
+],
+"a": 3,
+"xh": "पूर्वरूप में ज्वर, बस्तिपीडा, अरोचक, मूत्रकृच्छ्र और मूत्र में बस्त (बकरे) की गन्ध होती है।",
+"xe": "Prodrome includes fever, bladder pain, anorexia, dysuria and goat-like smell of urine.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "one",
+"q": "श्लेष्मज, पित्तज और वातज अश्मरी प्रायः किनमें होती है?",
+"e": "Kaphaja, pittaja and vataja ashmari mostly occur in whom?",
+"o": [
+[
+"गर्भिणी में",
+"Pregnant women"
+],
+[
+"बालकों में",
+"Children"
+],
+[
+"मद्यपी में",
+"Alcoholics"
+],
+[
+"वृद्धों में",
+"The elderly"
+]
+],
+"a": 1,
+"xh": "दिवास्वप्न, अध्यशन और शीत-स्निग्ध-मधुर आहार से ये तीन अश्मरी प्रायः बालकों में होती हैं, उनकी छोटी बस्ति के कारण उन्हें निकालना भी सरल है।",
+"xe": "These three stones occur mostly in children due to day sleep and sweet heavy diet; their small bladder makes removal easier.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "one",
+"q": "बस्ति का आकार किसके जैसा बताया गया है?",
+"e": "The shape of the bladder (basti) is compared to what?",
+"o": [
+[
+"घट",
+"A pot"
+],
+[
+"कमल",
+"A lotus"
+],
+[
+"अलाबु (तुम्बी)",
+"A bottle gourd (alabu)"
+],
+[
+"शङ्ख",
+"A conch"
+]
+],
+"a": 2,
+"xh": "बस्ति आकार में अलाबु जैसी, सिरा-स्नायु से घिरी, एक द्वार वाली, पतली त्वचा और अधोमुख है।",
+"xe": "The bladder is gourd-shaped, covered by vessels, with one opening, thin wall, facing downward.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने कितने प्रकार के भगन्दर बताए हैं?",
+"e": "How many types of bhagandara does Sushruta describe?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+]
+],
+"a": 1,
+"xh": "वात, पित्त, कफ, सन्निपात और आगन्तु से 5 भगन्दर: शतपोनक, उष्ट्रग्रीव, परिस्रावी, शम्बूकावर्त, उन्मार्गी।",
+"xe": "Five types: shataponaka, ushtragriva, parisravi, shambukavarta and unmargi.",
+"r": "सु.नि. 4 (भगन्दरनिदान)"
+},
+{
+"t": "stmt",
+"q": "पञ्च वायु के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the five Vayus are correct?",
+"s": [
+"प्राण मुख में संचारी है और अन्न को भीतर ले जाता है",
+"व्यान सम्पूर्ण देह में विचरता है और रस संवहन करता है",
+"अपान आमाशय में रहकर अन्न पचाता है"
+],
+"se": [
+"Prana moves in the mouth and takes food in",
+"Vyana pervades the body and circulates rasa",
+"Apana in the stomach digests food"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। प्राण मुख में और व्यान सर्वदेह में है; अपान पक्वाधान में रहकर मल, मूत्र, शुक्र, गर्भ, आर्तव को नीचे निकालता है, पाचन समान करता है।",
+"xe": "Statements 1 and 2 are correct. Prana is in the mouth and vyana in the whole body; apana in the colon expels faeces, urine, semen, foetus and menses; samana digests.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "कुपित वायु के धातुगत लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about vata in different tissues are correct?",
+"s": [
+"त्वक्गत वायु से वैवर्ण्य, सुप्ति, स्फुरण",
+"स्नायुगत वायु से स्तम्भ, कम्प, आक्षेप",
+"अस्थिगत वायु से अस्थिशोष, भेद, शूल"
+],
+"se": [
+"In skin: discolouration, numbness, twitching",
+"In ligaments: stiffness, tremor, convulsion",
+"In bone: wasting, cracking pain"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। त्वक्, स्नायु और अस्थिगत वायु के ये लक्षण सुश्रुत ने बताए हैं।",
+"xe": "All three statements are correct. These are the signs of vata in skin, ligaments and bone given by Sushruta.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "आवृत वायु के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about covered (avrita) vata are correct?",
+"s": [
+"कफावृत प्राण से दौर्बल्य, तन्द्रा, वैवर्ण्य",
+"पित्तावृत उदान से मूर्च्छा, दाह, भ्रम",
+"कफावृत अपान से अधःकाय में दाह"
+],
+"se": [
+"Kapha-covered prana: weakness, drowsiness, discolouration",
+"Pitta-covered udana: fainting, burning, giddiness",
+"Kapha-covered apana: burning in lower body"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कफावृत प्राण से दौर्बल्य-तन्द्रा, पित्तावृत उदान से मूर्च्छा-दाह; कफावृत अपान से अधःकाय गुरुता होती है, दाह पित्तावृत अपान में।",
+"xe": "Statements 1 and 2 are correct. Kapha-covered prana causes weakness, pitta-covered udana fainting and burning; kapha-covered apana causes heaviness, not burning.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "आक्षेपक के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about akshepaka are correct?",
+"s": [
+"कुपित वायु सब धमनियों में जाकर देह को बार-बार आक्षिप्त करता है",
+"आक्षेपक के भेद कफयुक्त, पित्तयुक्त, केवल वात और अभिघातज हैं",
+"आक्षेपक केवल एक प्रकार का होता है"
+],
+"se": [
+"Vitiated vata in all vessels causes repeated convulsions",
+"Its types are kapha-mixed, pitta-mixed, pure vata and traumatic",
+"Akshepaka has only one type"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। सब धमनियों में गया वायु बार-बार आक्षिप्त करता है, इसलिए आक्षेपक; इसके चार भेद हैं।",
+"xe": "Statements 1 and 2 are correct. Vata in all vessels causes repeated convulsions; it has four types.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "अर्दित के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about ardita are correct?",
+"s": [
+"गर्भिणी, सूतिका, बाल, वृद्ध, क्षीण में अधिक होता है",
+"ऊँचा बोलना, कठिन वस्तु चबाना, जम्भाई इसके कारण हैं",
+"इसमें मुख का आधा भाग टेढ़ा हो जाता है"
+],
+"se": [
+"It is common in pregnant women, puerperal women, children, elderly and weak",
+"Loud speech, chewing hard food, yawning are causes",
+"Half the face becomes deviated"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। अर्दित के हेतु और लक्षण तीनों कथनों में सही बताए गए हैं।",
+"xe": "All three statements are correct. All three statements correctly give the causes and signs of ardita.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "खञ्ज और पङ्गु के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about khanja and pangu are correct?",
+"s": [
+"कटि में स्थित वायु एक सक्थि की कण्डरा आक्षिप्त करे तो खञ्ज",
+"दोनों सक्थियों की कण्डरा आक्षिप्त हो तो पङ्गु",
+"चलते समय काँपना और लँगड़ाना पङ्गु कहलाता है"
+],
+"se": [
+"Vata in the waist affecting one leg's tendon: khanja",
+"Affecting both legs: pangu",
+"Trembling and limping while walking is called pangu"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। एक सक्थि में खञ्ज, दोनों में पङ्गु; चलते समय काँपे और लँगड़ाए तो कलायखञ्ज कहलाता है।",
+"xe": "Statements 1 and 2 are correct. One leg: khanja; both: pangu; trembling and limping while walking is kalayakhanja.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "अर्श के हेतुओं के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the causes of arsha are correct?",
+"s": [
+"विरुद्ध भोजन और अध्यशन",
+"उत्कटुकासन और पृष्ठयान",
+"वेगविधारण"
+],
+"se": [
+"Incompatible food and overeating",
+"Squatting and riding on animals' backs",
+"Suppression of natural urges"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। अजितेन्द्रियों के विरुद्ध भोजन, अध्यशन, अति स्त्रीसङ्ग, उत्कटुकासन, पृष्ठयान, वेगविधारण आदि से अर्श होते हैं।",
+"xe": "All three statements are correct. Incompatible food, overeating, excess sex, squatting, riding and suppressing urges cause piles.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "stmt",
+"q": "अर्श के प्रकारों के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of arsha are correct?",
+"s": [
+"वातज अर्श शुष्क, अरुण और कदम्ब पुष्प जैसे",
+"कफज अर्श श्वेत, स्निग्ध, न फूटते न स्रवते",
+"पित्तज अर्श श्वेत, महामूल और कण्डू बहुल"
+],
+"se": [
+"Vataja piles are dry, reddish, like kadamba flowers",
+"Kaphaja piles are white, unctuous, neither burst nor bleed",
+"Pittaja piles are white, broad-based and very itchy"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। वातज शुष्क-अरुण, कफज श्वेत-स्निग्ध-कण्डू बहुल; पित्तज नील अग्र, पतले, यकृत् वर्ण और जलौका मुख जैसे होते हैं।",
+"xe": "Statements 1 and 2 are correct. Vataja are dry and reddish, kaphaja white and itchy; pittaja have blue tips, are thin, liver-coloured, like leech mouths.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "stmt",
+"q": "अर्श की साध्यता पर कौन-से कथन सही हैं?",
+"e": "Which statements about prognosis of arsha are correct?",
+"s": [
+"सन्निपातज और सहज अर्श असाध्य",
+"द्वन्द्वज और दूसरी वली में स्थित कृच्छ्रसाध्य",
+"सभी अर्श सुखसाध्य हैं"
+],
+"se": [
+"Sannipataja and congenital piles are incurable",
+"Dual-dosha piles and those in the second fold are difficult",
+"All piles are easily curable"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। त्रिदोषज अल्प लक्षण याप्य, द्वन्द्वज और दूसरी वली के कृच्छ्रसाध्य, सन्निपातज और सहज असाध्य हैं।",
+"xe": "Statements 1 and 2 are correct. Mild tridoshaja are palliable, dual and second-fold piles difficult, sannipataja and congenital incurable.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "stmt",
+"q": "शुक्राश्मरी के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about shukrashmari are correct?",
+"s": [
+"मैथुन विघात या अति मैथुन से होती है",
+"वायु शुक्र को मेढ्र-वृषण के बीच इकट्ठा कर सुखा देता है",
+"यह प्रायः बालकों में होती है"
+],
+"se": [
+"It arises from interrupted or excessive intercourse",
+"Vata collects semen between penis and testes and dries it",
+"It mostly occurs in children"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। शुक्राश्मरी मैथुन विघात या अति मैथुन से वयस्कों में होती है; बालकों में अन्य तीन अश्मरी होती हैं।",
+"xe": "Statements 1 and 2 are correct. Shukrashmari occurs in adults from interrupted or excess intercourse; the other three occur in children.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "stmt",
+"q": "अश्मरी के बनने पर कौन-से कथन सही हैं?",
+"e": "Which statements about formation of stones are correct?",
+"s": [
+"जैसे नये घड़े में स्वच्छ जल भी कालान्तर में पङ्क युक्त होता है, वैसे अश्मरी बनती है",
+"बस्तिस्थ कफ को वायु सहित ऊष्मा संहत करती है",
+"अश्मरी केवल बाहरी चोट से बनती है"
+],
+"se": [
+"Like clean water in a new pot gathers sediment, so stones form",
+"Heat with vata condenses kapha in the bladder",
+"Stones form only from external injury"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। सुश्रुत ने घड़े और ओले की उपमा देकर बताया कि वायु और ऊष्मा बस्तिस्थ कफ को संहत करते हैं; बाहरी चोट कारण नहीं।",
+"xe": "Statements 1 and 2 are correct. Using pot and hail similes, Sushruta explains that vata and heat condense kapha in the bladder; injury is not the cause.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "stmt",
+"q": "शर्करा के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about sharkara (gravel) are correct?",
+"s": [
+"शर्करा, सिकता, भस्माख्य अश्मरी के विकार हैं",
+"शर्करा के लक्षण और वेदना अश्मरी के तुल्य हैं",
+"मूत्रमार्ग में अटकी शर्करा उपद्रव नहीं करती"
+],
+"se": [
+"Gravel, sand and ash-like deposits are variants of stone",
+"Gravel causes pain like a stone",
+"Gravel stuck in the urethra causes no complications"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। शर्करा अश्मरी का विकार है और वेदना उसके तुल्य है; मूत्रमार्ग में अटकी शर्करा दौर्बल्य, कुक्षिशूल, तृष्णा आदि उपद्रव करती है।",
+"xe": "Statements 1 and 2 are correct. Gravel is a variant of stone with similar pain; when lodged in the urethra it causes weakness, colic, thirst etc.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "stmt",
+"q": "बस्ति के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the bladder are correct?",
+"s": [
+"बस्ति को उत्तम प्राणायतन कहा गया है",
+"पक्वाशय में स्थित मूत्रवह नाड़ियाँ बस्ति को भरती हैं, जैसे नदियाँ सागर को",
+"बस्ति के अनेक द्वार हैं"
+],
+"se": [
+"The bladder is a prime seat of life",
+"Urinary channels fill the bladder like rivers fill the sea",
+"The bladder has many openings"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। बस्ति उत्तम प्राणायतन है और मूत्रवह नाड़ियाँ उसे निरन्तर भरती हैं; बस्ति एक द्वार वाली है।",
+"xe": "Statements 1 and 2 are correct. The bladder is a vital seat and is constantly filled by urinary channels; it has only one opening.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "stmt",
+"q": "भगन्दर के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about bhagandara are correct?",
+"s": [
+"शतपोनक वातज भगन्दर है",
+"उष्ट्रग्रीव पित्तज है, पिडका ऊँट की गर्दन जैसी",
+"शम्बूकावर्त आगन्तुज है"
+],
+"se": [
+"Shataponaka is vataja",
+"Ushtragriva is pittaja with a camel-neck-like boil",
+"Shambukavarta is traumatic"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। शतपोनक वातज, उष्ट्रग्रीव पित्तज, परिस्रावी कफज, शम्बूकावर्त सन्निपातज और उन्मार्गी आगन्तुज है।",
+"xe": "Statements 1 and 2 are correct. Shataponaka vataja, ushtragriva pittaja, parisravi kaphaja, shambukavarta sannipataja, unmargi traumatic.",
+"r": "सु.नि. 4 (भगन्दरनिदान)"
+},
+{
+"t": "stmt",
+"q": "भागन्दरी पिडका के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the boil leading to fistula are correct?",
+"s": [
+"पायु से 2 अङ्गुल के भीतर होती है",
+"गूढ़ मूल, पीड़ा और ज्वर युक्त होती है",
+"अल्प पीड़ा वाली और शीघ्र शान्त होती है"
+],
+"se": [
+"It lies within 2 angula of the anus",
+"It is deep-rooted with pain and fever",
+"It is mildly painful and subsides quickly"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। भागन्दरी पिडका पायु से 2 अङ्गुल में, गूढ़ मूल, पीड़ा-ज्वर युक्त होती है; अल्प पीड़ा वाली शीघ्र शान्त पिडका भगन्दर से भिन्न है।",
+"xe": "Statements 1 and 2 are correct. The fistula boil is within 2 angula, deep-rooted, painful with fever; a mild, quickly settling boil is not fistula.",
+"r": "सु.नि. 4 (भगन्दरनिदान)"
+},
+{
+"t": "match",
+"q": "पञ्च वायु और उनके स्थान/कर्म का मिलान करें:",
+"e": "Match the Vayu with its site or function:",
+"A": [
+"प्राण",
+"उदान",
+"समान",
+"अपान"
+],
+"Ae": [
+"Prana",
+"Udana",
+"Samana",
+"Apana"
+],
+"B": [
+"भाषण, गीत",
+"मुख में संचारी, अन्न भीतर ले जाता",
+"पक्वाधान, मल-मूत्र-गर्भ निष्कासन",
+"आमाशय-पक्वाशय, अन्न पाचन"
+],
+"Be": [
+"Speech, song",
+"Moves in mouth, takes food in",
+"Colon, expels faeces, urine, foetus",
+"Stomach-intestine, digestion"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+]
+],
+"a": 3,
+"xh": "प्राण मुख में, उदान भाषण में, समान पाचन में और अपान निष्कासन में लगा है।",
+"xe": "Prana in mouth, udana in speech, samana in digestion, apana in expulsion.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "match",
+"q": "भगन्दर और दोष का मिलान करें:",
+"e": "Match the bhagandara with its dosha:",
+"A": [
+"शतपोनक",
+"उष्ट्रग्रीव",
+"परिस्रावी",
+"उन्मार्गी"
+],
+"Ae": [
+"Shataponaka",
+"Ushtragriva",
+"Parisravi",
+"Unmargi"
+],
+"B": [
+"पित्त",
+"आगन्तु",
+"कफ",
+"वात"
+],
+"Be": [
+"Pitta",
+"Trauma",
+"Kapha",
+"Vata"
+],
+"o": [
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+]
+],
+"a": 0,
+"xh": "शतपोनक वात, उष्ट्रग्रीव पित्त, परिस्रावी कफ, शम्बूकावर्त सन्निपात और उन्मार्गी आगन्तु से है।",
+"xe": "Shataponaka vata, ushtragriva pitta, parisravi kapha, shambukavarta sannipata, unmargi trauma.",
+"r": "सु.नि. 4 (भगन्दरनिदान)"
+},
+{
+"t": "match",
+"q": "अर्श और उसकी आकृति का मिलान करें:",
+"e": "Match the type of arsha with its shape:",
+"A": [
+"वातज",
+"पित्तज",
+"कफज",
+"रक्तज"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kaphaja",
+"Raktaja"
+],
+"B": [
+"न्यग्रोध प्ररोह, विद्रुम, गुञ्जा",
+"शुकजिह्वा, जलौका मुख",
+"कदम्ब पुष्प, सूचीमुख",
+"करीर, गोस्तन"
+],
+"Be": [
+"Banyan shoot, coral, gunja seed",
+"Parrot tongue, leech mouth",
+"Kadamba flower, needle-tipped",
+"Karira, cow's teat"
+],
+"o": [
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+]
+],
+"a": 3,
+"xh": "वातज कदम्ब पुष्प-सूचीमुख, पित्तज शुकजिह्वा-जलौका मुख, कफज करीर-गोस्तन और रक्तज न्यग्रोध प्ररोह-विद्रुम जैसे होते हैं।",
+"xe": "Vataja like kadamba flower, pittaja like parrot tongue, kaphaja like cow's teat, raktaja like banyan shoots and coral.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "match",
+"q": "वातव्याधि और उसके लक्षण का मिलान करें:",
+"e": "Match the vata disorder with its feature:",
+"A": [
+"विश्वाची",
+"पाददाह",
+"अंसशोष",
+"बाधिर्य"
+],
+"Ae": [
+"Vishvachi",
+"Padadaha",
+"Amsashosha",
+"Badhirya"
+],
+"B": [
+"अंसबन्धन सूखना",
+"शब्दवह स्रोत आवृत",
+"चलने से पैरों में दाह",
+"बाहु कर्म नाश"
+],
+"Be": [
+"Drying of shoulder joint",
+"Blocked channel of hearing",
+"Burning feet on walking",
+"Loss of arm function"
+],
+"o": [
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 2,
+"xh": "विश्वाची में बाहु कर्म नाश, पाददाह में पैरों में दाह, अंसशोष में अंसबन्धन का सूखना और बाधिर्य में शब्दवह स्रोत आवृत होता है।",
+"xe": "Vishvachi: arm dysfunction; padadaha: burning feet; amsashosha: dry shoulder; deafness: blocked hearing channel.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "match",
+"q": "गुद वलियों और उनके क्रम का मिलान करें:",
+"e": "Match the anal folds with their position:",
+"A": [
+"संवरणी",
+"विसर्जनी",
+"प्रवाहणी",
+"गुद की लम्बाई"
+],
+"Ae": [
+"Samvarani",
+"Visarjani",
+"Pravahani",
+"Length of anal canal"
+],
+"B": [
+"सबसे ऊपर की वली",
+"बीच की वली",
+"गुदौष्ठ से 1 अङ्गुल, सबसे नीचे",
+"4.5 अङ्गुल"
+],
+"Be": [
+"Uppermost fold",
+"Middle fold",
+"1 angula from verge, lowest",
+"4.5 angula"
+],
+"o": [
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+]
+],
+"a": 2,
+"xh": "संवरणी सबसे नीचे गुदौष्ठ से 1 अङ्गुल पर, विसर्जनी बीच में और प्रवाहणी सबसे ऊपर; गुद 4.5 अङ्गुल लम्बा है।",
+"xe": "Samvarani lowest at 1 angula, visarjani in the middle, pravahani uppermost; the canal is 4.5 angula long.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "वायु को सबका आत्मा और सर्वलोक नमस्कृत कहा गया है।",
+"Ae": "Vayu is called the soul of all and revered by all worlds.",
+"R": "वायु स्वतन्त्र, नित्य और सर्वगत है।",
+"Re": "Vayu is independent, eternal and all-pervading.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण है।",
+"xe": "Both A and R are true and R explains A.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सहज अर्श असाध्य माना गया है।",
+"Ae": "Congenital piles are considered incurable.",
+"R": "सहज अर्श दुष्ट शुक्र-शोणित से उत्पन्न होते हैं।",
+"Re": "Congenital piles arise from defective sperm and ovum.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "A और R दोनों सही हैं; R सहज अर्श का कारण बताता है, पर असाध्यता की पूरी व्याख्या नहीं है (असाध्यता सन्निपातज के लिए भी कही गई है)।",
+"xe": "Both true; R gives the origin of congenital piles but not the full reason for incurability.",
+"r": "सु.नि. 2 (अर्शोनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "बालकों की अश्मरी निकालना अपेक्षाकृत सरल है।",
+"Ae": "Removing stones in children is relatively easy.",
+"R": "बालकों की बस्ति छोटी होती है और मांस अनुपचित होता है।",
+"Re": "Children have a small bladder and less flesh.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 3 (अश्मरीनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "पाचन का मुख्य कार्य अपान वायु करता है।",
+"Ae": "Apana vayu is chiefly responsible for digestion.",
+"R": "अपान पक्वाधान में रहकर मल, मूत्र, शुक्र, आर्तव को नीचे निकालता है।",
+"Re": "Apana in the colon expels faeces, urine, semen and menses downward.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: पाचन समान वायु करता है। R सही है।",
+"xe": "A is false: samana does digestion. R is true.",
+"r": "सु.नि. 1 (वातव्याधिनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "भगन्दर की पिडका की उपेक्षा नहीं करनी चाहिए।",
+"Ae": "A boil near the anus that may become fistula should not be neglected.",
+"R": "उपेक्षा से पिडका पककर भगन्दर (नाडी) बना देती है।",
+"Re": "When neglected, the boil suppurates and forms a fistula track.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 4 (भगन्दरनिदान)"
+}
+]
+}

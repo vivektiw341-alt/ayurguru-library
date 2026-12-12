@@ -1,0 +1,1654 @@
+{
+"id": "nidana-3",
+"sthana": "निदान स्थान",
+"en": "Nidana Sthana",
+"test": 3,
+"chapters": [
+9,
+12
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत ने विद्रधि के कितने प्रकार बताए हैं?",
+"e": "How many types of vidradhi does Sushruta describe?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xh": "विद्रधि 6 प्रकार की है: वातज, पित्तज, कफज, सन्निपातज, क्षतज (आगन्तुज) और रक्तज।",
+"xe": "Vidradhi is of 6 types: vataja, pittaja, kaphaja, sannipataja, traumatic and raktaja.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "पके गूलर जैसी या श्याव, ज्वर-दाह युक्त और शीघ्र पकने वाली विद्रधि किस दोष की है?",
+"e": "An abscess like a ripe fig, dusky, with fever and burning that ripens fast is of which dosha?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"वात",
+"Vata"
+]
+],
+"a": 0,
+"xh": "पित्तज विद्रधि पके गूलर जैसी या श्याव, ज्वर-दाह युक्त और शीघ्र उत्पन्न व पकने वाली होती है।",
+"xe": "Pittaja abscess is fig-like or dusky, with fever and burning, and ripens quickly.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "कफज विद्रधि का आकार किसके जैसा बताया गया है?",
+"e": "The kaphaja abscess is shaped like what?",
+"o": [
+[
+"शराव (सकोरा)",
+"A saucer (sharava)"
+],
+[
+"वल्मीक",
+"An anthill"
+],
+[
+"गूलर",
+"A fig"
+],
+[
+"बुलबुला",
+"A bubble"
+]
+],
+"a": 0,
+"xh": "कफज विद्रधि शराव जैसी, पाण्डु, शीत, स्तब्ध, अल्प वेदना वाली और देर से पकने वाली होती है।",
+"xe": "Kaphaja abscess is saucer-like, pale, cold, firm, mildly painful and slow to ripen.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "आभ्यन्तर विद्रधि की आकृति किसके जैसी कही गई है?",
+"e": "Internal abscess rises up like what?",
+"o": [
+[
+"वल्मीक (बाँबी)",
+"An anthill"
+],
+[
+"कमल",
+"A lotus"
+],
+[
+"बिन्दु",
+"A dot"
+],
+[
+"अर्धचन्द्र",
+"A half moon"
+]
+],
+"a": 0,
+"xh": "कुपित दोष गुल्म रूप होकर वल्मीक की तरह उन्नत आन्तरिक विद्रधि करते हैं।",
+"xe": "Doshas form internal abscesses that rise like an anthill.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "प्लीहा में स्थित विद्रधि का विशेष लक्षण क्या है?",
+"e": "What is the special sign of an abscess in the spleen?",
+"o": [
+[
+"पार्श्व संकोच",
+"Contraction of flank"
+],
+[
+"अधिक पिपासा",
+"Excess thirst"
+],
+[
+"उच्छ्वास अवरोध",
+"Obstruction of breathing out"
+],
+[
+"वात निरोध",
+"Retention of flatus"
+]
+],
+"a": 2,
+"xh": "प्लीहा में उच्छ्वास अवरोध, वृक्क में पार्श्व संकोच, क्लोम में अधिक पिपासा और गुद में वात निरोध होता है।",
+"xe": "Spleen: obstructed breathing; kidney: flank contraction; kloma: excess thirst; anus: retained flatus.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "नाभि के ऊपर की पकी विद्रधि किस मार्ग से फूटे तो रोगी नहीं जीता?",
+"e": "If a ripe abscess above the navel bursts by which route does the patient not survive?",
+"o": [
+[
+"ऊपर (मुख से)",
+"Upward (through the mouth)"
+],
+[
+"नीचे (गुद से)",
+"Downward (through the anus)"
+],
+[
+"किसी भी मार्ग से जीता है",
+"Survives by any route"
+],
+[
+"बाहर त्वचा से",
+"Out through the skin"
+]
+],
+"a": 0,
+"xh": "नीचे निकले तो जीता है, ऊपर (मुख से) निकले तो नहीं जीता।",
+"xe": "If it drains downward the patient lives; if upward, he does not.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "सम्यक् प्रसव के बाद भी कुक्षि में रुका रक्त कौन-सी विद्रधि करता है?",
+"e": "Retained blood in the abdomen after normal delivery causes which abscess?",
+"o": [
+[
+"अर्बुद",
+"Arbuda"
+],
+[
+"अपची",
+"Apachi"
+],
+[
+"मक्कल्ल",
+"Makkalla"
+],
+[
+"गलगण्ड",
+"Galaganda"
+]
+],
+"a": 2,
+"xh": "सम्यक् प्रसव में भी शरीर से न निकला रक्त कुक्षि में रक्तज विद्रधि करता है, इसे मक्कल्ल कहते हैं।",
+"xe": "Blood not expelled after normal delivery forms a raktaja abscess called makkalla.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "गुल्म क्यों नहीं पकता, जबकि विद्रधि पकती है?",
+"e": "Why does gulma not suppurate while vidradhi does?",
+"o": [
+[
+"गुल्म में कफ अधिक है",
+"Gulma has more kapha"
+],
+[
+"गुल्म में मांस-रक्त की हीनता और कोई निबन्ध नहीं",
+"Gulma lacks flesh and blood and has no fixed base"
+],
+[
+"गुल्म केवल वात से होता है",
+"Gulma is due only to vata"
+],
+[
+"गुल्म सदा छोटा होता है",
+"Gulma is always small"
+]
+],
+"a": 1,
+"xh": "गुल्म का निबन्ध नहीं, वह जल में बुलबुले जैसा अपने दोष में स्थित है; विद्रधि मांस-रक्त में होने से पकती है।",
+"xe": "Gulma has no base and lies in the dosha like a bubble in water; vidradhi lies in flesh and blood and ripens.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "one",
+"q": "सब ओर फैलने के कारण किस रोग को 'विसर्प' कहते हैं?",
+"e": "Which disease is named visarpa because it spreads in all directions?",
+"o": [
+[
+"श्लीपद",
+"Filariasis"
+],
+[
+"अर्बुद",
+"Tumour"
+],
+[
+"गलगण्ड",
+"Goitre"
+],
+[
+"त्वक्, मांस, रक्त में दोषों से हुआ फैलने वाला शोथ",
+"A spreading swelling of skin, flesh and blood"
+]
+],
+"a": 3,
+"xh": "त्वक्, मांस, रक्त में स्थित कुपित दोष सर्वाङ्ग में फैलने वाला विस्तृत, अनुन्नत शोथ करते हैं; सब ओर फैलने से विसर्प।",
+"xe": "Doshas in skin, flesh and blood cause a broad, flat, spreading swelling; spreading everywhere it is visarpa.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "one",
+"q": "अधिक गमन (बहने) के कारण किसे 'गति' और 'नाडी' कहते हैं?",
+"e": "What is called 'gati' and 'nadi' because pus travels through it?",
+"o": [
+[
+"सिरा",
+"Vein"
+],
+[
+"स्रोत",
+"Channel"
+],
+[
+"धमनी",
+"Artery"
+],
+[
+"नाडीव्रण (sinus)",
+"Sinus tract (nadi vrana)"
+]
+],
+"a": 3,
+"xh": "अपक्व को पक्व मानकर उपेक्षा करने से पूय भीतर प्रवेश करता है; अधिक गमन से गति और नली की तरह बहने से नाडी कहलाता है।",
+"xe": "Neglected pus burrows inward; it is called gati for travelling and nadi for flowing like a tube.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "one",
+"q": "कन्याओं को स्तनरोग क्यों नहीं होते?",
+"e": "Why do young girls not get breast diseases?",
+"o": [
+[
+"वे व्यायाम करती हैं",
+"They exercise"
+],
+[
+"उनका आहार शुद्ध होता है",
+"Their diet is pure"
+],
+[
+"उनमें दोष नहीं होते",
+"They have no doshas"
+],
+[
+"उनकी स्तनाश्रित धमनियाँ बन्द द्वार वाली होती हैं",
+"Their breast channels are closed"
+]
+],
+"a": 3,
+"xh": "कन्याओं की स्तनाश्रित धमनियाँ बन्द होती हैं; प्रसूता और गर्भिणी में ये स्वभाव से खुल जाती हैं, अतः रोग होते हैं।",
+"xe": "Girls' breast channels are closed; in pregnant and nursing women they open naturally, so diseases occur.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "one",
+"q": "जल में डालने पर तैरने वाला कषाय स्तन्य किस दोष से दूषित है?",
+"e": "Breast milk that is astringent and floats on water is vitiated by which dosha?",
+"o": [
+[
+"वात",
+"Vata"
+],
+[
+"सन्निपात",
+"All three"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"पित्त",
+"Pitta"
+]
+],
+"a": 0,
+"xh": "वातदुष्ट स्तन्य कषाय और जल में तैरता है; पित्तदुष्ट में पीली रेखाएँ; कफदुष्ट घन, पिच्छिल और जल में डूबता है।",
+"xe": "Vata-vitiated milk is astringent and floats; pitta shows yellow streaks; kapha is thick and sinks.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "one",
+"q": "शुद्ध स्तन्य की पहचान क्या है?",
+"e": "How is pure breast milk identified?",
+"o": [
+[
+"जल में डूबे",
+"Sinks in water"
+],
+[
+"जल में डालने पर एक हो जाए, पाण्डुर, मधुर",
+"Mixes evenly in water, pale white, sweet"
+],
+[
+"जल में तैरे",
+"Floats on water"
+],
+[
+"पीली रेखाएँ बनें",
+"Forms yellow streaks"
+]
+],
+"a": 1,
+"xh": "जो दूध जल में एक हो जाए, पाण्डुर, मधुर, अविवर्ण और प्रसन्न हो वह शुद्ध है।",
+"xe": "Milk that mixes evenly with water and is white, sweet and clear is pure.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "one",
+"q": "शरीर की वृद्धि-क्षय के साथ बढ़ने-घटने वाली ग्रन्थि कौन-सी है?",
+"e": "Which granthi increases and decreases with body weight?",
+"o": [
+[
+"कफज ग्रन्थि",
+"Kaphaja granthi"
+],
+[
+"वातज ग्रन्थि",
+"Vataja granthi"
+],
+[
+"मेदज ग्रन्थि",
+"Medaja granthi"
+],
+[
+"सिराज ग्रन्थि",
+"Siraja granthi"
+]
+],
+"a": 2,
+"xh": "मेदज ग्रन्थि शरीर की वृद्धि-क्षय के साथ बढ़ती-घटती है; फूटने पर पिण्याक और घी जैसा मेद निकलता है।",
+"xe": "Medaja granthi waxes and wanes with body weight; on bursting it discharges fatty matter.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "one",
+"q": "मछली के अण्डों के जाल जैसी, संचय की अधिकता से बनी ग्रन्थियों को क्या कहते हैं?",
+"e": "Glandular swellings like a cluster of fish eggs, formed by accumulation, are called?",
+"o": [
+[
+"गलगण्ड",
+"Galaganda"
+],
+[
+"अध्यर्बुद",
+"Adhyarbuda"
+],
+[
+"अर्बुद",
+"Arbuda"
+],
+[
+"अपची",
+"Apachi"
+]
+],
+"a": 3,
+"xh": "हनु, कक्षा, मन्या, गले में आमलक अस्थि जितनी, मछली के अण्डों जैसी ग्रन्थियाँ; चय की अधिकता से अपची।",
+"xe": "Amalaka-seed sized nodules like fish eggs in the neck and axilla are apachi, named for accumulation.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "one",
+"q": "मुष्टि प्रहार से पीड़ित अङ्ग में दुष्ट मांस से बना, पत्थर जैसा अर्बुद कौन-सा है?",
+"e": "Which tumour, hard as stone, arises in a limb injured by a blow of the fist?",
+"o": [
+[
+"रक्तार्बुद",
+"Raktarbuda"
+],
+[
+"मांसार्बुद",
+"Mamsarbuda"
+],
+[
+"कफार्बुद",
+"Kapharbuda"
+],
+[
+"मेदोर्बुद",
+"Medorbuda"
+]
+],
+"a": 1,
+"xh": "मुष्टि प्रहार आदि से दुष्ट मांस वेदना रहित, पत्थर जैसा, न हिलने वाला मांसार्बुद बनाता है; यह असाध्य है।",
+"xe": "A blow causes a painless, stony, immobile mamsarbuda; it is incurable.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "one",
+"q": "पहले उत्पन्न अर्बुद पर दूसरा अर्बुद उत्पन्न हो तो उसे क्या कहते हैं?",
+"e": "A tumour arising on top of an existing tumour is called?",
+"o": [
+[
+"अध्यर्बुद",
+"Adhyarbuda"
+],
+[
+"रक्तार्बुद",
+"Raktarbuda"
+],
+[
+"अपची",
+"Apachi"
+],
+[
+"द्विरर्बुद",
+"Dvirarbuda"
+]
+],
+"a": 0,
+"xh": "पहले अर्बुद पर दूसरा अध्यर्बुद; एक साथ या क्रम से दो द्विरर्बुद; दोनों असाध्य।",
+"xe": "A tumour on a tumour is adhyarbuda; two together or in sequence dvirarbuda; both incurable.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने अर्बुद के कितने प्रकार बताए हैं?",
+"e": "How many types of arbuda does Sushruta describe?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+]
+],
+"a": 1,
+"xh": "वात, पित्त, कफ, रक्त, मांस और मेद से 6 अर्बुद होते हैं।",
+"xe": "Arbuda is of 6 types: from vata, pitta, kapha, blood, flesh and fat.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "one",
+"q": "अलाबु की तरह लटकने वाला, अल्प मूल वाला गलगण्ड किस प्रकार का है?",
+"e": "Which galaganda hangs like a gourd with a narrow base?",
+"o": [
+[
+"कफज",
+"Kaphaja"
+],
+[
+"वातज",
+"Vataja"
+],
+[
+"मेदज",
+"Medaja"
+],
+[
+"पित्तज",
+"Pittaja"
+]
+],
+"a": 2,
+"xh": "मेदज गलगण्ड स्निग्ध, मृदु, पाण्डुर, अलाबु की तरह लटकता है और देह के अनुसार घटता-बढ़ता है।",
+"xe": "Medaja goitre is soft, pale and hangs like a gourd, varying with body weight.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने वृद्धि (scrotal enlargement) के कितने प्रकार बताए हैं?",
+"e": "How many types of vriddhi does Sushruta describe?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+]
+],
+"a": 0,
+"xh": "वृद्धि 7 हैं: वात, पित्त, कफ, रक्त, मेद, मूत्र और आन्त्र निमित्त।",
+"xe": "There are 7 vriddhis: vata, pitta, kapha, blood, fat, urine and intestine.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "one",
+"q": "मूत्रज और आन्त्रज वृद्धि वास्तव में किस दोष से उत्पन्न होती हैं?",
+"e": "Mutraja and antraja vriddhi actually arise from which dosha?",
+"o": [
+[
+"कफ",
+"Kapha"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"वात",
+"Vata"
+],
+[
+"पित्त",
+"Pitta"
+]
+],
+"a": 2,
+"xh": "मूत्रज और आन्त्रज वृद्धि वात से उत्पन्न हैं; केवल उत्पत्ति हेतु भिन्न है।",
+"xe": "Urinary and intestinal vriddhi arise from vata; only their immediate cause differs.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "one",
+"q": "उपदंश कितने प्रकार का बताया गया है?",
+"e": "How many types of upadamsha are described?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"7",
+"7"
+],
+[
+"5",
+"5"
+]
+],
+"a": 3,
+"xh": "उपदंश 5 प्रकार का है: तीनों दोषों से अलग-अलग, सब दोषों से और रक्त से।",
+"xe": "Upadamsha is of 5 types: three doshas separately, all together and blood.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "one",
+"q": "श्लीपद किन देशों में विशेषतः होता है?",
+"e": "In which regions is shlipada especially common?",
+"o": [
+[
+"पर्वत शिखरों पर",
+"On mountain peaks"
+],
+[
+"जहाँ पुराना जल अधिक हो और सब ऋतुओं में शीतल हो",
+"Where stagnant water abounds and it is cold in all seasons"
+],
+[
+"गर्म, सूखे देशों में",
+"In hot, dry lands"
+],
+[
+"मरुस्थल में",
+"In deserts"
+]
+],
+"a": 1,
+"xh": "जहाँ पुराना जल अधिक हो और सब ऋतुओं में शीतल हो, उन देशों में श्लीपद विशेषतः होते हैं।",
+"xe": "Shlipada is common where old stagnant water abounds and it is cool all year.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "one",
+"q": "कौन-सा श्लीपद वर्ज्य (असाध्य) है?",
+"e": "Which shlipada is to be refused?",
+"o": [
+[
+"केवल एक पैर में",
+"In one leg only"
+],
+[
+"केवल पित्तज",
+"Only pittaja"
+],
+[
+"एक वर्ष से पुराना, अति बड़ा, वल्मीक जैसा",
+"Over a year old, very large, anthill-like"
+],
+[
+"नया और छोटा",
+"Recent and small"
+]
+],
+"a": 2,
+"xh": "एक वर्ष से अधिक पुराना, अति बड़ा, वल्मीक जैसा और फैला हुआ श्लीपद वर्ज्य है।",
+"xe": "Shlipada over a year old, very large, anthill-like and spreading is incurable.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "one",
+"q": "तीनों प्रकार के श्लीपद में किस दोष की अधिकता मानी गई है?",
+"e": "Which dosha is considered predominant in all three types of shlipada?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"वात",
+"Vata"
+]
+],
+"a": 1,
+"xh": "गुरुता और महत्ता कफ के बिना नहीं होती, अतः तीनों श्लीपद कफ की अधिकता से जानें।",
+"xe": "Heaviness and bulk need kapha, so all shlipadas have kapha predominance.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "stmt",
+"q": "विद्रधि के स्राव पर कौन-से कथन सही हैं?",
+"e": "Which statements about discharge of abscesses are correct?",
+"s": [
+"वातज विद्रधि का स्राव पतला",
+"पित्तज का पीला",
+"कफज का लाल"
+],
+"se": [
+"Vataja discharge is thin",
+"Pittaja discharge is yellow",
+"Kaphaja discharge is red"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। स्राव क्रमशः पतला, पीला और श्वेत होता है; कफज का स्राव श्वेत होता है।",
+"xe": "Statements 1 and 2 are correct. Discharges are thin, yellow and white respectively; kaphaja is white.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "आभ्यन्तर विद्रधि के स्थानों पर कौन-से कथन सही हैं?",
+"e": "Which statements about sites of internal abscess are correct?",
+"s": [
+"गुद, बस्तिमुख, नाभि",
+"वृक्क, यकृत्, प्लीहा",
+"हृदय और क्लोम"
+],
+"se": [
+"Anus, bladder neck, navel",
+"Kidney, liver, spleen",
+"Heart and kloma"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। आभ्यन्तर विद्रधि गुद, बस्तिमुख, नाभि, कुक्षि, वङ्क्षण, वृक्क, यकृत्, प्लीहा, हृदय या क्लोम में होती है।",
+"xe": "All three statements are correct. Internal abscess occurs in anus, bladder, navel, abdomen, groin, kidney, liver, spleen, heart or kloma.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "विद्रधि की साध्यता पर कौन-से कथन सही हैं?",
+"e": "Which statements about prognosis of vidradhi are correct?",
+"s": [
+"मर्म में उत्पन्न सभी विद्रधि कष्टसाध्य",
+"हृदय, नाभि, बस्ति की पकी विद्रधि वर्ज्य",
+"त्रिदोषज विद्रधि सुखसाध्य"
+],
+"se": [
+"All abscesses in marma are difficult",
+"Ripe abscesses of heart, navel, bladder are incurable",
+"Tridoshaja abscess is easily curable"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मर्मज विद्रधि कष्टसाध्य; हृदय, नाभि, बस्ति की पकी और त्रिदोषज विद्रधि वर्ज्य है।",
+"xe": "Statements 1 and 2 are correct. Marma abscesses are difficult; ripe ones of heart, navel, bladder and tridoshaja are incurable.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "stmt",
+"q": "विसर्प के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about visarpa are correct?",
+"s": [
+"पित्तज विसर्प द्रुतगति और ज्वर-दाह-स्फोट बहुल",
+"कफज विसर्प मन्द फैलता, उग्र कण्डू युक्त",
+"वातज विसर्प श्वेत, स्निग्ध और देर से पकता"
+],
+"se": [
+"Pittaja spreads fast with fever, burning, blisters",
+"Kaphaja spreads slowly with intense itching",
+"Vataja is white, unctuous and slow to ripen"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। वातज विसर्प असित (काला), मृदु, परुष और तोदयुक्त होता है; श्वेत-स्निग्ध कफज का लक्षण है।",
+"xe": "Statements 1 and 2 are correct. Vataja visarpa is dark, rough and pricking; white and unctuous is kaphaja.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "नाडीव्रण के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of nadi vrana are correct?",
+"s": [
+"वातज नाडी में रात्रि में फेनयुक्त अधिक स्राव",
+"पित्तज नाडी में दिन में पीत, उष्ण स्राव",
+"सन्निपातज नाडी प्राणघातक, कालरात्रि जैसी"
+],
+"se": [
+"Vataja: frothy discharge mostly at night",
+"Pittaja: yellow, warm discharge by day",
+"Sannipataja: fatal, like the night of death"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों कथन सुश्रुत के वर्णन अनुसार सही हैं।",
+"xe": "All three statements are correct. All three are as described by Sushruta.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "स्तन्य के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about breast milk are correct?",
+"s": [
+"पचे आहार के मधुर रस प्रसाद से स्तन्य बनता है",
+"सन्तान के स्पर्श, दर्शन, स्मरण से स्तन्य प्रवृत्त होता है",
+"स्तन्य केवल स्तनों में ही उत्पन्न होता है, देह से उसका सम्बन्ध नहीं"
+],
+"se": [
+"Milk forms from the sweet essence of digested food",
+"Touching, seeing or remembering the child releases milk",
+"Milk arises only in the breasts, unrelated to the body"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। स्तन्य सम्पूर्ण देह से आहार रस प्रसाद के रूप में स्तनों में आता है, शुक्र की तरह सर्वदेहाश्रित है।",
+"xe": "Statements 1 and 2 are correct. Milk comes from the whole body as the essence of food, pervading the body like semen.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "stmt",
+"q": "ग्रन्थि के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of granthi are correct?",
+"s": [
+"वातज ग्रन्थि फूटने पर स्वच्छ रक्त स्रावित",
+"पित्तज ग्रन्थि फूटने पर अति उष्ण रक्त स्रावित",
+"कफज ग्रन्थि फूटने पर पतला जल जैसा स्राव"
+],
+"se": [
+"Vataja discharges clear blood on bursting",
+"Pittaja discharges very hot blood",
+"Kaphaja discharges thin watery fluid"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कफज ग्रन्थि फूटने पर श्वेत, घन पूय स्रावित करती है।",
+"xe": "Statements 1 and 2 are correct. Kaphaja granthi discharges thick white pus.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "stmt",
+"q": "अर्बुद के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about arbuda are correct?",
+"s": [
+"अर्बुद गोल, स्थिर, गहरी जड़ वाला और न पकने वाला होता है",
+"रक्तार्बुद लगातार दुष्ट रक्त स्रावित करता है और असाध्य है",
+"अर्बुद शीघ्र पककर फूट जाता है"
+],
+"se": [
+"Arbuda is round, fixed, deep-rooted and does not suppurate",
+"Raktarbuda bleeds constantly and is incurable",
+"Arbuda ripens and bursts quickly"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। अर्बुद न पकने वाला और देर से बढ़ने वाला होता है।",
+"xe": "Statements 1 and 2 are correct. Arbuda does not suppurate and grows slowly.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "stmt",
+"q": "साध्य अर्बुद में भी कौन-से वर्ज्य हैं?",
+"e": "Even among curable tumours, which are to be avoided?",
+"s": [
+"स्रावयुक्त",
+"मर्म में उत्पन्न",
+"स्रोतों में स्थित और अचल"
+],
+"se": [
+"Those with discharge",
+"Those arising in marma",
+"Those in channels and immobile"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। स्रावयुक्त, मर्म में उत्पन्न, स्रोतों में और अचल अर्बुद वर्ज्य हैं।",
+"xe": "All three statements are correct. Discharging, marma, channel-located and immobile tumours are to be avoided.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "stmt",
+"q": "गलगण्ड के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about galaganda are correct?",
+"s": [
+"गले में बढ़े वात, कफ और मेद से होता है",
+"कफज गलगण्ड में मुख में मधुरता",
+"वातज गलगण्ड में मुख में मधुरता और तालु में लेप"
+],
+"se": [
+"It arises from vata, kapha and fat in the neck",
+"In kaphaja there is sweetness in the mouth",
+"In vataja there is sweetness in mouth and coated palate"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वातज में मुख विरसता और तालु-गला शोष; कफज में मधुरता और लेप होता है।",
+"xe": "Statements 1 and 2 are correct. Vataja causes bad taste and dryness; kaphaja causes sweetness and coating.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "stmt",
+"q": "असाध्य गलगण्ड के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about incurable galaganda are correct?",
+"s": [
+"कष्ट से श्वास लेना",
+"एक वर्ष से अधिक पुराना",
+"स्वर का भिन्न होना और क्षीणता"
+],
+"se": [
+"Difficult breathing",
+"Over a year old",
+"Altered voice and emaciation"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। तीनों असाध्य गलगण्ड के लक्षण हैं।",
+"xe": "All three statements are correct. All three are signs of incurable goitre.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "stmt",
+"q": "वृद्धि के पूर्वरूप पर कौन-से कथन सही हैं?",
+"e": "Which statements about the prodrome of vriddhi are correct?",
+"s": [
+"बस्ति, कटि, मुष्क, मेढ्र में वेदना",
+"वायु का रुकना",
+"फलकोश शोथ"
+],
+"se": [
+"Pain in bladder, waist, scrotum, penis",
+"Retention of flatus",
+"Scrotal swelling"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों वृद्धि के पूर्वरूप हैं।",
+"xe": "All three statements are correct. All three are prodromal signs of vriddhi.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "stmt",
+"q": "उपदंश के हेतुओं पर कौन-से कथन सही हैं?",
+"e": "Which statements about causes of upadamsha are correct?",
+"s": [
+"अति मैथुन",
+"अति ब्रह्मचर्य",
+"नियमित स्नान"
+],
+"se": [
+"Excess intercourse",
+"Excess celibacy",
+"Regular bathing"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। सुश्रुत ने अति मैथुन और अति ब्रह्मचर्य दोनों को उपदंश का हेतु बताया है; स्नान नहीं।",
+"xe": "Statements 1 and 2 are correct. Sushruta lists both excessive sex and excessive celibacy; bathing is not a cause.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "stmt",
+"q": "श्लीपद के प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of shlipada are correct?",
+"s": [
+"वातज खर, कृष्ण, परुष और बार-बार फटता",
+"पित्तज पीत आभा, ज्वर-दाह युक्त",
+"कफज काला और खुरदरा"
+],
+"se": [
+"Vataja is rough, dark and cracks often",
+"Pittaja is yellowish with fever and burning",
+"Kaphaja is dark and rough"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कफज श्लीपद श्वेत, स्निग्ध, भारी और बड़ी ग्रन्थियों से व्याप्त होता है।",
+"xe": "Statements 1 and 2 are correct. Kaphaja shlipada is white, unctuous, heavy and nodular.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "stmt",
+"q": "श्लीपद की उत्पत्ति पर कौन-से कथन सही हैं?",
+"e": "Which statements about the origin of shlipada are correct?",
+"s": [
+"दोष वङ्क्षण, ऊरु, जानु, जङ्घा में ठहरकर पैर में आश्रित होते हैं",
+"शोथ धीरे-धीरे बनता है",
+"यह केवल हाथों में होता है"
+],
+"se": [
+"Doshas settle in groin, thigh, knee, leg and then the foot",
+"The swelling forms slowly",
+"It occurs only in the hands"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। श्लीपद मुख्यतः पैर में धीरे-धीरे होता है, केवल हाथों में नहीं।",
+"xe": "Statements 1 and 2 are correct. Shlipada develops slowly mainly in the leg, not only in the hands.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "match",
+"q": "विद्रधि के स्थान और लक्षण का मिलान करें:",
+"e": "Match the site of internal abscess with its sign:",
+"A": [
+"बस्ति",
+"नाभि",
+"हृदय",
+"यकृत्"
+],
+"Ae": [
+"Bladder",
+"Navel",
+"Heart",
+"Liver"
+],
+"B": [
+"हिक्का, आटोप",
+"श्वास, तृष्णा",
+"सर्वाङ्ग ग्रह, दारुण शूल",
+"कष्ट से अल्प मूत्र"
+],
+"Be": [
+"Hiccup, gurgling",
+"Dyspnoea, thirst",
+"Stiffness of body, severe pain",
+"Scanty painful urination"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+]
+],
+"a": 3,
+"xh": "बस्ति में मूत्रकृच्छ्र, नाभि में हिक्का, हृदय में सर्वाङ्ग ग्रह और यकृत् में श्वास-तृष्णा।",
+"xe": "Bladder: dysuria; navel: hiccup; heart: stiffness and pain; liver: dyspnoea and thirst.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "match",
+"q": "दूषित स्तन्य और उसकी परीक्षा का मिलान करें:",
+"e": "Match the vitiated milk with its test result:",
+"A": [
+"वातदुष्ट",
+"पित्तदुष्ट",
+"कफदुष्ट",
+"शुद्ध"
+],
+"Ae": [
+"Vata-vitiated",
+"Pitta-vitiated",
+"Kapha-vitiated",
+"Pure"
+],
+"B": [
+"जल में एक हो जाता, मधुर",
+"जल में पीली रेखाएँ, अम्ल-कटु",
+"घन, पिच्छिल, जल में डूबता",
+"जल में तैरता, कषाय"
+],
+"Be": [
+"Mixes evenly, sweet",
+"Yellow streaks, sour-pungent",
+"Thick, slimy, sinks",
+"Floats, astringent"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+]
+],
+"a": 2,
+"xh": "वातदुष्ट तैरता, पित्तदुष्ट पीली रेखाएँ, कफदुष्ट डूबता और शुद्ध दूध जल में एक हो जाता है।",
+"xe": "Vata floats, pitta yellow streaks, kapha sinks, pure milk mixes evenly.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "match",
+"q": "गलगण्ड और उसके लक्षण का मिलान करें:",
+"e": "Match the type of galaganda with its feature:",
+"A": [
+"वातज",
+"कफज",
+"मेदज",
+"असाध्य"
+],
+"Ae": [
+"Vataja",
+"Kaphaja",
+"Medaja",
+"Incurable"
+],
+"B": [
+"अलाबु जैसा लटकता, देह अनुसार घटे-बढ़े",
+"सवर्ण, शीत, उग्र कण्डू, मुख मधुर",
+"कष्ट श्वास, एक वर्ष पुराना, स्वरभेद",
+"काली सिराएँ, तोद, मुख विरसता"
+],
+"Be": [
+"Hangs like a gourd, varies with body",
+"Skin-coloured, cold, itchy, sweet mouth",
+"Dyspnoea, over a year, voice change",
+"Dark veins, pricking, bad taste"
+],
+"o": [
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+]
+],
+"a": 0,
+"xh": "वातज में काली सिराएँ, कफज में कण्डू व मधुरता, मेदज अलाबु जैसा; कष्ट श्वास व स्वरभेद असाध्य लक्षण।",
+"xe": "Vataja dark veins, kaphaja itch and sweetness, medaja gourd-like; dyspnoea and voice change mean incurable.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "match",
+"q": "विसर्प के प्रकार और लक्षण का मिलान करें:",
+"e": "Match the type of visarpa with its feature:",
+"A": [
+"वातज",
+"पित्तज",
+"कफज",
+"क्षतज"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kaphaja",
+"Kshataja"
+],
+"B": [
+"मन्द, स्निग्ध, श्वेत, कण्डू",
+"कुलत्थ जैसे काले स्फोट",
+"असित, मृदु, परुष, तोद",
+"द्रुतगति, स्फोट, रक्त जैसा"
+],
+"Be": [
+"Slow, unctuous, white, itchy",
+"Black blisters like horse gram",
+"Dark, soft, rough, pricking",
+"Fast, blisters, blood-red"
+],
+"o": [
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+]
+],
+"a": 3,
+"xh": "वातज असित-परुष, पित्तज द्रुतगति, कफज मन्द-श्वेत और क्षतज कुलत्थ जैसे काले स्फोटों से व्याप्त।",
+"xe": "Vataja dark and rough, pittaja fast, kaphaja slow and white, kshataja with black blisters.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "match",
+"q": "ग्रन्थि और उसके स्राव का मिलान करें:",
+"e": "Match the granthi with its discharge:",
+"A": [
+"वातज",
+"पित्तज",
+"कफज",
+"मेदज"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kaphaja",
+"Medaja"
+],
+"B": [
+"श्वेत, घन पूय",
+"स्वच्छ रक्त",
+"पिण्याक-घी जैसा मेद",
+"अति उष्ण रक्त"
+],
+"Be": [
+"Thick white pus",
+"Clear blood",
+"Fat like oilcake and ghee",
+"Very hot blood"
+],
+"o": [
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+]
+],
+"a": 1,
+"xh": "वातज स्वच्छ रक्त, पित्तज उष्ण रक्त, कफज घन श्वेत पूय और मेदज पिण्याक-घी जैसा मेद स्रावित करती है।",
+"xe": "Vataja clear blood, pittaja hot blood, kaphaja thick pus, medaja fatty matter.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "विद्रधि पकती है, गुल्म नहीं।",
+"Ae": "Vidradhi suppurates but gulma does not.",
+"R": "विद्रधि मांस-रक्त में स्थित होती है, गुल्म अपने दोष में।",
+"Re": "Vidradhi lies in flesh and blood, gulma in its own dosha.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 9 (विद्रधिनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "प्रसूता और गर्भिणी में स्तनरोग होते हैं।",
+"Ae": "Breast diseases occur in pregnant and lactating women.",
+"R": "उनमें स्तनाश्रित धमनियाँ स्वभाव से खुल जाती हैं।",
+"Re": "In them the breast channels open naturally.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मांसार्बुद साध्य है।",
+"Ae": "Mamsarbuda is curable.",
+"R": "मांसार्बुद वेदना रहित, पत्थर जैसा और न हिलने वाला होता है।",
+"Re": "Mamsarbuda is painless, stony and immobile.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: मांसार्बुद असाध्य कहा गया है। R सही है।",
+"xe": "A is false: mamsarbuda is incurable. R is true.",
+"r": "सु.नि. 11 (ग्रन्थ्यपच्यर्बुदगलगण्डनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "तीनों श्लीपद में कफ की अधिकता मानी जाती है।",
+"Ae": "Kapha predominance is accepted in all three shlipadas.",
+"R": "गुरुता और महत्ता कफ के बिना नहीं होती।",
+"Re": "Heaviness and bulk cannot occur without kapha.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण है।",
+"xe": "Both true and R explains A.",
+"r": "सु.नि. 12 (वृद्ध्युपदंशश्लीपदनिदान)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अपक्व शोथ को पक्व मानकर उपेक्षा नहीं करनी चाहिए।",
+"Ae": "An unripe swelling should not be neglected as ripe.",
+"R": "पूय भीतर प्रवेश कर नाडीव्रण बना देता है।",
+"Re": "Pus burrows inward and forms a sinus.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं; पर R वास्तव में पक्व की उपेक्षा का परिणाम है (नाडीव्रण), A का सीधा कारण नहीं।",
+"xe": "Both true; R is actually the result of neglecting ripe pus, not the direct reason for A.",
+"r": "सु.नि. 10 (विसर्पनाडीस्तनरोगनिदान)"
+}
+]
+}
