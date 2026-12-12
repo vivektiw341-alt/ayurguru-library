@@ -1,0 +1,1654 @@
+{
+"id": "uttara-4",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 4,
+"chapters": [
+25,
+32
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शिरोरोग कितने प्रकार के हैं?",
+"e": "How many kinds of shiroroga does Sushruta describe?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"9",
+"9"
+],
+[
+"10",
+"10"
+],
+[
+"11",
+"11"
+]
+],
+"a": 3,
+"xh": "वात, पित्त, कफ, सन्निपात, रक्त, क्षय, कृमि, सूर्यावर्त, अनन्तवात, अर्धावभेदक, शङ्खक: 11।",
+"xe": "Eleven types.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "रात में अधिक, बन्धन और सेंक से शान्त होने वाला शिरःशूल किस दोष का है?",
+"e": "Headache worse at night and relieved by binding and heat is of which dosha?",
+"o": [
+[
+"वात",
+"Vata"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"रक्त",
+"Rakta"
+],
+[
+"पित्त",
+"Pitta"
+]
+],
+"a": 0,
+"xh": "ऐसा शिरोभिताप वातज।",
+"xe": "Vataja headache.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "सिर, नेत्र, नासा में अङ्गारों से भरे जैसी जलन वाला शिरोरोग किसका है?",
+"e": "Headache with burning as if full of embers in head, eyes, nose is due to?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"वात",
+"Vata"
+],
+[
+"कृमि",
+"Worms"
+]
+],
+"a": 0,
+"xh": "पित्तकोप से शिरोभिताप; शीत और रात में शान्ति।",
+"xe": "Pittaja, relieved by cold and at night.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "स्वेदन, वमन, धूम, नस्य से बढ़ने वाला शिरोरोग कौन-सा है?",
+"e": "Which headache worsens with sudation, emesis, smoking and nasya?",
+"o": [
+[
+"क्षयज",
+"Kshayaja"
+],
+[
+"कफज",
+"Kaphaja"
+],
+[
+"सूर्यावर्त",
+"Suryavarta"
+],
+[
+"कृमिज",
+"Krimija"
+]
+],
+"a": 0,
+"xh": "क्षयज शिरोभिताप इनसे बढ़ता है।",
+"xe": "Kshayaja worsens with these.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "नासा से रक्त युक्त जल निकलने वाला घोर शिरोरोग कौन-सा है?",
+"e": "Severe headache with blood-tinged watery nasal discharge is?",
+"o": [
+[
+"पित्तज",
+"Pittaja"
+],
+[
+"रक्तज",
+"Raktaja"
+],
+[
+"कृमिज",
+"Krimija"
+],
+[
+"शङ्खक",
+"Shankhaka"
+]
+],
+"a": 2,
+"xh": "कृमियों से घोर शिरोभिताप।",
+"xe": "Krimija headache.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "सूर्य के साथ बढ़ने और सूर्य ढलने पर शान्त होने वाला शिरोरोग कौन-सा है?",
+"e": "Headache that rises with the sun and subsides at sunset is?",
+"o": [
+[
+"सूर्यावर्त",
+"Suryavarta"
+],
+[
+"अर्धावभेदक",
+"Ardhavabhedaka"
+],
+[
+"शङ्खक",
+"Shankhaka"
+],
+[
+"अनन्तवात",
+"Anantavata"
+]
+],
+"a": 0,
+"xh": "भास्करावर्त (सूर्यावर्त) सर्वात्मक विकार।",
+"xe": "Suryavarta, a tridoshic disorder.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "आधे सिर में पक्ष या दस दिन पर होने वाला शूल क्या कहलाता है?",
+"e": "Half-sided headache recurring every fortnight or ten days is?",
+"o": [
+[
+"शङ्खक",
+"Shankhaka"
+],
+[
+"सूर्यावर्त",
+"Suryavarta"
+],
+[
+"अर्धावभेदक",
+"Ardhavabhedaka"
+],
+[
+"अनन्तवात",
+"Anantavata"
+]
+],
+"a": 2,
+"xh": "तीनों दोषों से अर्धावभेदक।",
+"xe": "Ardhavabhedaka, from three doshas.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "मन्या दबाकर घाटा में पीड़ा, हनुग्रह और नेत्ररोग करने वाला शिरोरोग कौन-सा है?",
+"e": "Which head disease presses the neck, causes lockjaw and eye trouble?",
+"o": [
+[
+"शङ्खक",
+"Shankhaka"
+],
+[
+"अनन्तवात",
+"Anantavata"
+],
+[
+"सूर्यावर्त",
+"Suryavarta"
+],
+[
+"क्षयज",
+"Kshayaja"
+]
+],
+"a": 1,
+"xh": "अनन्तवात तीनों दोषों से उत्पन्न।",
+"xe": "Anantavata, tridoshic.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "दोनों शङ्खों में अति तीव्र पीड़ा वाला शिरोरोग क्या कहलाता है?",
+"e": "Severe pain in both temples is called?",
+"o": [
+[
+"अनन्तवात",
+"Anantavata"
+],
+[
+"सूर्यावर्त",
+"Suryavarta"
+],
+[
+"अर्धावभेदक",
+"Ardhavabhedaka"
+],
+[
+"शङ्खक",
+"Shankhaka"
+]
+],
+"a": 3,
+"xh": "शङ्खक अति कष्टकारी।",
+"xe": "Shankhaka.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "वातज शिरोरोग में घृत या तैल किस अनुपान से सेवन करें?",
+"e": "In vataja headache, ghee or oil is taken with what?",
+"o": [
+[
+"मधु",
+"Honey"
+],
+[
+"तक्र",
+"Buttermilk"
+],
+[
+"जल",
+"Water"
+],
+[
+"दूध",
+"Milk"
+]
+],
+"a": 3,
+"xh": "दूध अनुपान से घृत या तैल।",
+"xe": "With milk.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "वातज शिरोरोग में किसके रस में सिद्ध तैल का नस्य दिया जाता है?",
+"e": "In vataja headache, nasya with oil cooked in the juice of what?",
+"o": [
+[
+"अज",
+"Goat"
+],
+[
+"कुक्कुट",
+"Fowl"
+],
+[
+"मत्स्य",
+"Fish"
+],
+[
+"कुलीर (केकड़ा)",
+"Crab"
+]
+],
+"a": 3,
+"xh": "कुलीर रस में सिद्ध तैल का नस्य।",
+"xe": "Oil cooked in crab juice.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कृमिज शिरोरोग में जन्तुओं को आकर्षित करने हेतु नस्य में क्या दिया जाता है?",
+"e": "In krimija headache, what is given as nasya to draw out worms?",
+"o": [
+[
+"रक्त",
+"Blood"
+],
+[
+"दूध",
+"Milk"
+],
+[
+"घृत",
+"Ghee"
+],
+[
+"मधु",
+"Honey"
+]
+],
+"a": 0,
+"xh": "रक्त नस्य से जन्तु रक्त गन्ध से मत्त होकर बाहर आते हैं।",
+"xe": "Blood draws out worms by its smell.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कृमिज शिरोरोग में अवपीड किससे दिया जाता है?",
+"e": "In krimija headache, avapida is given with what?",
+"o": [
+[
+"घृत",
+"Ghee"
+],
+[
+"वचा-पिप्पली",
+"Vacha and pippali"
+],
+[
+"दूध",
+"Milk"
+],
+[
+"चन्दन",
+"Sandalwood"
+]
+],
+"a": 1,
+"xh": "वचा-पिप्पली युक्त अवपीड हित।",
+"xe": "Vacha-pippali avapida.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत में बालग्रह कितने हैं?",
+"e": "How many balagrahas does Sushruta describe?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"9",
+"9"
+],
+[
+"7",
+"7"
+]
+],
+"a": 2,
+"xh": "नौ बालग्रह; नवाँ नैगमेष।",
+"xe": "Nine; the ninth is naigamesha.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "नैगमेष को किस नाम से कहा गया है?",
+"e": "Naigamesha is also called what?",
+"o": [
+[
+"स्कन्द सखा",
+"Skanda's friend"
+],
+[
+"शकुनी",
+"Shakuni"
+],
+[
+"देवग्रह",
+"Devagraha"
+],
+[
+"पितृग्रह",
+"Pitrigraha"
+]
+],
+"a": 3,
+"xh": "नवाँ नैगमेष पितृग्रह कहलाता है।",
+"xe": "It is called pitrigraha.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "रक्त गन्ध, सूजी आँख, टेढ़ा मुख, स्तन द्वेष किस ग्रह के लक्षण हैं?",
+"e": "Blood smell, swollen eye, twisted face and refusal of breast are signs of?",
+"o": [
+[
+"पूतना",
+"Putana"
+],
+[
+"स्कन्द",
+"Skanda"
+],
+[
+"शकुनी",
+"Shakuni"
+],
+[
+"रेवती",
+"Revati"
+]
+],
+"a": 1,
+"xh": "स्कन्द से पीड़ित में ये लक्षण।",
+"xe": "Skanda graha.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "पक्षी जैसी गन्ध और स्रावी व्रण, स्फोट किस ग्रह में होते हैं?",
+"e": "Bird-like smell with oozing sores and blisters occurs in?",
+"o": [
+[
+"शकुनी",
+"Shakuni"
+],
+[
+"पूतना",
+"Putana"
+],
+[
+"नैगमेष",
+"Naigamesha"
+],
+[
+"स्कन्द",
+"Skanda"
+]
+],
+"a": 0,
+"xh": "शकुनी ग्रस्त शिशु।",
+"xe": "Shakuni.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "कौए जैसी गन्ध, दिन में सुख से सोए, रात में नहीं — किस ग्रह से?",
+"e": "Crow-like smell, sleeping by day but not at night indicates?",
+"o": [
+[
+"अन्धपूतना",
+"Andhaputana"
+],
+[
+"पूतना",
+"Putana"
+],
+[
+"शीतपूतना",
+"Shitaputana"
+],
+[
+"रेवती",
+"Revati"
+]
+],
+"a": 1,
+"xh": "पूतना से ग्रस्त बालक।",
+"xe": "Putana.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "अम्ल गन्ध, स्तन द्वेष, ज्वर सहित अतिसार किस ग्रह के लक्षण हैं?",
+"e": "Sour smell, refusing the breast, fever with diarrhoea indicate?",
+"o": [
+[
+"मुखमण्डिका",
+"Mukhamandika"
+],
+[
+"पूतना",
+"Putana"
+],
+[
+"अन्धपूतना",
+"Andhaputana"
+],
+[
+"शकुनी",
+"Shakuni"
+]
+],
+"a": 2,
+"xh": "अन्धपूतना पीड़ित।",
+"xe": "Andhaputana.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "मूत्र जैसी गन्ध, सुन्दर हाथ-पैर-मुख, कलुष सिराओं से घिरा उदर किस ग्रह में?",
+"e": "Urine-like smell, lovely hands and face, veined belly occur in?",
+"o": [
+[
+"मुखमण्डिका",
+"Mukhamandika"
+],
+[
+"शीतपूतना",
+"Shitaputana"
+],
+[
+"रेवती",
+"Revati"
+],
+[
+"नैगमेष",
+"Naigamesha"
+]
+],
+"a": 0,
+"xh": "मुखमण्डिका पीड़ित।",
+"xe": "Mukhamandika.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "लाल मुख, हरा मल, कान-नाक मसलना किस ग्रह के लक्षण हैं?",
+"e": "Red face, green stools, rubbing ears and nose indicate?",
+"o": [
+[
+"स्कन्द",
+"Skanda"
+],
+[
+"शकुनी",
+"Shakuni"
+],
+[
+"रेवती",
+"Revati"
+],
+[
+"पूतना",
+"Putana"
+]
+],
+"a": 2,
+"xh": "रेवती से पीड़ित बालक।",
+"xe": "Revati.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "वसा जैसी गन्ध, झाग वमन, ऊपर देखकर विलाप किस ग्रह में?",
+"e": "Fat-like smell, frothy vomit, crying while looking up indicate?",
+"o": [
+[
+"स्कन्दापस्मार",
+"Skandapasmara"
+],
+[
+"मुखमण्डिका",
+"Mukhamandika"
+],
+[
+"अन्धपूतना",
+"Andhaputana"
+],
+[
+"नैगमेष",
+"Naigamesha"
+]
+],
+"a": 3,
+"xh": "नैगमेष से ग्रस्त।",
+"xe": "Naigamesha.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "स्कन्दग्रह के परिषेक में किसका क्वाथ प्रशस्त है?",
+"e": "For affusion in skanda graha, what decoction is praised?",
+"o": [
+[
+"त्रिफला",
+"Triphala"
+],
+[
+"वातघ्न वृक्षों के पत्ते",
+"Leaves of vata-pacifying trees"
+],
+[
+"निम्ब",
+"Neem"
+],
+[
+"क्षीरी वृक्ष",
+"Latex trees"
+]
+],
+"a": 1,
+"xh": "वातघ्न वृक्षों के पत्तों का क्वाथ।",
+"xe": "Decoction of vata-pacifying leaves.",
+"r": "सु.उ. 28 (स्कन्दग्रहप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "स्कन्दग्रह में बलि में कौन-सा पक्षी निवेदित किया जाता है?",
+"e": "Which bird is offered in the bali for skanda graha?",
+"o": [
+[
+"तोता",
+"Parrot"
+],
+[
+"मोर",
+"Peacock"
+],
+[
+"मुर्गा",
+"Cock"
+],
+[
+"कबूतर",
+"Pigeon"
+]
+],
+"a": 2,
+"xh": "लाल माला, पताका, घण्टा और सुन्दर मुर्गा।",
+"xe": "A fine cock is offered.",
+"r": "सु.उ. 28 (स्कन्दग्रहप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "स्कन्दापस्मार में उत्सादन किससे किया जाता है?",
+"e": "In skandapasmara, rubbing (utsadana) is done with?",
+"o": [
+[
+"चन्दन",
+"Sandalwood"
+],
+[
+"वचा-हिङ्गु",
+"Vacha and hingu"
+],
+[
+"सर्षप",
+"Mustard"
+],
+[
+"हरिद्रा",
+"Turmeric"
+]
+],
+"a": 1,
+"xh": "वचा-हिङ्गु युक्त उत्सादन हित।",
+"xe": "Vacha-hingu rubbing.",
+"r": "सु.उ. 29 (स्कन्दापस्मारप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "शिरोरोग के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about headache types are correct?",
+"s": [
+"कफज में सिर भारी, शीतल, नेत्रकूट सूजे",
+"रक्तज पित्तज समान, सिर स्पर्श सहन न करे",
+"वातज में शीत से शान्ति"
+],
+"se": [
+"Kaphaja: heavy, cold, puffy eyes",
+"Raktaja: like pitta, scalp tender",
+"Vataja: relieved by cold"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। वातज बन्धन और उष्ण से शान्त होता है।",
+"xe": "Statements 1 and 2 are correct. Vataja is relieved by heat.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "सर्वात्मक (त्रिदोषज) शिरोरोगों पर कौन-से कथन सही हैं?",
+"e": "Which head diseases are tridoshic?",
+"s": [
+"सूर्यावर्त",
+"अनन्तवात, अर्धावभेदक",
+"क्षयज"
+],
+"se": [
+"Suryavarta",
+"Anantavata, ardhavabhedaka",
+"Kshayaja"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। क्षयज वसा, कफ, रक्त क्षय से।",
+"xe": "Statements 1 and 2 are correct. Kshayaja is from depletion.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "शिरोरोग गणना पर कौन-से कथन सही हैं?",
+"e": "Which statements about counts are correct?",
+"s": [
+"नेत्ररोग 76",
+"कर्णरोग 28, घ्राणरोग 31",
+"शिरोरोग 9"
+],
+"se": [
+"Eye 76",
+"Ear 28, nose 31",
+"Head 9"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। शिरोरोग 11।",
+"xe": "Statements 1 and 2 are correct. Head diseases are 11.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "वातज शिरोरोग चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about vataja headache treatment are correct?",
+"s": [
+"रात में मुद्ग, कुलत्थ, माष, उष्ण दूध",
+"वरुणादि दूध से निकाला घृत नस्य में",
+"शीतल परिषेक प्रमुख"
+],
+"se": [
+"At night mung, kulattha, masha with warm milk",
+"Ghee from varunadi milk for nasya",
+"Cold affusion is main"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। शीतल परिषेक पित्त-रक्तज में।",
+"xe": "Statements 1 and 2 are correct. Cold affusion is for pitta-rakta.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पित्त-रक्तज शिरोरोग चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about pitta-rakta headache are correct?",
+"s": [
+"घृत सहित शिरोलेप",
+"दूध, इक्षुरस, मधु से शीतल परिषेक",
+"तीक्ष्ण उष्ण धूम"
+],
+"se": [
+"Head pastes with ghee",
+"Cool affusion with milk, cane juice, honey",
+"Sharp hot smoke"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। तीक्ष्ण उष्ण धूम उचित नहीं।",
+"xe": "Statements 1 and 2 are correct. Hot smoke is unsuitable.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कृमिज शिरोरोग चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about krimija headache are correct?",
+"s": [
+"रक्त नस्य से जन्तु आकर्षित",
+"फिर शिरोविरेचन से निर्हरण",
+"केवल शीतल लेप"
+],
+"se": [
+"Blood nasya draws worms",
+"Then removal by head purgation",
+"Only cool pastes"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कृमिघ्न भोजन-पान भी।",
+"xe": "Statements 1 and 2 are correct. Anthelmintic food too.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "बालग्रहों के नाम पर कौन-से कथन सही हैं?",
+"e": "Which are names of balagrahas?",
+"s": [
+"स्कन्द, स्कन्दापस्मार, शकुनी",
+"रेवती, पूतना, अन्धपूतना",
+"अजगरी, गोनसी"
+],
+"se": [
+"Skanda, skandapasmara, shakuni",
+"Revati, putana, andhaputana",
+"Ajagari, gonasi"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अजगरी, गोनसी दिव्य औषधियाँ हैं।",
+"xe": "Statements 1 and 2 are correct. Ajagari and gonasi are divine herbs.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "बालग्रह आक्रमण के कारणों पर कौन-से कथन सही हैं?",
+"e": "Why do grahas attack children?",
+"s": [
+"धात्री-माता का अपचार",
+"शौच भ्रष्ट, मङ्गलाचार हीन",
+"पूर्ण शुद्धता"
+],
+"se": [
+"Faults of nurse and mother",
+"Lack of hygiene and auspicious conduct",
+"Complete purity"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। ग्रह पूजा हेतु अपवित्र बालकों को हिंसित करते हैं।",
+"xe": "Statements 1 and 2 are correct. They attack the impure for worship.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "स्कन्दापस्मार के लक्षण पर कौन-से कथन सही हैं?",
+"e": "Which are signs of skandapasmara?",
+"s": [
+"संज्ञा रहित होकर फिर संज्ञा युक्त",
+"झाग निकालता है",
+"कौए जैसी गन्ध"
+],
+"se": [
+"Loses then regains consciousness",
+"Froths at the mouth",
+"Crow-like smell"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। कौए जैसी गन्ध पूतना में।",
+"xe": "Statements 1 and 2 are correct. Crow smell is putana.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "शीतपूतना के लक्षण पर कौन-से कथन सही हैं?",
+"e": "Which are signs of shitaputana?",
+"s": [
+"अत्यधिक काँपना",
+"सिकुड़कर सोना, आँत कूजन",
+"मूत्र जैसी गन्ध"
+],
+"se": [
+"Severe shivering",
+"Sleeping curled, gurgling gut",
+"Urine-like smell"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। मूत्र गन्ध मुखमण्डिका में।",
+"xe": "Statements 1 and 2 are correct. Urine smell is mukhamandika.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "स्कन्दग्रह चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about skanda graha treatment are correct?",
+"s": [
+"वातघ्न मूल सिद्ध तैल अभ्यञ्जन",
+"लाल माला, पताका, घण्टा बलि",
+"केवल वमन"
+],
+"se": [
+"Oil from vata roots for massage",
+"Bali with red garlands, flags, bell",
+"Only emesis"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। बलि, स्नान, धूपन आदि कहे गए।",
+"xe": "Statements 1 and 2 are correct. Bali, bathing, fumigation are given.",
+"r": "सु.उ. 28 (स्कन्दग्रहप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "स्कन्द रक्षा मन्त्र पर कौन-से कथन सही हैं?",
+"e": "Which statements about the skanda protection prayer are correct?",
+"s": [
+"भगवान गुह रक्षा करें",
+"वे देवसेनापति हैं",
+"यह वरुण का मन्त्र है"
+],
+"se": [
+"May Lord Guha protect",
+"He is the army chief of gods",
+"It invokes Varuna"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मन्त्र गुह (स्कन्द) का है।",
+"xe": "Statements 1 and 2 are correct. It invokes Guha (Skanda).",
+"r": "सु.उ. 28 (स्कन्दग्रहप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "स्कन्दापस्मार चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about skandapasmara treatment are correct?",
+"s": [
+"सर्वगन्ध में पका तैल",
+"क्षीरी वृक्ष और काकोल्यादि में पका घृत",
+"तीक्ष्ण क्षार पान"
+],
+"se": [
+"Oil cooked with sarvagandha",
+"Ghee with latex trees and kakolyadi",
+"Drinking strong alkali"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। क्षार पान नहीं।",
+"xe": "Statements 1 and 2 are correct. No alkali drink.",
+"r": "सु.उ. 29 (स्कन्दापस्मारप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "रेवती चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about revati treatment are correct?",
+"s": [
+"अश्वगन्धा, शृङ्गी, सारिवा कषाय सेचन",
+"कुलत्थ, शङ्ख चूर्ण प्रदेह",
+"केवल उपवास"
+],
+"se": [
+"Affusion with ashwagandha, shringi, sariva",
+"Plaster of kulattha and conch",
+"Only fasting"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। बालक में उपवास नहीं।",
+"xe": "Statements 1 and 2 are correct. Fasting is not used in infants.",
+"r": "सु.उ. 31 (रेवतीप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पूतना चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about putana treatment are correct?",
+"s": [
+"गन्धनाकुली, बेर मज्जा से धूपन",
+"सर्षप सहित धूपन",
+"केवल शीतल जल स्नान"
+],
+"se": [
+"Fumigation with gandhanakuli, jujube pith",
+"Fumigation with mustard",
+"Only cold baths"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। धूपन मुख्य उपाय बताया गया।",
+"xe": "Statements 1 and 2 are correct. Fumigation is given.",
+"r": "सु.उ. 32 (पूतनाप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "बालग्रह और गन्ध का मिलान करें:",
+"e": "Match the graha with the smell:",
+"A": [
+"स्कन्द",
+"शकुनी",
+"पूतना",
+"मुखमण्डिका"
+],
+"Ae": [
+"Skanda",
+"Shakuni",
+"Putana",
+"Mukhamandika"
+],
+"B": [
+"कौआ गन्ध",
+"मूत्र गन्ध",
+"पक्षी गन्ध",
+"रक्त गन्ध"
+],
+"Be": [
+"Crow",
+"Urine",
+"Bird",
+"Blood"
+],
+"o": [
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+]
+],
+"a": 3,
+"xh": "सु.उ. 27 के अनुसार।",
+"xe": "As in Uttara 27.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "बालग्रह और लक्षण का मिलान करें:",
+"e": "Match the graha with its sign:",
+"A": [
+"अन्धपूतना",
+"शीतपूतना",
+"रेवती",
+"नैगमेष"
+],
+"Ae": [
+"Andhaputana",
+"Shitaputana",
+"Revati",
+"Naigamesha"
+],
+"B": [
+"वसा गन्ध, झाग वमन",
+"अत्यधिक कम्प",
+"अम्ल गन्ध, स्तन द्वेष",
+"हरा मल, कान-नाक मसलना"
+],
+"Be": [
+"Fat smell, frothy vomit",
+"Severe shivering",
+"Sour smell, refuses breast",
+"Green stool, rubs ears-nose"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "सु.उ. 27 के अनुसार।",
+"xe": "As in Uttara 27.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "शिरोरोग और विशेषता का मिलान करें:",
+"e": "Match the head disease with its feature:",
+"A": [
+"सूर्यावर्त",
+"अर्धावभेदक",
+"शङ्खक",
+"कृमिज"
+],
+"Ae": [
+"Suryavarta",
+"Ardhavabhedaka",
+"Shankhaka",
+"Krimija"
+],
+"B": [
+"नासा से रक्त युक्त जल",
+"सूर्य के साथ बढ़े-घटे",
+"आधा सिर, पक्ष/दस दिन पर",
+"दोनों शङ्खों में पीड़ा"
+],
+"Be": [
+"Blood-tinged nasal water",
+"Waxes and wanes with the sun",
+"Half head, every 10–15 days",
+"Pain in temples"
+],
+"o": [
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 0,
+"xh": "सु.उ. 25 के अनुसार।",
+"xe": "As in Uttara 25.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "शिरोरोग और शान्ति कारक का मिलान करें:",
+"e": "Match the headache with what relieves it:",
+"A": [
+"वातज",
+"पित्तज",
+"क्षयज",
+"सूर्यावर्त"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kshayaja",
+"Suryavarta"
+],
+"B": [
+"बन्धन, उष्ण सेंक",
+"स्वेद-वमन-नस्य से बढ़े",
+"शीत, रात्रि",
+"सूर्य ढलने पर शान्त"
+],
+"Be": [
+"Binding, warmth",
+"Worse with sweating, emesis, nasya",
+"Cold, night",
+"Eases at sunset"
+],
+"o": [
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+]
+],
+"a": 3,
+"xh": "सु.उ. 25 के अनुसार।",
+"xe": "As in Uttara 25.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "ग्रह और चिकित्सा का मिलान करें:",
+"e": "Match the graha with its treatment:",
+"A": [
+"स्कन्दग्रह",
+"स्कन्दापस्मार",
+"रेवती",
+"पूतना"
+],
+"Ae": [
+"Skanda",
+"Skandapasmara",
+"Revati",
+"Putana"
+],
+"B": [
+"मुर्गा बलि, वातघ्न पत्र क्वाथ",
+"अश्वगन्धा-सारिवा सेचन",
+"गन्धनाकुली-सर्षप धूपन",
+"वचा-हिङ्गु उत्सादन"
+],
+"Be": [
+"Cock offering, vata-leaf decoction",
+"Ashwagandha-sariva affusion",
+"Gandhanakuli-mustard fumigation",
+"Vacha-hingu rub"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+]
+],
+"a": 1,
+"xh": "सु.उ. 28–32 के अनुसार।",
+"xe": "As in Uttara 28–32.",
+"r": "सु.उ. 28 (स्कन्दग्रहप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कृमिज शिरोरोग में रक्त का नस्य दिया जाता है।",
+"Ae": "Blood is given as nasya in krimija headache.",
+"R": "रक्त गन्ध से मत्त होकर जन्तु बाहर आते हैं।",
+"Re": "Worms come out drawn by the smell of blood.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 26 (शिरोरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "क्षयज शिरोरोग में तीव्र स्वेदन और नस्य हितकर है।",
+"Ae": "Strong sweating and nasya help kshayaja headache.",
+"R": "क्षयज शिरोरोग वसा, कफ, रक्त के क्षय से होता है।",
+"Re": "Kshayaja results from loss of fat, kapha, blood.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: इनसे वह बढ़ता है। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "बालग्रह अपवित्र बालकों को हिंसित करते हैं।",
+"Ae": "Grahas harm impure children.",
+"R": "ग्रह पूजा (बलि) प्राप्त करने हेतु ऐसा करते हैं।",
+"Re": "They do so to obtain worship.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "नैगमेष को पितृग्रह कहा गया है।",
+"Ae": "Naigamesha is called pitrigraha.",
+"R": "स्कन्दग्रह में रक्त गन्ध होती है।",
+"Re": "Skanda graha has a blood smell.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.उ. 27 (नवग्रहाकृतिविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "वातज शिरोरोग शीत से शान्त होता है।",
+"Ae": "Vataja headache is relieved by cold.",
+"R": "वातज शिरोभिताप रात में अधिक होता है।",
+"Re": "Vataja headache is worse at night.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: वातज बन्धन-उष्ण से शान्त। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 25 (शिरोरोगविज्ञानीय)"
+}
+]
+}

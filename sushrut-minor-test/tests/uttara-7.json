@@ -1,0 +1,1654 @@
+{
+"id": "uttara-7",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 7,
+"chapters": [
+49,
+56
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "छर्दि में दोषों को ऊपर उभारने वाली वायु कौन-सी है?",
+"e": "Which vayu, joined with vyana, pushes doshas upward in chhardi?",
+"o": [
+[
+"समान",
+"Samana"
+],
+[
+"प्राण",
+"Prana"
+],
+[
+"अपान",
+"Apana"
+],
+[
+"उदान",
+"Udana"
+]
+],
+"a": 3,
+"xh": "व्यान से मिली उदान वायु दोषों को ऊपर लाती है।",
+"xe": "Udana with vyana.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "थोड़ा-थोड़ा, फेनयुक्त, कषाय स्वाद वाला वमन किस छर्दि में है?",
+"e": "Scanty, frothy, astringent vomit is seen in which chhardi?",
+"o": [
+[
+"वातजा",
+"Vataja"
+],
+[
+"कफजा",
+"Kaphaja"
+],
+[
+"आमजा",
+"Amaja"
+],
+[
+"पित्तजा",
+"Pittaja"
+]
+],
+"a": 0,
+"xh": "वातजा वमि।",
+"xe": "Vataja.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पीला, हरा, रक्त सहित, कटु-तिक्त वमन किस छर्दि में है?",
+"e": "Yellow, green, blood-tinged, bitter vomit is seen in which chhardi?",
+"o": [
+[
+"पित्तजा",
+"Pittaja"
+],
+[
+"कफजा",
+"Kaphaja"
+],
+[
+"वातजा",
+"Vataja"
+],
+[
+"कृमिजा",
+"Krimija"
+]
+],
+"a": 0,
+"xh": "पित्तनिमित्तजा।",
+"xe": "Pittaja.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "दौहृदजा छर्दि को किससे जीतते हैं?",
+"e": "How is dauhridaja (pregnancy-craving) vomiting treated?",
+"o": [
+[
+"चाहे फलों से",
+"With desired fruits"
+],
+[
+"लङ्घन से",
+"Fasting"
+],
+[
+"कृमिघ्न औषध से",
+"Anthelmintics"
+],
+[
+"तीक्ष्ण वमन से",
+"Strong emesis"
+]
+],
+"a": 0,
+"xh": "दौहृदी को चाहे फलों से।",
+"xe": "With the fruits she craves.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "तीनों छर्दियों में मधु सहित कौन-सा हिम पथ्य है?",
+"e": "Which cold infusion with honey is good in all three chhardis?",
+"o": [
+[
+"वासा हिम",
+"Vasa hima"
+],
+[
+"निम्ब हिम",
+"Neem hima"
+],
+[
+"गुडूची हिम",
+"Guduchi hima"
+],
+[
+"त्रिफला हिम",
+"Triphala hima"
+]
+],
+"a": 2,
+"xh": "गुडूची का हिम कषाय मधु सहित।",
+"xe": "Guduchi cold infusion with honey.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार हिक्का कितने प्रकार की है?",
+"e": "How many types of hikka does Sushruta describe?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"3",
+"3"
+],
+[
+"7",
+"7"
+],
+[
+"4",
+"4"
+]
+],
+"a": 0,
+"xh": "अन्नजा, यमला, क्षुद्रा, गम्भीरा, महती: पाँच।",
+"xe": "Five.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "हिक्का किस वायु से होती है?",
+"e": "Hikka is caused by vayu joined with?",
+"o": [
+[
+"रक्त",
+"Rakta"
+],
+[
+"पित्त",
+"Pitta"
+],
+[
+"कफ",
+"Kapha"
+],
+[
+"मेद",
+"Meda"
+]
+],
+"a": 2,
+"xh": "कफ से युक्त वायु पाँच हिक्काएँ करती है।",
+"xe": "Vata with kapha.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "जत्रु मूल से उठने वाली हिक्का कौन-सी है?",
+"e": "Which hikka arises from the root of the clavicle region?",
+"o": [
+[
+"गम्भीरा",
+"Gambhira"
+],
+[
+"क्षुद्रा",
+"Kshudra"
+],
+[
+"महती",
+"Mahati"
+],
+[
+"यमला",
+"Yamala"
+]
+],
+"a": 1,
+"xh": "जत्रु मूल से क्षुद्रिका।",
+"xe": "Kshudra.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "नाभि से प्रवृत्त, गम्भीर नाद वाली हिक्का कौन-सी है?",
+"e": "Which hikka arises from the navel with a deep sound?",
+"o": [
+[
+"अन्नजा",
+"Annaja"
+],
+[
+"यमला",
+"Yamala"
+],
+[
+"क्षुद्रा",
+"Kshudra"
+],
+[
+"गम्भीरा",
+"Gambhira"
+]
+],
+"a": 3,
+"xh": "नाभि से गम्भीरा।",
+"xe": "Gambhira.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार श्वास कितने प्रकार का है?",
+"e": "How many types of shvasa does Sushruta describe?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+]
+],
+"a": 3,
+"xh": "क्षुद्रक, तमक, छिन्न, महान, ऊर्ध्व: पाँच।",
+"xe": "Five.",
+"r": "सु.उ. 51 (श्वासप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कण्टकारी हिङ्गु-मधु सहित चाटने से श्वास कितने दिन में जीता जाता है?",
+"e": "Kantakari with hingu and honey conquers shvasa in how many days?",
+"o": [
+[
+"1",
+"1"
+],
+[
+"15",
+"15"
+],
+[
+"7",
+"7"
+],
+[
+"3",
+"3"
+]
+],
+"a": 3,
+"xh": "तीन दिन में।",
+"xe": "Three days.",
+"r": "सु.उ. 51 (श्वासप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कास कितने प्रकार का है?",
+"e": "How many types of kasa does Sushruta describe?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+]
+],
+"a": 0,
+"xh": "वात, पित्त, कफ, क्षतज, क्षयज: पाँच।",
+"xe": "Five.",
+"r": "सु.उ. 52 (कासप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "बढ़ने पर कास किस रोग में परिवर्तित होता है?",
+"e": "Aggravated kasa turns into which disease?",
+"o": [
+[
+"पाण्डु",
+"Pandu"
+],
+[
+"यक्ष्मा",
+"Yakshma"
+],
+[
+"गुल्म",
+"Gulma"
+],
+[
+"उदावर्त",
+"Udavarta"
+]
+],
+"a": 1,
+"xh": "बढ़ा हुआ (कास) यक्ष्मा विकार करता है।",
+"xe": "Leads to yakshma.",
+"r": "सु.उ. 52 (कासप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार स्वरभेद कितने प्रकार का है?",
+"e": "How many types of svarabheda does Sushruta describe?",
+"o": [
+[
+"3",
+"3"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+]
+],
+"a": 2,
+"xh": "स्वरभेद छः प्रकार।",
+"xe": "Six.",
+"r": "सु.उ. 53 (स्वरभेदप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कौन-सा स्वरभेद असाध्य कहा गया है?",
+"e": "Which svarabheda is incurable?",
+"o": [
+[
+"पित्तज",
+"Pittaja"
+],
+[
+"कफज",
+"Kaphaja"
+],
+[
+"वातज",
+"Vataja"
+],
+[
+"सर्वात्मक",
+"Sarvatmaka"
+]
+],
+"a": 3,
+"xh": "सर्वात्मक, वचन अस्पष्ट — असाध्य।",
+"xe": "Sarvatmaka.",
+"r": "सु.उ. 53 (स्वरभेदप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "दिन में विशेष कष्ट, कफ से रुका कण्ठ किस स्वरभेद में?",
+"e": "Throat blocked by phlegm, worse by day, is which svarabheda?",
+"o": [
+[
+"वातज",
+"Vataja"
+],
+[
+"कफज",
+"Kaphaja"
+],
+[
+"मेदज",
+"Medaja"
+],
+[
+"पित्तज",
+"Pittaja"
+]
+],
+"a": 1,
+"xh": "कफज।",
+"xe": "Kaphaja.",
+"r": "सु.उ. 53 (स्वरभेदप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कृमि जातियाँ कितनी हैं?",
+"e": "How many kinds of krimi does Sushruta describe?",
+"o": [
+[
+"20",
+"20"
+],
+[
+"7",
+"7"
+],
+[
+"21",
+"21"
+],
+[
+"13",
+"13"
+]
+],
+"a": 0,
+"xh": "बीस कृमि जातियाँ।",
+"xe": "Twenty.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पुरीषज कृमि कितने हैं?",
+"e": "How many purishaja krimis are there?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"7",
+"7"
+],
+[
+"13",
+"13"
+],
+[
+"5",
+"5"
+]
+],
+"a": 1,
+"xh": "अजवा, विजवा, किप्य, चिप्य, गण्डूपद, चूरव, द्विमुख: सात।",
+"xe": "Seven.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कितने कृमि दृश्य कहे गए?",
+"e": "How many krimis are visible?",
+"o": [
+[
+"20",
+"20"
+],
+[
+"7",
+"7"
+],
+[
+"13",
+"13"
+],
+[
+"6",
+"6"
+]
+],
+"a": 2,
+"xh": "पहले तेरह कृमि दृश्य; रक्तज अदृश्य।",
+"xe": "Thirteen.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कृमि की उत्पत्ति के तीन स्थान कौन-से हैं?",
+"e": "What are the three sources of krimi?",
+"o": [
+[
+"पुरीष, कफ, रक्त",
+"Faeces, kapha, blood"
+],
+[
+"मूत्र, स्वेद, रक्त",
+"Urine, sweat, blood"
+],
+[
+"मांस, मेद, अस्थि",
+"Flesh, fat, bone"
+],
+[
+"वात, पित्त, कफ",
+"Vata, pitta, kapha"
+]
+],
+"a": 0,
+"xh": "पुरीष, कफ, रक्त।",
+"xe": "Faeces, phlegm, blood.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार उदावर्त कितने प्रकार का है?",
+"e": "How many types of udavarta does Sushruta describe?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"20",
+"20"
+],
+[
+"13",
+"13"
+],
+[
+"8",
+"8"
+]
+],
+"a": 2,
+"xh": "वेग रोध कारणों से तेरह प्रकार।",
+"xe": "Thirteen.",
+"r": "सु.उ. 55 (उदावर्तप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अश्रुज उदावर्त में क्या करना चाहिए?",
+"e": "What is done in ashruja (tear) udavarta?",
+"o": [
+[
+"वमन",
+"Emesis"
+],
+[
+"उपवास",
+"Fasting"
+],
+[
+"रक्तमोक्षण",
+"Bloodletting"
+],
+[
+"अश्रु मोक्ष",
+"Let the tears flow"
+]
+],
+"a": 3,
+"xh": "स्निग्ध-स्विन्न का अश्रु मोक्ष।",
+"xe": "Release of tears.",
+"r": "सु.उ. 55 (उदावर्तप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "जम्भाज उदावर्त की चिकित्सा क्या है?",
+"e": "What is the treatment of jrimbhaja (yawn) udavarta?",
+"o": [
+[
+"क्षार",
+"Alkali"
+],
+[
+"स्नेह-स्वेद",
+"Oleation and sudation"
+],
+[
+"लङ्घन",
+"Fasting"
+],
+[
+"तीक्ष्ण नस्य",
+"Sharp nasya"
+]
+],
+"a": 1,
+"xh": "स्नेह-स्वेदों से उपचार।",
+"xe": "Oleation and sudation.",
+"r": "सु.उ. 55 (उदावर्तप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "जिसमें भोजन न ऊपर न नीचे प्रवृत्त हो, वह रोग कौन-सा है?",
+"e": "When food moves neither up nor down, the disease is?",
+"o": [
+[
+"अतिसार",
+"Atisara"
+],
+[
+"अलसक",
+"Alasaka"
+],
+[
+"विलम्बिका",
+"Vilambika"
+],
+[
+"विसूचिका",
+"Vishuchika"
+]
+],
+"a": 2,
+"xh": "कफ-वात से दूषित भोजन रुका — विलम्बिका।",
+"xe": "Vilambika.",
+"r": "सु.उ. 56 (विसूचिकाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुइयों जैसी चुभन वाला अजीर्ण जन्य रोग कौन-सा है?",
+"e": "Which indigestion disease has needle-like pricking pain?",
+"o": [
+[
+"विलम्बिका",
+"Vilambika"
+],
+[
+"विसूचिका",
+"Vishuchika"
+],
+[
+"आनाह",
+"Anaha"
+],
+[
+"अलसक",
+"Alasaka"
+]
+],
+"a": 1,
+"xh": "वायु सुइयों जैसी चुभाए — विसूचिका।",
+"xe": "Vishuchika.",
+"r": "सु.उ. 56 (विसूचिकाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "छर्दि के पूर्वरूप कौन-से हैं?",
+"e": "Which are prodromes of chhardi?",
+"s": [
+"प्रसेक",
+"हृदय उत्क्लेश, अरुचि",
+"अति भूख"
+],
+"se": [
+"Salivation",
+"Nausea, anorexia",
+"Excess hunger"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अति भूख नहीं।",
+"xe": "Statements 1 and 2 are correct. Not excess hunger.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "आगन्तुज छर्दि के भेद कौन-से हैं?",
+"e": "Which are the forms of agantuja chhardi?",
+"s": [
+"बीभत्सजा, दौहृदजा",
+"आमजा, सात्म्य प्रकोपजा, कृमिजा",
+"रक्तजा"
+],
+"se": [
+"Disgust, pregnancy cravings",
+"Ama, unwholesome habit, worms",
+"Blood"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। रक्तजा नहीं कही गई।",
+"xe": "Statements 1 and 2 are correct. No raktaja.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "छर्दि चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about chhardi treatment are correct?",
+"s": [
+"बीभत्सजा में अति हृद्य वस्तुएँ",
+"आमजा में लङ्घन-वमन",
+"सात्म्य प्रकोपजा में असात्म्य"
+],
+"se": [
+"Pleasant things in bibhatsaja",
+"Fasting-emesis in amaja",
+"Unwholesome things in satmya-prakopaja"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। सात्म्य प्रकोपजा को सात्म्य से।",
+"xe": "Statements 1 and 2 are correct. Satmya-prakopaja with wholesome things.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "हिक्का के नाम पर कौन-से कथन सही हैं?",
+"e": "Which are types of hikka?",
+"s": [
+"अन्नजा, यमला",
+"क्षुद्रा, गम्भीरा, महती",
+"तमका"
+],
+"se": [
+"Annaja, yamala",
+"Kshudra, gambhira, mahati",
+"Tamaka"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। तमक श्वास का भेद।",
+"xe": "Statements 1 and 2 are correct. Tamaka is shvasa.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "हिक्का चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about hikka treatment are correct?",
+"s": [
+"प्राणायाम, त्रासन",
+"मधु से मधुयष्टि अवपीड",
+"सुई चुभाना वर्जित"
+],
+"se": [
+"Breath holding, startling",
+"Madhuyashti avapida with honey",
+"Needle pricking forbidden"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। सुई चुभाना प्रशस्त कहा गया।",
+"xe": "Statements 1 and 2 are correct. Needle pricking is advised.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "श्वास के भेद कौन-से हैं?",
+"e": "Which are types of shvasa?",
+"s": [
+"क्षुद्रक, तमक",
+"छिन्न, महान, ऊर्ध्व",
+"यमल"
+],
+"se": [
+"Kshudraka, tamaka",
+"Chhinna, mahan, urdhva",
+"Yamala"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। यमला हिक्का है।",
+"xe": "Statements 1 and 2 are correct. Yamala is hikka.",
+"r": "सु.उ. 51 (श्वासप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "श्वास चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about shvasa treatment are correct?",
+"s": [
+"लवण-तैल अभ्यङ्ग के बाद स्निग्ध स्वेद",
+"कुछ आचार्य मृदु ऊर्ध्व-अधः शोधन श्रेष्ठ मानते",
+"वासा कषाय में पका सर्पि"
+],
+"se": [
+"Salt-oil massage then oily sweat",
+"Some prefer mild two-way cleansing",
+"Ghee cooked in vasa decoction"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। तीनों कहे गए।",
+"xe": "All three statements are correct. All three are given.",
+"r": "सु.उ. 51 (श्वासप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कास के भेद कौन-से हैं?",
+"e": "Which are types of kasa?",
+"s": [
+"वातज, पित्तज, कफज",
+"क्षतज, क्षयज",
+"आमज"
+],
+"se": [
+"Vataja, pittaja, kaphaja",
+"Kshataja, kshayaja",
+"Amaja"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। आमज कास नहीं।",
+"xe": "Statements 1 and 2 are correct. No amaja kasa.",
+"r": "सु.उ. 52 (कासप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कास के कारणों पर कौन-से कथन सही हैं?",
+"e": "Which are causes of kasa?",
+"s": [
+"धूम आघात, धूल",
+"भोजन का विमार्ग जाना, छींक रोध",
+"शीतल मधुर जल"
+],
+"se": [
+"Smoke, dust",
+"Food going the wrong way, holding sneeze",
+"Cool sweet water"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शीतल मधुर जल कारण नहीं।",
+"xe": "Statements 1 and 2 are correct. Not cool sweet water.",
+"r": "सु.उ. 52 (कासप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "स्वरभेद के कारण कौन-से हैं?",
+"e": "Which are causes of svarabheda?",
+"s": [
+"अति ऊँचा बोलना, अति गायन",
+"विष, अध्ययन, शीत",
+"मौन व्रत"
+],
+"se": [
+"Shouting, excess singing",
+"Poison, study, cold",
+"Silence vow"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। मौन कारण नहीं।",
+"xe": "Statements 1 and 2 are correct. Silence is not a cause.",
+"r": "सु.उ. 53 (स्वरभेदप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "स्वरभेद चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about svarabheda treatment are correct?",
+"s": [
+"वमन, विरेचन, बस्ति",
+"नस्य, धूम, कवल",
+"केवल उपवास"
+],
+"se": [
+"Emesis, purgation, basti",
+"Nasya, smoke, gargles",
+"Only fasting"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। विविध उपाय कहे गए।",
+"xe": "Statements 1 and 2 are correct. Many measures are given.",
+"r": "सु.उ. 53 (स्वरभेदप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कृमि के कारण कौन-से हैं?",
+"e": "Which are causes of krimi?",
+"s": [
+"अजीर्ण, अध्यशन, विरुद्ध भोजन",
+"व्यायाम न करना, दिवास्वप्न",
+"नियमित व्यायाम"
+],
+"se": [
+"Indigestion, overeating, incompatible food",
+"No exercise, day sleep",
+"Regular exercise"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। व्यायाम न करना कारण है।",
+"xe": "Statements 1 and 2 are correct. Lack of exercise is a cause.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कृमि चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about krimi treatment are correct?",
+"s": [
+"सुरसादि सर्पि से वमन",
+"तीक्ष्ण विरेचन और आस्थापन",
+"विडङ्ग तैल युक्त निरूह"
+],
+"se": [
+"Emesis with surasadi ghee",
+"Sharp purgation and asthapana",
+"Niruha with vidanga oil"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। तीनों कहे गए।",
+"xe": "All three statements are correct. All three are given.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "उदावर्त पर कौन-से कथन सही हैं?",
+"e": "Which statements about udavarta are correct?",
+"s": [
+"उठे हुए वेग नहीं रोकने चाहिए",
+"सब उदावर्तों में वात क्रियाएँ",
+"केवल पित्तघ्न चिकित्सा"
+],
+"se": [
+"Natural urges must not be held",
+"Vata measures in all udavartas",
+"Only pitta treatment"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वायु को मार्ग में लाना मुख्य।",
+"xe": "Statements 1 and 2 are correct. Bringing vata to its path is key.",
+"r": "सु.उ. 55 (उदावर्तप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अजीर्ण के भेद कौन-से हैं?",
+"e": "Which are types of ajirna?",
+"s": [
+"आम",
+"विष्टब्ध, विदग्ध",
+"रसशेष"
+],
+"se": [
+"Ama",
+"Vishtabdha, vidagdha",
+"Rasashesha"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। सुश्रुत ने यहाँ आम, विष्टब्ध, विदग्ध कहे।",
+"xe": "Statements 1 and 2 are correct. Sushruta lists ama, vishtabdha, vidagdha here.",
+"r": "सु.उ. 56 (विसूचिकाप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "हिक्का और विशेषता का मिलान करें:",
+"e": "Match the hikka with its feature:",
+"A": [
+"क्षुद्रा",
+"गम्भीरा",
+"अन्नजा",
+"यमला"
+],
+"Ae": [
+"Kshudra",
+"Gambhira",
+"Annaja",
+"Yamala"
+],
+"B": [
+"नाभि से, गम्भीर नाद",
+"जत्रु मूल से",
+"दो-दो वेग साथ",
+"अन्न-पान से"
+],
+"Be": [
+"From navel, deep sound",
+"From clavicle root",
+"Paired bouts",
+"From food-drink"
+],
+"o": [
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 1,
+"xh": "सु.उ. 50 के अनुसार।",
+"xe": "As in Uttara 50.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "रोग और भेद संख्या का मिलान करें:",
+"e": "Match the disease with its number of types:",
+"A": [
+"हिक्का",
+"स्वरभेद",
+"उदावर्त",
+"कृमि"
+],
+"Ae": [
+"Hikka",
+"Svarabheda",
+"Udavarta",
+"Krimi"
+],
+"B": [
+"13",
+"5",
+"6",
+"20"
+],
+"Be": [
+"13",
+"5",
+"6",
+"20"
+],
+"o": [
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+]
+],
+"a": 2,
+"xh": "सु.उ. 50–55 के अनुसार।",
+"xe": "As in Uttara 50–55.",
+"r": "सु.उ. 50 (हिक्काप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "छर्दि और चिकित्सा का मिलान करें:",
+"e": "Match the chhardi with its treatment:",
+"A": [
+"बीभत्सजा",
+"दौहृदजा",
+"आमजा",
+"सात्म्य प्रकोपजा"
+],
+"Ae": [
+"Bibhatsaja",
+"Dauhridaja",
+"Amaja",
+"Satmya-prakopaja"
+],
+"B": [
+"सात्म्य",
+"अति हृद्य वस्तुएँ",
+"लङ्घन-वमन",
+"चाहे फल"
+],
+"Be": [
+"Wholesome things",
+"Pleasant things",
+"Fasting-emesis",
+"Desired fruits"
+],
+"o": [
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+]
+],
+"a": 2,
+"xh": "सु.उ. 49 के अनुसार।",
+"xe": "As in Uttara 49.",
+"r": "सु.उ. 49 (छर्दिप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "उदावर्त और चिकित्सा का मिलान करें:",
+"e": "Match the udavarta with its treatment:",
+"A": [
+"जम्भाज",
+"अश्रुज",
+"सामान्य",
+"मूत्रज"
+],
+"Ae": [
+"Jrimbhaja",
+"Ashruja",
+"General",
+"Mutraja"
+],
+"B": [
+"स्नेह-स्वेद",
+"वात क्रियाएँ",
+"बस्ति शुद्धिकर दूध",
+"अश्रु मोक्ष"
+],
+"Be": [
+"Oleation-sudation",
+"Vata measures",
+"Bladder-cleansing milk",
+"Shed tears"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 3,
+"xh": "सु.उ. 55 के अनुसार।",
+"xe": "As in Uttara 55.",
+"r": "सु.उ. 55 (उदावर्तप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "अजीर्ण जन्य रोग और लक्षण का मिलान करें:",
+"e": "Match the indigestion disorder with its sign:",
+"A": [
+"विसूचिका",
+"अलसक",
+"विलम्बिका",
+"आम अजीर्ण"
+],
+"Ae": [
+"Vishuchika",
+"Alasaka",
+"Vilambika",
+"Ama ajirna"
+],
+"B": [
+"लङ्घन-पाचन",
+"कुक्षि में वात-मल रुके",
+"भोजन न ऊपर न नीचे",
+"सुइयों जैसी चुभन"
+],
+"Be": [
+"Fasting-digestives",
+"Gas-stool held in belly",
+"Food moves neither way",
+"Needle-like pricking"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+]
+],
+"a": 3,
+"xh": "सु.उ. 56 के अनुसार।",
+"xe": "As in Uttara 56.",
+"r": "सु.उ. 56 (विसूचिकाप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "रक्तज कृमि दिखाई नहीं देते।",
+"Ae": "Blood-born krimis are not visible.",
+"R": "बीस कृमियों में से केवल तेरह दृश्य कहे गए।",
+"Re": "Only thirteen of the twenty krimis are visible.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 54 (कृमिरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "उठे हुए वात, मल, मूत्र आदि के वेग नहीं रोकने चाहिए।",
+"Ae": "Natural urges should not be held back.",
+"R": "वेग रोध से उदावर्त होता है।",
+"Re": "Holding urges causes udavarta.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 55 (उदावर्तप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "विलम्बिका अति दुश्चिकित्स्य है।",
+"Ae": "Vilambika is very hard to treat.",
+"R": "विलम्बिका पित्त से होती है।",
+"Re": "Vilambika is caused by pitta.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही; R गलत (कफ-वात से)।",
+"xe": "A true, R false (kapha-vata).",
+"r": "सु.उ. 56 (विसूचिकाप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कास पाँच प्रकार का है।",
+"Ae": "Kasa is of five types.",
+"R": "हिक्का भी पाँच प्रकार की है।",
+"Re": "Hikka is also of five types.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही पर R, A की व्याख्या नहीं।",
+"xe": "Both true, R does not explain A.",
+"r": "सु.उ. 52 (कासप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सर्वात्मक स्वरभेद साध्य है।",
+"Ae": "Sarvatmaka svarabheda is curable.",
+"R": "स्वरभेद छः प्रकार का है।",
+"Re": "Svarabheda is of six types.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत (असाध्य), R सही।",
+"xe": "A false, R true.",
+"r": "सु.उ. 53 (स्वरभेदप्रतिषेध)"
+}
+]
+}

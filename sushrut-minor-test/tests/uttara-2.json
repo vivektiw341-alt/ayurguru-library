@@ -1,0 +1,1654 @@
+{
+"id": "uttara-2",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 2,
+"chapters": [
+9,
+16
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "वाताभिष्यन्द में तर्पण हेतु स्नेह किसे छोड़कर बनाया जाता है?",
+"e": "For tarpana in vatabhishyanda, which fat is excluded?",
+"o": [
+[
+"वसा",
+"Vasa"
+],
+[
+"मज्जा",
+"Marrow"
+],
+[
+"घृत",
+"Ghee"
+],
+[
+"तैल",
+"Oil"
+]
+],
+"a": 3,
+"xh": "तैल छोड़कर वातघ्नों से सिद्ध स्नेह तर्पण में हित।",
+"xe": "Fats other than oil, prepared with vata drugs.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "वाताभिष्यन्द के शूल में उत्तम आश्च्योतन क्या है?",
+"e": "What is the best eye-drop for pain in vatabhishyanda?",
+"o": [
+[
+"जल सहित बकरी का दूध",
+"Goat milk with water"
+],
+[
+"गोमूत्र",
+"Cow urine"
+],
+[
+"तक्र",
+"Buttermilk"
+],
+[
+"मधु",
+"Honey"
+]
+],
+"a": 0,
+"xh": "जल सहित बकरी का दूध शूल में उत्तम आश्च्योतन।",
+"xe": "Goat milk with water.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "शुष्काक्षिपाक में क्या प्रशस्त है?",
+"e": "What is recommended in shushkakshipaka (dry eye)?",
+"o": [
+[
+"सर्पि पान और नेत्र तर्पण",
+"Drinking ghee and tarpana"
+],
+[
+"रक्तमोक्षण",
+"Bloodletting"
+],
+[
+"क्षार कर्म",
+"Alkali"
+],
+[
+"लेखन",
+"Scraping"
+]
+],
+"a": 0,
+"xh": "शुष्काक्षिपाक में सर्पि पान और नेत्र तर्पण प्रशस्त।",
+"xe": "Ghee and tarpana.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पित्ताभिष्यन्द में किस अन्तराल पर क्षीरसर्पि का नस्य दिया जाता है?",
+"e": "At what interval is milk-ghee nasya given in pittabhishyanda?",
+"o": [
+[
+"तीन-तीन दिन",
+"Every three days"
+],
+[
+"प्रतिदिन",
+"Daily"
+],
+[
+"पक्ष में",
+"Fortnightly"
+],
+[
+"सप्ताह में",
+"Weekly"
+]
+],
+"a": 0,
+"xh": "तीन-तीन दिन पर क्षीरसर्पि का नस्य।",
+"xe": "Every three days.",
+"r": "सु.उ. 10 (पित्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पित्ताभिष्यन्द और पैत्तिक अधिमन्थ में मुख्य शोधन क्या है?",
+"e": "What are the main measures in pittabhishyanda and paittika adhimantha?",
+"o": [
+[
+"स्वेदन",
+"Sudation"
+],
+[
+"वमन",
+"Emesis"
+],
+[
+"रक्तस्राव और विरेचन",
+"Bloodletting and purgation"
+],
+[
+"धूम",
+"Smoking"
+]
+],
+"a": 2,
+"xh": "रक्तस्राव और स्रंसन (विरेचन)।",
+"xe": "Bloodletting and purgation.",
+"r": "सु.उ. 10 (पित्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "शुक्तिका को शीघ्र नष्ट करने वाला अञ्जन किनसे बनता है?",
+"e": "Which collyrium quickly cures shuktika?",
+"o": [
+[
+"रत्न-धातु चूर्ण (वैदूर्य, स्फटिक, मोती आदि)",
+"Gem powders (beryl, crystal, pearl etc.)"
+],
+[
+"त्रिकटु",
+"Trikatu"
+],
+[
+"हरताल",
+"Orpiment"
+],
+[
+"क्षार",
+"Alkali"
+]
+],
+"a": 0,
+"xh": "वैदूर्य, स्फटिक, प्रवाल, मोती, शङ्ख, रजत, स्वर्ण चूर्ण शर्करा-मधु सहित।",
+"xe": "Gem and metal powders with sugar and honey.",
+"r": "सु.उ. 10 (पित्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कफज अभिष्यन्द और अधिमन्थ को मुख्यतः किससे जीता जाता है?",
+"e": "Kaphaja abhishyanda and adhimantha are mainly overcome by?",
+"o": [
+[
+"स्नेहपान",
+"Oleation"
+],
+[
+"तर्पण",
+"Tarpana"
+],
+[
+"सिरामोक्षण",
+"Venesection"
+],
+[
+"दूध आश्च्योतन",
+"Milk drops"
+]
+],
+"a": 2,
+"xh": "बढ़े कफज अभिष्यन्द और अधिमन्थ को सिरामोक्षण से जीतें।",
+"xe": "By venesection.",
+"r": "सु.उ. 11 (श्लेष्माभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कफाभिष्यन्द में अपतर्पण के बाद प्रातः क्या दिया जाता है?",
+"e": "After depletion in kaphabhishyanda, what is given in the morning?",
+"o": [
+[
+"मधुर घृत",
+"Sweet ghee"
+],
+[
+"तिक्त घृत",
+"Bitter ghee"
+],
+[
+"दूध",
+"Milk"
+],
+[
+"तैल",
+"Oil"
+]
+],
+"a": 1,
+"xh": "तीन-तीन दिन पर अपतर्पण के बाद प्रातः तिक्त घृत।",
+"xe": "Bitter ghee in the morning.",
+"r": "सु.उ. 11 (श्लेष्माभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "बलासग्रथित का अञ्जन किसमें रखा जाता है?",
+"e": "In what is the collyrium for balasagrathita stored?",
+"o": [
+[
+"मिट्टी पात्र",
+"Clay pot"
+],
+[
+"ताम्र पात्र",
+"Copper pot"
+],
+[
+"गो शृङ्ग",
+"A cow horn"
+],
+[
+"लोहे की नाड़ी",
+"An iron tube"
+]
+],
+"a": 3,
+"xh": "क्षार विधि से बना अञ्जन लोहे की नाड़ी में रखें।",
+"xe": "Stored in an iron tube.",
+"r": "सु.उ. 11 (श्लेष्माभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "रक्ताभिष्यन्द में पीड़ा रोकने के लिए क्या पिया जाता है?",
+"e": "What is drunk to stop pain in raktabhishyanda?",
+"o": [
+[
+"मद्य",
+"Wine"
+],
+[
+"गोमूत्र",
+"Cow urine"
+],
+[
+"क्षार",
+"Alkali"
+],
+[
+"घृत की बड़ी मात्रा",
+"A large dose of ghee"
+]
+],
+"a": 3,
+"xh": "पी गई घृत की बड़ी मात्रा पीड़ा रोकती है।",
+"xe": "A large dose of ghee stops pain.",
+"r": "सु.उ. 12 (रक्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कसेरु और मधुक चूर्ण वस्त्र में बाँधकर किसमें रखा आश्च्योतन बनता है?",
+"e": "Kaseru-madhuka powder tied in cloth is steeped in what for eye drops?",
+"o": [
+[
+"तक्र",
+"Buttermilk"
+],
+[
+"मधु",
+"Honey"
+],
+[
+"दूध",
+"Milk"
+],
+[
+"आकाश जल (वर्षा जल)",
+"Rainwater"
+]
+],
+"a": 3,
+"xh": "आकाश जल में रखा यह हितकर आश्च्योतन।",
+"xe": "Steeped in rainwater.",
+"r": "सु.उ. 12 (रक्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सिराहर्ष में किसका अञ्जन किया जाता है?",
+"e": "Which collyrium is used in siraharsha?",
+"o": [
+[
+"मधु युक्त फाणित",
+"Phanita with honey"
+],
+[
+"सैन्धव",
+"Rock salt"
+],
+[
+"मनःशिला",
+"Realgar"
+],
+[
+"तुत्थ",
+"Blue vitriol"
+]
+],
+"a": 0,
+"xh": "सिराहर्ष में मधु युक्त फाणित का अञ्जन।",
+"xe": "Phanita with honey.",
+"r": "सु.उ. 12 (रक्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "लेखन के समय वर्त्म उलटकर किसके बीच पकड़ा जाता है?",
+"e": "While scraping, the everted lid is held between what?",
+"o": [
+[
+"सन्दंश",
+"Forceps"
+],
+[
+"दो प्लोत (वस्त्र)",
+"Two pieces of cloth"
+],
+[
+"दो शलाका",
+"Two rods"
+],
+[
+"अङ्गुलियाँ मात्र",
+"Fingers alone"
+]
+],
+"a": 1,
+"xh": "उलटे वर्त्म को दो प्लोत के बीच पकड़ें ताकि न हिले।",
+"xe": "Held between two cloths.",
+"r": "सु.उ. 13 (लेख्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सम्यक् लिखित वर्त्म कैसा दिखता है?",
+"e": "How does a properly scraped lid look?",
+"o": [
+[
+"खुरदरा",
+"Rough"
+],
+[
+"लाल, सूजा",
+"Red, swollen"
+],
+[
+"सम, नख जैसा",
+"Even, like a nail"
+],
+[
+"रक्त बहता",
+"Bleeding"
+]
+],
+"a": 2,
+"xh": "सम, नख जैसा वर्त्म सम्यक् लिखित।",
+"xe": "Even like a nail.",
+"r": "सु.उ. 13 (लेख्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कुम्भीकिनी, शर्करा और उत्सङ्गिनी में लेखन से पहले क्या किया जाता है?",
+"e": "Before scraping kumbhika, sharkara and utsangini, what is done?",
+"o": [
+[
+"अग्नि",
+"Cautery"
+],
+[
+"जलौका",
+"Leeches"
+],
+[
+"क्षार लगाना",
+"Applying alkali"
+],
+[
+"शस्त्र से काटना",
+"Cutting with a knife"
+]
+],
+"a": 3,
+"xh": "इन्हें शस्त्र से काटकर फिर लेखन।",
+"xe": "They are cut first, then scraped.",
+"r": "सु.उ. 13 (लेख्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "बिसग्रन्थि भेदन के बाद किससे अवचूर्णन किया जाता है?",
+"e": "After incising bisagranthi, it is dusted with?",
+"o": [
+[
+"हरिद्रा",
+"Turmeric"
+],
+[
+"सैन्धव",
+"Rock salt"
+],
+[
+"शङ्ख",
+"Conch"
+],
+[
+"त्रिफला",
+"Triphala"
+]
+],
+"a": 1,
+"xh": "भेदकर सैन्धव से अवचूर्णित करें।",
+"xe": "Dusted with rock salt.",
+"r": "सु.उ. 14 (भेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "बड़े लगण में शस्त्र के अतिरिक्त क्या प्रयोग किया जा सकता है?",
+"e": "For a large lagana, what besides the knife may be used?",
+"o": [
+[
+"क्षार और अग्नि",
+"Alkali and cautery"
+],
+[
+"तर्पण",
+"Tarpana"
+],
+[
+"पुटपाक",
+"Putapaka"
+],
+[
+"जलौका",
+"Leech"
+]
+],
+"a": 0,
+"xh": "बड़े लगण में क्षार और अग्नि भी।",
+"xe": "Alkali and cautery.",
+"r": "सु.उ. 14 (भेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अर्म छेदन से पहले नेत्र को किससे संरोषित किया जाता है?",
+"e": "Before excising arma, the eye is irritated with?",
+"o": [
+[
+"मधु",
+"Honey"
+],
+[
+"लवण चूर्ण",
+"Salt powders"
+],
+[
+"दूध",
+"Milk"
+],
+[
+"घृत",
+"Ghee"
+]
+],
+"a": 1,
+"xh": "नेत्र को लवण चूर्णों से संरोषित करें।",
+"xe": "With salt powders.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अर्म छेदन में कितना भाग मांस छोड़ने पर नेत्र को हानि नहीं होती?",
+"e": "How much of the arma left behind causes no harm?",
+"o": [
+[
+"तिहाई",
+"A third"
+],
+[
+"आधा",
+"Half"
+],
+[
+"चौथाई",
+"A quarter"
+],
+[
+"कुछ नहीं",
+"None"
+]
+],
+"a": 2,
+"xh": "चौथाई भाग मांस रहने पर हानि नहीं।",
+"xe": "A quarter left does no harm.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अर्म छेदन में कनीनक नष्ट होने से क्या होता है?",
+"e": "What happens if the kaninaka is destroyed in arma excision?",
+"o": [
+[
+"रक्तस्राव या नाडी",
+"Bleeding or a fistula"
+],
+[
+"तिमिर",
+"Timira"
+],
+[
+"पक्ष्मकोप",
+"Trichiasis"
+],
+[
+"कुछ नहीं",
+"Nothing"
+]
+],
+"a": 0,
+"xh": "कनीनक नष्ट होने से रक्त या नाडी उत्पन्न होती है।",
+"xe": "Bleeding or fistula follows.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अर्म छेदन के बाद बन्धन कितने दिन बाद खोला जाता है?",
+"e": "After arma excision, the bandage is opened after how many days?",
+"o": [
+[
+"7 दिन",
+"7 days"
+],
+[
+"5 दिन",
+"5 days"
+],
+[
+"3 दिन",
+"3 days"
+],
+[
+"1 दिन",
+"1 day"
+]
+],
+"a": 2,
+"xh": "तीन दिन बाद खोलकर स्वेद देकर शोधन।",
+"xe": "After three days.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अर्म छेदन में अर्म को किससे छीला जाता है?",
+"e": "With what is the arma shaved off?",
+"o": [
+[
+"व्रीहिमुख",
+"Vrihimukha"
+],
+[
+"अङ्गुलीशस्त्र",
+"Finger knife"
+],
+[
+"कुठारिका",
+"Kutharika"
+],
+[
+"तीक्ष्ण मण्डलाग्र",
+"Sharp mandalagra"
+]
+],
+"a": 3,
+"xh": "तीक्ष्ण मण्डलाग्र से छीलकर शोधित करें।",
+"xe": "With a sharp mandalagra.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पक्ष्मकोप किस प्रकार का रोग कहा गया है?",
+"e": "Pakshmakopa is classed as what?",
+"o": [
+[
+"असाध्य",
+"Incurable"
+],
+[
+"याप्य",
+"Manageable (yapya)"
+],
+[
+"स्वयं शान्त",
+"Self-limiting"
+],
+[
+"सुखसाध्य",
+"Easily curable"
+]
+],
+"a": 1,
+"xh": "पक्ष्मकोप पहले याप्य कहा गया।",
+"xe": "It is yapya.",
+"r": "सु.उ. 16 (पक्ष्मकोपप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पक्ष्मकोप में वर्त्म के ऊपर की त्वचा किस आकृति में काटी जाती है?",
+"e": "In pakshmakopa, the skin above the lid is cut in what shape?",
+"o": [
+[
+"त्रिकोण",
+"Triangle"
+],
+[
+"वृत्त",
+"Circle"
+],
+[
+"यव आकृति",
+"Barley-grain shape"
+],
+[
+"अर्धचन्द्र",
+"Half-moon"
+]
+],
+"a": 2,
+"xh": "यव आकृति में, यव प्रमाण काटकर।",
+"xe": "A barley-grain shaped cut.",
+"r": "सु.उ. 16 (पक्ष्मकोपप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पक्ष्मकोप में काटने के बाद सीवन किससे किया जाता है?",
+"e": "After the cut in pakshmakopa, suturing is done with?",
+"o": [
+[
+"स्नायु",
+"Sinew"
+],
+[
+"बाल",
+"Hair"
+],
+[
+"अश्वबाल",
+"Horsehair only"
+],
+[
+"सूत्र",
+"Thread"
+]
+],
+"a": 1,
+"xh": "यव प्रमाण काटकर बाल से सिलें।",
+"xe": "Stitched with hair.",
+"r": "सु.उ. 16 (पक्ष्मकोपप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "वाताभिष्यन्द चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about vatabhishyanda treatment are correct?",
+"s": [
+"बस्ति, तर्पण, पुटपाक, धूम",
+"बकरी के दूध से अञ्जन",
+"केवल लेखन"
+],
+"se": [
+"Basti, tarpana, putapaka, smoke",
+"Collyrium with goat milk",
+"Only scraping"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। लेखन वातज में प्रमुख नहीं।",
+"xe": "Statements 1 and 2 are correct. Scraping is not the mainstay.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "शुष्काक्षिपाक के अञ्जन पर कौन-से कथन सही हैं?",
+"e": "Which collyria are used in dry eye?",
+"s": [
+"सर्पि युक्त, स्तन्य में घिसी शुण्ठी",
+"आनूप-जलज वसा, सैन्धव सहित",
+"तीक्ष्ण क्षार"
+],
+"se": [
+"Ginger rubbed in breast milk with ghee",
+"Marsh-animal fat with salt",
+"Strong alkali"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। शुष्काक्षिपाक में स्निग्ध अञ्जन; क्षार नहीं।",
+"xe": "Statements 1 and 2 are correct. Unctuous, not alkaline.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पित्ताभिष्यन्द में अञ्जन पर कौन-से कथन सही हैं?",
+"e": "Which are collyria in pittabhishyanda?",
+"s": [
+"पलाश या शल्लकी स्राव शर्करा-मधु सहित",
+"स्त्री दूध में घिसा स्वर्ण",
+"तुत्थ और सैन्धव"
+],
+"se": [
+"Palasha/shallaki exudate with sugar-honey",
+"Gold rubbed in breast milk",
+"Blue vitriol and salt"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। पित्त में शीतल-मधुर अञ्जन; तुत्थ-सैन्धव कफ में।",
+"xe": "Statements 1 and 2 are correct. Cool sweet collyria for pitta.",
+"r": "सु.उ. 10 (पित्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कफाभिष्यन्द चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about kaphabhishyanda are correct?",
+"s": [
+"रूक्ष आश्च्योतन और रूक्ष पुटपाक",
+"स्वेद, अवपीड, धूम, कवलग्रह",
+"स्निग्ध तर्पण बार-बार"
+],
+"se": [
+"Dry eye drops and dry putapaka",
+"Sweating, avapida, smoke, gargles",
+"Repeated unctuous tarpana"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कफ में स्निग्ध तर्पण उचित नहीं।",
+"xe": "Statements 1 and 2 are correct. Unctuous tarpana is not suitable.",
+"r": "सु.उ. 11 (श्लेष्माभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "रक्ताभिष्यन्द चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about raktabhishyanda are correct?",
+"s": [
+"पित्ताभिष्यन्द शमन विधि भी उपयुक्त",
+"प्रदेह, परिषेचन, नस्य",
+"तीक्ष्ण उष्ण स्वेद श्रेष्ठ"
+],
+"se": [
+"Pitta measures also apply",
+"Plasters, affusion, nasya",
+"Strong hot sweating is best"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। रक्त में तीक्ष्ण उष्ण स्वेद नहीं।",
+"xe": "Statements 1 and 2 are correct. Hot sweating is avoided.",
+"r": "सु.उ. 12 (रक्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "सिरोत्पात की औषध पर कौन-से कथन सही हैं?",
+"e": "Which are remedies for sirotpata?",
+"s": [
+"अञ्जन, घृत, मधु",
+"स्तन्य में घिसा सैन्धव-कासीस",
+"क्षार कर्म"
+],
+"se": [
+"Collyrium, ghee, honey",
+"Rock salt and kasisa in breast milk",
+"Alkali cautery"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। क्षार सिरोत्पात में नहीं बताया।",
+"xe": "Statements 1 and 2 are correct. Alkali is not given.",
+"r": "सु.उ. 12 (रक्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "लेखन विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about the scraping procedure are correct?",
+"s": [
+"रोगी उत्तान, दृढ़ पकड़ा हुआ",
+"सुखोष्ण जल में गर्म वस्त्र से स्वेदन",
+"रोगी खड़ा रहता है"
+],
+"se": [
+"Patient supine, held firmly",
+"Warm cloth fomentation",
+"Patient stands"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रोगी उत्तान लिटाया जाता है।",
+"xe": "Statements 1 and 2 are correct. The patient lies supine.",
+"r": "सु.उ. 13 (लेख्यरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "भेद्य नेत्ररोगों पर कौन-से कथन सही हैं?",
+"e": "Which are eye diseases treated by incision?",
+"s": [
+"श्लेष्मोपनाह, लगण",
+"बिसवर्त्म, कृमिग्रन्थि, अञ्जननामिका",
+"अर्म, अर्बुद"
+],
+"se": [
+"Shleshmopanaha, lagana",
+"Bisavartma, krimigranthi, anjananamika",
+"Arma, arbuda"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। अर्म, अर्बुद छेद्य हैं।",
+"xe": "Statements 1 and 2 are correct. Arma and arbuda are excised.",
+"r": "सु.उ. 14 (भेद्यरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अर्म छेदन विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about arma excision are correct?",
+"s": [
+"बडिश, मुचुण्डी या सूई-धागे से पकड़ें",
+"कनीनक को अधिक न काटें",
+"हीन छेदन से कोई पुनरावृत्ति नहीं"
+],
+"se": [
+"Hold with hook, forceps or needle-thread",
+"Do not cut much at the kaninaka",
+"Incomplete excision never recurs"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। हीन छेदन से शीघ्र फिर वृद्धि होती है।",
+"xe": "Statements 1 and 2 are correct. Incomplete excision recurs quickly.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अर्म छेदन के बाद पर कौन-से कथन सही हैं?",
+"e": "Which statements about care after arma excision are correct?",
+"s": [
+"यवक्षार, त्रिकटु, लवण से प्रतिसारण",
+"स्वेदित कर बन्धन",
+"बन्धन कभी न करें"
+],
+"se": [
+"Rub with yavakshara, trikatu, salt",
+"Foment and bandage",
+"Never bandage"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। स्वेदित कर बन्धन किया जाता है।",
+"xe": "Statements 1 and 2 are correct. Bandaging is done.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "किस अर्म की चिकित्सा शुक्र की तरह करते हैं?",
+"e": "Which arma is treated like shukra (medically)?",
+"s": [
+"अल्प, दही जैसा",
+"नील, रक्त, धूसर, पतला",
+"चर्म जैसा मोटा, कृष्णमण्डल तक"
+],
+"se": [
+"Small, curd-like",
+"Blue, red, grey, thin",
+"Thick like leather, reaching cornea"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मोटा, कृष्णमण्डल तक गया अर्म छेद्य ही है।",
+"xe": "Statements 1 and 2 are correct. Thick arma reaching the cornea must be excised.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पर्वणी छेदन पर कौन-से कथन सही हैं?",
+"e": "Which statements about excising parvani are correct?",
+"s": [
+"ऊपरी तीसरे भाग में बडिश से लटकाएँ",
+"आधा काटें",
+"पूरा काट दें"
+],
+"se": [
+"Lift with a hook at the upper third",
+"Cut half",
+"Cut it all"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। पूरा काटने से अश्रुनाडी हो जाती है।",
+"xe": "Statements 1 and 2 are correct. Cutting fully causes a tear fistula.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पक्ष्मकोप चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about pakshmakopa treatment are correct?",
+"s": [
+"ललाट पर पट्टी बाँधें",
+"शस्त्र मार्ग स्थिर होने पर बाल (सूत्र) छोड़ें",
+"सीवन नहीं किया जाता"
+],
+"se": [
+"Tie a band on the forehead",
+"Release hair stitch once healed",
+"No suturing is done"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। बाल से सीवन किया जाता है।",
+"xe": "Statements 1 and 2 are correct. Suturing with hair is done.",
+"r": "सु.उ. 16 (पक्ष्मकोपप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पक्ष्मकोप शान्त न होने पर कौन-से उपाय हैं?",
+"e": "If pakshmakopa persists, what is done?",
+"s": [
+"वर्त्म उलटकर अग्नि या क्षार",
+"तीन बडिश से उपपक्ष्म माला पकड़कर काटें",
+"केवल अञ्जन"
+],
+"se": [
+"Evert lid, use cautery or alkali",
+"Hold extra lashes with three hooks and cut",
+"Only collyrium"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। शल्य उपाय बताए गए हैं।",
+"xe": "Statements 1 and 2 are correct. Surgical measures are given.",
+"r": "सु.उ. 16 (पक्ष्मकोपप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "नेत्ररोग में प्रयुक्त कर्मों पर कौन-से कथन सही हैं?",
+"e": "Which are ocular procedures in these chapters?",
+"s": [
+"तर्पण, पुटपाक",
+"आश्च्योतन, अञ्जन",
+"उत्तरबस्ति"
+],
+"se": [
+"Tarpana, putapaka",
+"Eye drops, collyrium",
+"Uttarabasti"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। उत्तरबस्ति नेत्र कर्म नहीं।",
+"xe": "Statements 1 and 2 are correct. Uttarabasti is not an eye procedure.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "अभिष्यन्द और मुख्य शोधन का मिलान करें:",
+"e": "Match the abhishyanda with its main measure:",
+"A": [
+"वातज",
+"पित्तज",
+"कफज",
+"रक्तज"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kaphaja",
+"Raktaja"
+],
+"B": [
+"सिरामोक्षण, रूक्ष क्रिया",
+"स्नेह-विरेचन, बस्ति, तर्पण",
+"घृत की बड़ी मात्रा",
+"रक्तस्राव, स्रंसन"
+],
+"Be": [
+"Venesection, drying measures",
+"Oily purge, basti, tarpana",
+"Large dose of ghee",
+"Bloodletting, purgation"
+],
+"o": [
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 1,
+"xh": "सु.उ. 9–12 के अनुसार।",
+"xe": "As in Uttara 9–12.",
+"r": "सु.उ. 9 (वाताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "नेत्ररोग और अञ्जन/उपाय का मिलान करें:",
+"e": "Match the eye disease with its collyrium or measure:",
+"A": [
+"शुक्तिका",
+"बलासग्रथित",
+"सिराहर्ष",
+"बिसग्रन्थि"
+],
+"Ae": [
+"Shuktika",
+"Balasagrathita",
+"Siraharsha",
+"Bisagranthi"
+],
+"B": [
+"मधु युक्त फाणित",
+"लोह नाड़ी में क्षार अञ्जन",
+"भेदन, सैन्धव अवचूर्णन",
+"रत्न चूर्ण शर्करा-मधु सहित"
+],
+"Be": [
+"Phanita with honey",
+"Alkali collyrium in iron tube",
+"Incision, salt dusting",
+"Gem powders with sugar-honey"
+],
+"o": [
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+]
+],
+"a": 3,
+"xh": "सु.उ. 10–14 के अनुसार।",
+"xe": "As in Uttara 10–14.",
+"r": "सु.उ. 12 (रक्ताभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "शस्त्र कर्म और उपकरण का मिलान करें:",
+"e": "Match the operation with its instrument:",
+"A": [
+"अर्म छीलना",
+"अर्म पकड़ना",
+"फैला अर्म काटना",
+"पक्ष्मकोप सीवन"
+],
+"Ae": [
+"Shaving arma",
+"Holding arma",
+"Cutting spreading arma",
+"Suturing in trichiasis"
+],
+"B": [
+"मण्डलाग्र",
+"बाल",
+"बडिश या मुचुण्डी",
+"वक्र शस्त्र"
+],
+"Be": [
+"Mandalagra",
+"Hair",
+"Hook or forceps",
+"Curved knife"
+],
+"o": [
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+]
+],
+"a": 0,
+"xh": "सु.उ. 15–16 के अनुसार।",
+"xe": "As in Uttara 15–16.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "अर्म छेदन परिणाम का मिलान करें:",
+"e": "Match the outcome in arma excision:",
+"A": [
+"चौथाई मांस शेष",
+"कनीनक नष्ट",
+"हीन छेदन",
+"शेष अर्म"
+],
+"Ae": [
+"Quarter left",
+"Kaninaka destroyed",
+"Incomplete excision",
+"Residual arma"
+],
+"B": [
+"शीघ्र पुनर्वृद्धि",
+"रक्त या नाडी",
+"लेख्याञ्जन",
+"कोई हानि नहीं"
+],
+"Be": [
+"Quick regrowth",
+"Bleeding or fistula",
+"Scraping collyria",
+"No harm"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 2,
+"xh": "सु.उ. 15 के अनुसार।",
+"xe": "As in Uttara 15.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "अध्याय और विषय का मिलान करें:",
+"e": "Match the chapter with its topic:",
+"A": [
+"सु.उ. 13",
+"सु.उ. 14",
+"सु.उ. 15",
+"सु.उ. 16"
+],
+"Ae": [
+"Uttara 13",
+"Uttara 14",
+"Uttara 15",
+"Uttara 16"
+],
+"B": [
+"पक्ष्मकोप",
+"छेद्य रोग",
+"लेख्य रोग",
+"भेद्य रोग"
+],
+"Be": [
+"Trichiasis",
+"Diseases for excision",
+"Diseases for scraping",
+"Diseases for incision"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 3,
+"xh": "लेख्य, भेद्य, छेद्य और पक्ष्मकोप प्रतिषेध।",
+"xe": "Chapters 13–16.",
+"r": "सु.उ. 13 (लेख्यरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अर्म में कनीनक को अधिक नहीं काटना चाहिए।",
+"Ae": "The kaninaka should not be cut much in arma.",
+"R": "कनीनक नष्ट होने से रक्तस्राव या नाडी होती है।",
+"Re": "Destroying it causes bleeding or fistula.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "पर्वणी को पूरा काटना चाहिए।",
+"Ae": "Parvani should be excised completely.",
+"R": "पूरा काटने से अश्रुनाडी हो जाती है।",
+"Re": "Full excision causes a tear fistula.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है, इसलिए आधा काटा जाता है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कफाभिष्यन्द में रूक्ष पुटपाक दिया जाता है।",
+"Ae": "Dry putapaka is used in kaphabhishyanda.",
+"R": "कफ स्निग्ध और गुरु है, रूक्षता उसे घटाती है।",
+"Re": "Kapha is unctuous and heavy; dryness reduces it.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 11 (श्लेष्माभिष्यन्दप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "हीन छेदन से अर्म शीघ्र फिर बढ़ता है।",
+"Ae": "With incomplete excision arma regrows quickly.",
+"R": "अर्म छेदन के तीन दिन बाद बन्धन खोला जाता है।",
+"Re": "The bandage is opened three days later.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.उ. 15 (छेद्यरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "पक्ष्मकोप सुखसाध्य है।",
+"Ae": "Pakshmakopa is easily curable.",
+"R": "पक्ष्मकोप में यव आकृति काटकर बाल से सीवन होता है।",
+"Re": "It is treated by a barley-shaped cut and hair suture.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: पक्ष्मकोप याप्य है। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 16 (पक्ष्मकोपप्रतिषेध)"
+}
+]
+}

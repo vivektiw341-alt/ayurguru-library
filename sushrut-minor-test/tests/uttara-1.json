@@ -1,0 +1,1654 @@
+{
+"id": "uttara-1",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 1,
+"chapters": [
+1,
+8
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार नेत्ररोग कुल कितने हैं?",
+"e": "How many eye diseases does Sushruta describe?",
+"o": [
+[
+"72",
+"72"
+],
+[
+"78",
+"78"
+],
+[
+"94",
+"94"
+],
+[
+"76",
+"76"
+]
+],
+"a": 3,
+"xh": "वात 10, पित्त 10, कफ 13, रक्त 16, सर्वज 25 और बाह्य 2: कुल 76।",
+"xe": "76 eye diseases in all.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "नेत्र बुद्बुद कितने अङ्गुल मोटा कहा गया है?",
+"e": "How thick is the eyeball said to be?",
+"o": [
+[
+"2 अङ्गुल",
+"2 fingers"
+],
+[
+"1 अङ्गुल",
+"1 finger"
+],
+[
+"2.5 अङ्गुल",
+"2.5 fingers"
+],
+[
+"3 अङ्गुल",
+"3 fingers"
+]
+],
+"a": 0,
+"xh": "नेत्र बुद्बुद दो अङ्गुल मोटा, चारों ओर ढाई अङ्गुल।",
+"xe": "Two fingers thick, two and a half across.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "नेत्र की लम्बाई का कितना भाग कृष्णमण्डल है?",
+"e": "What fraction of the eye's length is the krishna mandala?",
+"o": [
+[
+"तीसरा",
+"One third"
+],
+[
+"आधा",
+"Half"
+],
+[
+"सातवाँ",
+"One seventh"
+],
+[
+"चौथाई",
+"Quarter"
+]
+],
+"a": 0,
+"xh": "नेत्र की लम्बाई का तीसरा भाग कृष्णमण्डल।",
+"xe": "One third is the dark circle.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "दृष्टि कृष्णमण्डल का कौन-सा भाग है?",
+"e": "Drishti is what part of the krishna mandala?",
+"o": [
+[
+"सातवाँ",
+"One seventh"
+],
+[
+"तीसरा",
+"One third"
+],
+[
+"आधा",
+"Half"
+],
+[
+"पाँचवाँ",
+"One fifth"
+]
+],
+"a": 0,
+"xh": "दृष्टि कृष्णमण्डल का सातवाँ भाग।",
+"xe": "Drishti is one seventh of it.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "नेत्र में मण्डल कितने हैं?",
+"e": "How many mandalas are there in the eye?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+]
+],
+"a": 2,
+"xh": "मण्डल 5, सन्धि 6 और पटल 6।",
+"xe": "Five mandalas, six sandhis, six patalas.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "नेत्र में वायु से कौन-सा भाग उत्पन्न होता है?",
+"e": "Which part of the eye arises from vayu?",
+"o": [
+[
+"कृष्ण भाग",
+"Dark part"
+],
+[
+"श्वेत भाग",
+"White part"
+],
+[
+"अश्रुमार्ग",
+"Tear passages"
+],
+[
+"मांस",
+"Flesh"
+]
+],
+"a": 0,
+"xh": "भूमि से मांस, अग्नि से रक्त, वायु से कृष्ण, जल से श्वेत, आकाश से अश्रुमार्ग।",
+"xe": "Earth flesh, fire blood, air dark part, water white, space tear ducts.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "नेत्र का प्रथम (बाहरी) पटल किसके आश्रित है?",
+"e": "The first (outer) patala of the eye rests on what?",
+"o": [
+[
+"मेद",
+"Fat"
+],
+[
+"मांस",
+"Flesh"
+],
+[
+"तेज-जल",
+"Tejas and water"
+],
+[
+"अस्थि",
+"Bone"
+]
+],
+"a": 2,
+"xh": "पहला तेज-जल, दूसरा मांस, तीसरा मेद और चौथा अस्थि आश्रित।",
+"xe": "Tejas-water, flesh, fat, bone in order.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "रक्तज नेत्ररोग कितने हैं?",
+"e": "How many raktaja eye diseases are there?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"16",
+"16"
+],
+[
+"10",
+"10"
+],
+[
+"25",
+"25"
+]
+],
+"a": 1,
+"xh": "रक्त से सोलह नेत्ररोग।",
+"xe": "Sixteen are raktaja.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "सन्धिगत नेत्ररोग कितने हैं?",
+"e": "How many eye diseases are located in the sandhis?",
+"o": [
+[
+"21",
+"21"
+],
+[
+"4",
+"4"
+],
+[
+"11",
+"11"
+],
+[
+"9",
+"9"
+]
+],
+"a": 3,
+"xh": "नौ सन्धि आश्रित, इक्कीस वर्त्मज, शुक्ल में ग्यारह, कृष्ण में चार।",
+"xe": "9 sandhi, 21 lid, 11 sclera, 4 cornea.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "one",
+"q": "सन्धि में पका शोफ जो गाढ़ा दुर्गन्धित पूय बहाए, क्या कहलाता है?",
+"e": "A ripe swelling at the sandhi discharging thick foul pus is?",
+"o": [
+[
+"उपनाह",
+"Upanaha"
+],
+[
+"अलजी",
+"Alaji"
+],
+[
+"पर्वणी",
+"Parvani"
+],
+[
+"पूयालस",
+"Puyalasa"
+]
+],
+"a": 3,
+"xh": "ऐसा पका शोफ पूयालस है।",
+"xe": "That is puyalasa.",
+"r": "सु.उ. 2 (सन्धिगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "नेत्र स्रावों को कुछ आचार्य क्या कहते हैं?",
+"e": "Some teachers call the eye discharges by what name?",
+"o": [
+[
+"पोथकी",
+"Pothaki"
+],
+[
+"कनीनक",
+"Kaninaka"
+],
+[
+"अश्रुमार्ग",
+"Ashrumarga"
+],
+[
+"नेत्रनाडी",
+"Netranadi"
+]
+],
+"a": 3,
+"xh": "उन स्रावों को कुछ नेत्रनाडी कहते हैं; वे चार प्रकार के हैं।",
+"xe": "Called netranadi; four kinds.",
+"r": "सु.उ. 2 (सन्धिगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "वर्त्मगत रोग कितने हैं?",
+"e": "How many eyelid diseases are there?",
+"o": [
+[
+"21",
+"21"
+],
+[
+"17",
+"17"
+],
+[
+"11",
+"11"
+],
+[
+"9",
+"9"
+]
+],
+"a": 0,
+"xh": "वर्त्मज रोग इक्कीस।",
+"xe": "Twenty-one lid diseases.",
+"r": "सु.उ. 3 (वर्त्मगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "लाल सरसों जैसी, स्रावी, कण्डूयुक्त, भारी वर्त्म पिडकाएँ क्या कहलाती हैं?",
+"e": "Red mustard-like, discharging, itchy lid papules are called?",
+"o": [
+[
+"उत्सङ्गिनी",
+"Utsangini"
+],
+[
+"पोथकी",
+"Pothaki"
+],
+[
+"कुम्भीका",
+"Kumbhika"
+],
+[
+"वर्त्मशर्करा",
+"Vartmasharkara"
+]
+],
+"a": 1,
+"xh": "ऐसी पिडकाएँ पोथकी कहलाती हैं।",
+"xe": "These are pothaki.",
+"r": "सु.उ. 3 (वर्त्मगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "अनार के बीज जैसी, फूटकर फिर फूलने वाली वर्त्म पिडकाएँ कौन-सी हैं?",
+"e": "Lid papules like pomegranate seeds that refill after bursting are?",
+"o": [
+[
+"लगण",
+"Lagana"
+],
+[
+"पोथकी",
+"Pothaki"
+],
+[
+"कुम्भीका",
+"Kumbhika"
+],
+[
+"उत्सङ्गिनी",
+"Utsangini"
+]
+],
+"a": 2,
+"xh": "कुम्भीक बीज जैसी, फूटकर फिर फूलने वाली कुम्भीका।",
+"xe": "Kumbhika.",
+"r": "सु.उ. 3 (वर्त्मगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "शुक्ल भाग के रोग कितने हैं?",
+"e": "How many diseases of the white of the eye are there?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"21",
+"21"
+],
+[
+"9",
+"9"
+],
+[
+"11",
+"11"
+]
+],
+"a": 3,
+"xh": "बलासग्रथित सहित ग्यारह रोग शुक्ल भाग में।",
+"xe": "Eleven, including balasagrathita.",
+"r": "सु.उ. 4 (शुक्लगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "शुक्ल भाग में कमल जैसा बढ़ा मांस क्या कहलाता है?",
+"e": "Lotus-like growth of flesh in the white of the eye is?",
+"o": [
+[
+"शुक्ल अर्म",
+"Shukla arma"
+],
+[
+"लोहित अर्म",
+"Lohita arma"
+],
+[
+"स्नायु अर्म",
+"Snayu arma"
+],
+[
+"प्रस्तारि अर्म",
+"Prastari arma"
+]
+],
+"a": 1,
+"xh": "कमल जैसा मांस बढ़े तो लोहित अर्म।",
+"xe": "That is lohita arma.",
+"r": "सु.उ. 4 (शुक्लगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "कृष्णमण्डल आश्रित विकार कितने हैं?",
+"e": "How many disorders are located in the krishna mandala?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"9",
+"9"
+],
+[
+"6",
+"6"
+],
+[
+"11",
+"11"
+]
+],
+"a": 0,
+"xh": "सव्रण शुक्र, अव्रण शुक्र, पाकात्यय और अजका: चार।",
+"xe": "Four disorders of the cornea.",
+"r": "सु.उ. 5 (कृष्णगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "सुई से बिंधा जैसा, उष्ण स्राव और अति पीड़ा वाला कृष्णगत रोग कौन-सा है?",
+"e": "A corneal lesion like a needle prick with hot discharge and severe pain is?",
+"o": [
+[
+"अव्रण शुक्र",
+"Avrana shukra"
+],
+[
+"सव्रण शुक्र",
+"Savrana shukra"
+],
+[
+"अजका",
+"Ajaka"
+],
+[
+"पाकात्यय",
+"Pakatyaya"
+]
+],
+"a": 1,
+"xh": "ऐसा रोग सव्रण शुक्र है।",
+"xe": "That is savrana shukra.",
+"r": "सु.उ. 5 (कृष्णगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "प्रायः सभी नेत्ररोगों का मूल कारण क्या है?",
+"e": "What is the root of almost all eye diseases?",
+"o": [
+[
+"तिमिर",
+"Timira"
+],
+[
+"अधिमन्थ",
+"Adhimantha"
+],
+[
+"अभिष्यन्द",
+"Abhishyanda"
+],
+[
+"अर्म",
+"Arma"
+]
+],
+"a": 2,
+"xh": "प्रायः सभी नेत्ररोग अभिष्यन्द मूलक हैं।",
+"xe": "Abhishyanda underlies most eye diseases.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "चिकित्सा न करने पर अभिष्यन्द किसमें बदल जाता है?",
+"e": "Untreated abhishyanda turns into what?",
+"o": [
+[
+"अधिमन्थ",
+"Adhimantha"
+],
+[
+"तिमिर",
+"Timira"
+],
+[
+"लिङ्गनाश",
+"Linganasha"
+],
+[
+"अर्म",
+"Arma"
+]
+],
+"a": 0,
+"xh": "अभिष्यन्द बढ़कर तीव्र वेदना वाले अधिमन्थ बनते हैं।",
+"xe": "It becomes adhimantha.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "भीतरी सिराओं में स्थित वायु से होने वाला असाध्य सर्वगत रोग कौन-सा है?",
+"e": "Which incurable whole-eye disease is due to vayu in the inner vessels?",
+"o": [
+[
+"शुष्काक्षिपाक",
+"Shushkakshipaka"
+],
+[
+"सिराहर्ष",
+"Siraharsha"
+],
+[
+"हताधिमन्थ",
+"Hatadhimantha"
+],
+[
+"अन्यतोवात",
+"Anyatovata"
+]
+],
+"a": 2,
+"xh": "वायु दृष्टि को प्रतिक्षिप्त कर हताधिमन्थ करती है; असाध्य।",
+"xe": "Hatadhimantha is incurable.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "दृष्टिगत रोग कितने हैं?",
+"e": "How many diseases of the drishti are there?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"17",
+"17"
+],
+[
+"9",
+"9"
+],
+[
+"12",
+"12"
+]
+],
+"a": 3,
+"xh": "छः लिङ्गनाश और छः अन्य: बारह।",
+"xe": "Six linganasha and six others: twelve.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "दोष के तीसरे पटल में पहुँचने पर रोगी कैसे देखता है?",
+"e": "When dosha reaches the third patala, how does the patient see?",
+"o": [
+[
+"सब पीला",
+"All yellow"
+],
+[
+"ऊपर देखता है, नीचे नहीं",
+"Sees above, not below"
+],
+[
+"दो-दो रूप",
+"Double images"
+],
+[
+"कुछ नहीं देखता",
+"Sees nothing"
+]
+],
+"a": 1,
+"xh": "तृतीय पटल में ऊपर देखता है, नीचे नहीं।",
+"xe": "Sees upward objects but not below.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "शोक, ज्वर, आयास से जिसकी दृष्टि सब पदार्थ धूम युक्त देखे, वह रोग क्या है?",
+"e": "Seeing everything smoky after grief, fever or exertion is?",
+"o": [
+[
+"गम्भीरिका",
+"Gambhirika"
+],
+[
+"ह्रस्वजाड्य",
+"Hrasvajadya"
+],
+[
+"धूमदर्शी",
+"Dhumadarshi"
+],
+[
+"नकुलान्ध्य",
+"Nakulandhya"
+]
+],
+"a": 2,
+"xh": "ऐसा रोग धूमदर्शी।",
+"xe": "That is dhumadarshi.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "नेत्ररोगों में छेद्य रोग कितने हैं?",
+"e": "How many eye diseases are treated by excision?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"11",
+"11"
+],
+[
+"15",
+"15"
+],
+[
+"9",
+"9"
+]
+],
+"a": 1,
+"xh": "ग्यारह छेद्य, नौ लेख्य, पाँच भेद्य, पन्द्रह वेध्य।",
+"xe": "11 excision, 9 scraping, 5 incision, 15 puncture.",
+"r": "सु.उ. 8 (चिकित्सितप्रविभागविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "नेत्र मण्डलों पर कौन-से कथन सही हैं?",
+"e": "Which statements about mandalas of the eye are correct?",
+"s": [
+"पक्ष्म और वर्त्म मण्डल हैं",
+"श्वेत, कृष्ण, दृष्टि मण्डल हैं",
+"कनीनक एक मण्डल है"
+],
+"se": [
+"Pakshma and vartma are mandalas",
+"Shveta, krishna, drishti are mandalas",
+"Kaninaka is a mandala"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कनीनक सन्धि है, मण्डल नहीं।",
+"xe": "Statements 1 and 2 are correct. Kaninaka is a sandhi.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "stmt",
+"q": "नेत्र सन्धियों पर कौन-से कथन सही हैं?",
+"e": "Which are sandhis of the eye?",
+"s": [
+"पक्ष्म-वर्त्मगत, वर्त्म-शुक्लगत",
+"कनीनकगत, अपाङ्गगत",
+"पक्ष्म-दृष्टिगत"
+],
+"se": [
+"Lash-lid, lid-sclera",
+"Inner canthus, outer canthus",
+"Lash-pupil"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। पक्ष्म-दृष्टि की कोई सन्धि नहीं।",
+"xe": "Statements 1 and 2 are correct. No such sandhi.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "stmt",
+"q": "नेत्र पटलों पर कौन-से कथन सही हैं?",
+"e": "Which statements about patalas are correct?",
+"s": [
+"दो वर्त्म पटल, चार अक्षि पटल",
+"दूसरा पटल मांसाश्रित",
+"चौथा पटल मेदाश्रित"
+],
+"se": [
+"Two lid layers, four eyeball layers",
+"Second layer rests on flesh",
+"Fourth rests on fat"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। चौथा अस्थि आश्रित; तीसरा मेदाश्रित।",
+"xe": "Statements 1 and 2 are correct. Fourth rests on bone; third on fat.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "stmt",
+"q": "नेत्ररोग के कारणों पर कौन-से कथन सही हैं?",
+"e": "Which are causes of eye disease?",
+"s": [
+"गर्मी से तप्त का जल प्रवेश",
+"सूक्ष्म निरीक्षण, लगातार रोना",
+"त्रिफला सेवन"
+],
+"se": [
+"Plunging into water when heated",
+"Fine work, constant weeping",
+"Triphala intake"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। त्रिफला नेत्र्य है, कारण नहीं।",
+"xe": "Statements 1 and 2 are correct. Triphala is good for eyes.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "stmt",
+"q": "असाध्य वातज नेत्ररोगों पर कौन-से कथन सही हैं?",
+"e": "Which vataja eye diseases are incurable?",
+"s": [
+"हताधिमन्थ, निमिष",
+"गम्भीरिका, वातहत वर्त्म",
+"अन्यतोवात"
+],
+"se": [
+"Hatadhimantha, nimisha",
+"Gambhirika, vatahata vartma",
+"Anyatovata"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। अन्यतोवात साध्य है।",
+"xe": "Statements 1 and 2 are correct. Anyatovata is curable.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "stmt",
+"q": "नेत्र स्रावों पर कौन-से कथन सही हैं?",
+"e": "Which statements about eye discharges are correct?",
+"s": [
+"श्लेष्मास्राव श्वेत, गाढ़ा, पिच्छिल",
+"पित्तास्राव पीताभ, नील, उष्ण, जल जैसा",
+"रक्तास्राव शीत और गाढ़ा"
+],
+"se": [
+"Kapha: white, thick, slimy",
+"Pitta: yellowish, blue, hot, watery",
+"Rakta: cold and thick"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। रक्तास्राव उष्ण और बहुत गाढ़ा नहीं।",
+"xe": "Statements 1 and 2 are correct. Raktasrava is hot and not very thick.",
+"r": "सु.उ. 2 (सन्धिगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "सन्धिगत रोगों पर कौन-से कथन सही हैं?",
+"e": "Which are sandhi diseases?",
+"s": [
+"पूयालस, उपनाह",
+"पर्वणिका, अलजी, क्रिमिग्रन्थि",
+"अर्म, शुक्र"
+],
+"se": [
+"Puyalasa, upanaha",
+"Parvanika, alaji, krimigranthi",
+"Arma, shukra"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अर्म शुक्ल भाग का, शुक्र कृष्ण भाग का रोग।",
+"xe": "Statements 1 and 2 are correct. Arma is scleral; shukra corneal.",
+"r": "सु.उ. 2 (सन्धिगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "वर्त्मगत रोगों पर कौन-से कथन सही हैं?",
+"e": "Which are eyelid diseases?",
+"s": [
+"उत्सङ्गिनी, कुम्भीका",
+"अर्शोवर्त्म, शुष्कार्श",
+"सव्रण शुक्र"
+],
+"se": [
+"Utsangini, kumbhika",
+"Arshovartma, shushkarsha",
+"Savrana shukra"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। सव्रण शुक्र कृष्णगत रोग।",
+"xe": "Statements 1 and 2 are correct. Savrana shukra is corneal.",
+"r": "सु.उ. 3 (वर्त्मगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "अर्म पर कौन-से कथन सही हैं?",
+"e": "Which statements about arma are correct?",
+"s": [
+"प्रस्तारि अर्म पतला, फैला, रक्त प्रभा",
+"शुक्ल अर्म मृदु, श्वेत, देर से बढ़ने वाला",
+"अर्म कृष्णमण्डल का रोग है"
+],
+"se": [
+"Prastari: thin, spread, reddish",
+"Shukla arma: soft, white, slow",
+"Arma is a corneal disease"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। अर्म शुक्ल भाग का रोग है।",
+"xe": "Statements 1 and 2 are correct. Arma is a disease of the white.",
+"r": "सु.उ. 4 (शुक्लगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "कृष्णगत रोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about corneal diseases are correct?",
+"s": [
+"गहराई में उत्पन्न, मोटा, पुराना शुक्र कृच्छ्र",
+"तीतर पंख जैसा शुक्र असाध्य",
+"सव्रण शुक्र सदा सुखसाध्य"
+],
+"se": [
+"Deep, thick, old shukra is difficult",
+"Partridge-feather shukra is incurable",
+"Savrana shukra is always easy"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। सव्रण शुक्र रक्तज असाध्य माना गया।",
+"xe": "Statements 1 and 2 are correct. Savrana shukra is listed as incurable.",
+"r": "सु.उ. 5 (कृष्णगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "अभिष्यन्द के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about abhishyanda are correct?",
+"s": [
+"वाताभिष्यन्द में शीतल अश्रु, तोद",
+"पित्ताभिष्यन्द में उष्ण अश्रु, दाह",
+"कफाभिष्यन्द में शीत की इच्छा"
+],
+"se": [
+"Vata: cold tears, pricking",
+"Pitta: hot tears, burning",
+"Kapha: desire for cold"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कफाभिष्यन्द में उष्ण की इच्छा।",
+"xe": "Statements 1 and 2 are correct. Kapha type desires warmth.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "सर्वगत रोगों पर कौन-से कथन सही हैं?",
+"e": "Which are whole-eye diseases?",
+"s": [
+"चार अभिष्यन्द, चार अधिमन्थ",
+"सशोफ और अशोफ पाक",
+"पोथकी"
+],
+"se": [
+"Four abhishyanda, four adhimantha",
+"Swollen and non-swollen paka",
+"Pothaki"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। पोथकी वर्त्मगत रोग।",
+"xe": "Statements 1 and 2 are correct. Pothaki is a lid disease.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "दृष्टिगत रोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about drishti diseases are correct?",
+"s": [
+"पित्तविदग्ध दृष्टि में सब पीला",
+"श्लेष्मविदग्ध दृष्टि में सब श्वेत",
+"नकुलान्ध्य में दृष्टि सिकुड़कर भीतर जाती है"
+],
+"se": [
+"Pittavidagdha: all looks yellow",
+"Shleshmavidagdha: all looks white",
+"Nakulandhya: eye sinks inward"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। भीतर सिकुड़ना गम्भीरिका है; नकुलान्ध्य में दृष्टि नेवले जैसी चमकती है।",
+"xe": "Statements 1 and 2 are correct. Sinking inward is gambhirika.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "तिमिर पर कौन-से कथन सही हैं?",
+"e": "Which statements about timira are correct?",
+"s": [
+"प्रथम पटल में रूप अव्यक्त दिखते",
+"द्वितीय पटल में मक्खी, मच्छर, केश दिखते",
+"चौथे पटल में दृष्टि पूर्ण स्वच्छ"
+],
+"se": [
+"1st layer: forms indistinct",
+"2nd layer: sees flies, hairs",
+"4th layer: vision fully clear"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। चौथे पटल में तिमिर लिङ्गनाश बनता है।",
+"xe": "Statements 1 and 2 are correct. In the fourth it becomes linganasha.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "नेत्ररोग चिकित्सा विभाग पर कौन-से कथन सही हैं?",
+"e": "Which statements about eye treatment categories are correct?",
+"s": [
+"नौ लेख्य",
+"पाँच भेद्य",
+"बीस वेध्य"
+],
+"se": [
+"Nine for scraping",
+"Five for incision",
+"Twenty for puncture"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। वेध्य पन्द्रह हैं।",
+"xe": "Statements 1 and 2 are correct. Fifteen for puncture.",
+"r": "सु.उ. 8 (चिकित्सितप्रविभागविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "नेत्र भाग और महाभूत का मिलान करें:",
+"e": "Match the eye part with its mahabhuta:",
+"A": [
+"मांस",
+"रक्त",
+"श्वेत भाग",
+"अश्रुमार्ग"
+],
+"Ae": [
+"Flesh",
+"Blood",
+"White part",
+"Tear passages"
+],
+"B": [
+"अग्नि",
+"पृथ्वी",
+"आकाश",
+"जल"
+],
+"Be": [
+"Fire",
+"Earth",
+"Space",
+"Water"
+],
+"o": [
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+]
+],
+"a": 2,
+"xh": "भूमि मांस, अग्नि रक्त, जल श्वेत, आकाश अश्रुमार्ग।",
+"xe": "As in Uttara 1.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "match",
+"q": "दोष और नेत्ररोग संख्या का मिलान करें:",
+"e": "Match the dosha with the number of eye diseases:",
+"A": [
+"वात",
+"कफ",
+"रक्त",
+"सर्वज"
+],
+"Ae": [
+"Vata",
+"Kapha",
+"Rakta",
+"All doshas"
+],
+"B": [
+"13",
+"10",
+"16",
+"25"
+],
+"Be": [
+"13",
+"10",
+"16",
+"25"
+],
+"o": [
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 0,
+"xh": "वात 10, कफ 13, रक्त 16, सर्वज 25।",
+"xe": "As in Uttara 1.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "match",
+"q": "नेत्र भाग और रोग संख्या का मिलान करें:",
+"e": "Match the part of the eye with its number of diseases:",
+"A": [
+"सन्धि",
+"वर्त्म",
+"शुक्ल",
+"कृष्ण"
+],
+"Ae": [
+"Sandhi",
+"Eyelid",
+"White",
+"Cornea"
+],
+"B": [
+"11",
+"9",
+"4",
+"21"
+],
+"Be": [
+"11",
+"9",
+"4",
+"21"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+]
+],
+"a": 0,
+"xh": "सन्धि 9, वर्त्म 21, शुक्ल 11, कृष्ण 4।",
+"xe": "As in Uttara 1.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "match",
+"q": "चिकित्सा वर्ग और रोग का मिलान करें:",
+"e": "Match the treatment category with an example:",
+"A": [
+"छेद्य",
+"लेख्य",
+"भेद्य",
+"वेध्य"
+],
+"Ae": [
+"Excision",
+"Scraping",
+"Incision",
+"Venesection"
+],
+"B": [
+"अर्म, अर्शोवर्त्म",
+"मन्थ, स्यन्द",
+"उत्सङ्गिनी, पोथकी",
+"श्लेष्मोपनाह, लगण"
+],
+"Be": [
+"Arma, arshovartma",
+"Adhimantha, abhishyanda",
+"Utsangini, pothaki",
+"Shleshmopanaha, lagana"
+],
+"o": [
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 1,
+"xh": "सु.उ. 8 के अनुसार।",
+"xe": "As in Uttara 8.",
+"r": "सु.उ. 8 (चिकित्सितप्रविभागविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "दृष्टिगत रोग और लक्षण का मिलान करें:",
+"e": "Match the drishti disease with its feature:",
+"A": [
+"पित्तविदग्ध",
+"धूमदर्शी",
+"ह्रस्वजाड्य",
+"गम्भीरिका"
+],
+"Ae": [
+"Pittavidagdha",
+"Dhumadarshi",
+"Hrasvajadya",
+"Gambhirika"
+],
+"B": [
+"दृष्टि सिकुड़कर भीतर",
+"सब धूम युक्त",
+"दिन में छोटे रूप कठिनाई से",
+"सब पीला दिखे"
+],
+"Be": [
+"Eye sinks inward",
+"All looks smoky",
+"Small objects hard to see by day",
+"All looks yellow"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+]
+],
+"a": 3,
+"xh": "सु.उ. 7 के अनुसार।",
+"xe": "As in Uttara 7.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "उठते हुए अभिष्यन्द की शीघ्र चिकित्सा करनी चाहिए।",
+"Ae": "Abhishyanda should be treated promptly.",
+"R": "प्रायः सभी नेत्ररोग अभिष्यन्द मूलक होते हैं।",
+"Re": "Almost all eye diseases arise from abhishyanda.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "पित्तविदग्ध दृष्टि वाला रात में देखता है।",
+"Ae": "In pittavidagdha drishti the patient sees at night.",
+"R": "रात में शीत से दृष्टि अनुगृहीत होती है और पित्त अल्प होता है।",
+"Re": "At night coolness helps vision and pitta is low.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 7 (दृष्टिगतरोगविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "हताधिमन्थ साध्य है।",
+"Ae": "Hatadhimantha is curable.",
+"R": "इसमें भीतरी सिराओं में स्थित वायु दृष्टि को प्रतिक्षिप्त करती है।",
+"Re": "Vayu in the inner vessels damages vision.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: हताधिमन्थ असाध्य है। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 6 (सर्वगतरोगविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दृष्टि कृष्णमण्डल का सातवाँ भाग है।",
+"Ae": "Drishti is one seventh of the krishna mandala.",
+"R": "नेत्र में पाँच मण्डल हैं।",
+"Re": "The eye has five mandalas.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.उ. 1 (औपद्रविक)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सनिमित्त और अनिमित्त बाह्य रोग साध्य हैं।",
+"Ae": "The two external diseases are curable.",
+"R": "ये दो बाह्यज नेत्ररोग हैं।",
+"Re": "These are two external eye diseases.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: दोनों बाह्यज असाध्य कहे गए। R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 1 (औपद्रविक)"
+}
+]
+}

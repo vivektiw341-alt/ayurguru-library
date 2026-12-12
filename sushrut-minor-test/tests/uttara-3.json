@@ -1,0 +1,1654 @@
+{
+"id": "uttara-3",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 3,
+"chapters": [
+17,
+24
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "दृष्टिगत रोगों में याप्य कितने हैं?",
+"e": "How many drishti diseases are yapya (manageable)?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+],
+[
+"6",
+"6"
+]
+],
+"a": 3,
+"xh": "तीन साध्य, तीन असाध्य और छः याप्य।",
+"xe": "Three curable, three incurable, six manageable.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कफज लिङ्गनाश में वेध किस शलाका से किया जाता है?",
+"e": "With which probe is kaphaja linganasha couched?",
+"o": [
+[
+"यववक्त्र शलाका",
+"Yavavaktra shalaka"
+],
+[
+"मण्डलाग्र",
+"Mandalagra"
+],
+[
+"बडिश",
+"Hook"
+],
+[
+"अञ्जन शलाका",
+"Collyrium rod"
+]
+],
+"a": 0,
+"xh": "दैवकृत छिद्र में यववक्त्र शलाका से वेध।",
+"xe": "Couching with a barley-tipped probe at the natural spot.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "बाएँ नेत्र का वेध वैद्य किस हाथ से करता है?",
+"e": "With which hand does the surgeon couch the left eye?",
+"o": [
+[
+"दाहिने",
+"Right"
+],
+[
+"दोनों",
+"Both"
+],
+[
+"बाएँ",
+"Left"
+],
+[
+"कोई भी",
+"Either"
+]
+],
+"a": 0,
+"xh": "दाहिने हाथ से बाएँ और बाएँ हाथ से दाहिने नेत्र का वेध।",
+"xe": "Right hand for the left eye, left for the right.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "लिङ्गनाश वेध के बाद कितने दिन संयम कहा गया है?",
+"e": "How many days of restraint are advised after couching?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"7",
+"7"
+],
+[
+"15",
+"15"
+],
+[
+"3",
+"3"
+]
+],
+"a": 0,
+"xh": "दस दिन संयम कर दृष्टि प्रसादन हित।",
+"xe": "Ten days of restraint.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "याप्य काच रोगों में किससे रक्त निकाला जाता है?",
+"e": "In the six yapya kacha diseases, blood is let by?",
+"o": [
+[
+"शृङ्ग",
+"Horn"
+],
+[
+"जलौका",
+"Leech"
+],
+[
+"सिरामोक्षण",
+"Venesection"
+],
+[
+"प्रच्छान",
+"Scarification"
+]
+],
+"a": 2,
+"xh": "याप्य रोगों में सिरामोक्षण से रक्त निकालें।",
+"xe": "By venesection.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "स्वस्थ व्यक्ति में तर्पण कितने वाक् मात्रा तक धारण किया जाता है?",
+"e": "For a healthy person, tarpana is held for how many matras?",
+"o": [
+[
+"500",
+"500"
+],
+[
+"1000",
+"1000"
+],
+[
+"100",
+"100"
+],
+[
+"800",
+"800"
+]
+],
+"a": 0,
+"xh": "स्वस्थ में 500, कफ में 600, पित्त में 800, वात में 1000।",
+"xe": "500 healthy, 600 kapha, 800 pitta, 1000 vata.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "one",
+"q": "वातज नेत्ररोग में तर्पण कितनी मात्रा तक?",
+"e": "In vataja eye disease, tarpana is held how long?",
+"o": [
+[
+"600 वाक्",
+"600 matras"
+],
+[
+"800 वाक्",
+"800 matras"
+],
+[
+"1000 वाक्",
+"1000 matras"
+],
+[
+"500 वाक्",
+"500 matras"
+]
+],
+"a": 2,
+"xh": "वात में दस सौ (1000) वाक्।",
+"xe": "1000 matras for vata.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "one",
+"q": "तर्पण में नेत्र के चारों ओर पाली किससे बनाई जाती है?",
+"e": "The ring around the eye for tarpana is made of what?",
+"o": [
+[
+"गेहूँ आटा",
+"Wheat dough"
+],
+[
+"भीगा माष चूर्ण",
+"Moist black gram paste"
+],
+[
+"मोम",
+"Wax"
+],
+[
+"मिट्टी",
+"Clay"
+]
+],
+"a": 1,
+"xh": "भीगे माष चूर्ण से गोल पाली।",
+"xe": "A ring of moist black gram paste.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "one",
+"q": "पुटपाक कितने प्रकार का है?",
+"e": "How many kinds of putapaka are there?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"2",
+"2"
+],
+[
+"3",
+"3"
+]
+],
+"a": 3,
+"xh": "स्नेहन, लेखनीय और रोपणीय: तीन।",
+"xe": "Snehana, lekhana and ropana.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "one",
+"q": "लेखन पुटपाक कितने वाक् धारण किया जाता है?",
+"e": "How long is lekhana putapaka held?",
+"o": [
+[
+"200 वाक्",
+"200 matras"
+],
+[
+"500 वाक्",
+"500 matras"
+],
+[
+"300 वाक्",
+"300 matras"
+],
+[
+"100 वाक्",
+"100 matras"
+]
+],
+"a": 3,
+"xh": "लेखन 100, स्नेहन 200, रोपण 300 वाक्।",
+"xe": "Lekhana 100, snehana 200, ropana 300.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "one",
+"q": "आश्च्योतन किस स्थान पर सींचा जाता है?",
+"e": "Where are eye drops (ashchyotana) instilled?",
+"o": [
+[
+"वर्त्म",
+"Lid"
+],
+[
+"कृष्णमण्डल",
+"Cornea"
+],
+[
+"अपाङ्ग",
+"Outer canthus"
+],
+[
+"कनीनक",
+"Inner canthus"
+]
+],
+"a": 3,
+"xh": "उत्तान सोए रोगी के कनीनक में सींचें।",
+"xe": "At the inner canthus.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "one",
+"q": "स्तन्य प्रकोप आदि से बालकों के वर्त्म में होने वाला रोग कौन-सा है?",
+"e": "Which lid disease of infants arises from vitiated breast milk?",
+"o": [
+[
+"कुकूणक",
+"Kukunaka"
+],
+[
+"अञ्जननामिका",
+"Anjananamika"
+],
+[
+"लगण",
+"Lagana"
+],
+[
+"पोथकी",
+"Pothaki"
+]
+],
+"a": 0,
+"xh": "बालकों के वर्त्म में कुकूणक होता है; अति कण्डू।",
+"xe": "Kukunaka with intense itching.",
+"r": "सु.उ. 19 (नयनाभिघातप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कर्णगत रोग कितने हैं?",
+"e": "How many ear diseases does Sushruta describe?",
+"o": [
+[
+"18",
+"18"
+],
+[
+"28",
+"28"
+],
+[
+"31",
+"31"
+],
+[
+"25",
+"25"
+]
+],
+"a": 1,
+"xh": "अट्ठाईस कर्णगत रोग।",
+"xe": "Twenty-eight ear diseases.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "शब्दवाही नाड़ियों में विमार्गी वायु से विविध शब्द सुनना क्या कहलाता है?",
+"e": "Hearing various sounds from deranged vayu in sound channels is?",
+"o": [
+[
+"कर्णशूल",
+"Earache"
+],
+[
+"बाधिर्य",
+"Deafness"
+],
+[
+"प्रणाद",
+"Pranada"
+],
+[
+"कर्णक्ष्वेड",
+"Karnakshveda"
+]
+],
+"a": 2,
+"xh": "इस रोग को प्रणाद कहते हैं।",
+"xe": "That is pranada.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "कर्णविट् पिघलकर नासा-मुख में पहुँचे तो वह रोग क्या है?",
+"e": "When ear wax liquefies and reaches nose and mouth, the disease is?",
+"o": [
+[
+"कृमिकर्ण",
+"Krimikarna"
+],
+[
+"कर्णपाक",
+"Karnapaka"
+],
+[
+"पूतिकर्ण",
+"Putikarna"
+],
+[
+"कर्णप्रतिनाह",
+"Karnapratinaha"
+]
+],
+"a": 3,
+"xh": "वह कर्णप्रतिनाह कहलाता है।",
+"xe": "Karnapratinaha.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "कर्णार्बुद कितने प्रकार के हैं?",
+"e": "How many kinds of karnarbuda are there?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"7",
+"7"
+],
+[
+"2",
+"2"
+],
+[
+"5",
+"5"
+]
+],
+"a": 1,
+"xh": "सात प्रकार के कर्णार्बुद और चार प्रकार के शोफ।",
+"xe": "Seven arbudas and four swellings.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "कर्ण रोगों की सामान्य चिकित्सा में क्या शामिल है?",
+"e": "What is part of general care in ear diseases?",
+"o": [
+[
+"घृतपान, ब्रह्मचर्य",
+"Drinking ghee, celibacy"
+],
+[
+"अधिक व्यायाम",
+"Heavy exercise"
+],
+[
+"अधिक बोलना",
+"Much talking"
+],
+[
+"सिर से स्नान",
+"Head bath"
+]
+],
+"a": 0,
+"xh": "घृतपान, रसायन, व्यायाम न करना, सिर से स्नान न करना, ब्रह्मचर्य।",
+"xe": "Ghee, rasayana, no exercise, no head bath, celibacy.",
+"r": "सु.उ. 21 (कर्णगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कर्णविट् शोधन किससे किया जाता है?",
+"e": "With what is ear wax removed?",
+"o": [
+[
+"सूई",
+"A needle"
+],
+[
+"शलाका",
+"A probe"
+],
+[
+"जलौका",
+"A leech"
+],
+[
+"क्षार",
+"Alkali"
+]
+],
+"a": 1,
+"xh": "तैल से गीला कर, स्वेद से पिघलाकर शलाका से शोधन।",
+"xe": "Softened with oil, then removed with a probe.",
+"r": "सु.उ. 21 (कर्णगतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार नासारोग कितने हैं?",
+"e": "How many nasal diseases does Sushruta describe?",
+"o": [
+[
+"18",
+"18"
+],
+[
+"28",
+"28"
+],
+[
+"31",
+"31"
+],
+[
+"34",
+"34"
+]
+],
+"a": 2,
+"xh": "इकतीस नासारोग।",
+"xe": "Thirty-one.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "नासार्बुद कितने प्रकार के हैं?",
+"e": "How many kinds of nasal arbuda are there?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"4",
+"4"
+],
+[
+"5",
+"5"
+],
+[
+"2",
+"2"
+]
+],
+"a": 0,
+"xh": "चार अर्श, चार शोफ, सात अर्बुद, पाँच प्रतिश्याय।",
+"xe": "4 polyps, 4 swellings, 7 tumours, 5 coryzas.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "ललाट पर आघात से नासा से रक्त मिला पूय बहना क्या है?",
+"e": "Blood-mixed pus from the nose after a forehead injury is?",
+"o": [
+[
+"दीप्त",
+"Dipta"
+],
+[
+"परिस्रव",
+"Parisrava"
+],
+[
+"पूयरक्त",
+"Puyarakta"
+],
+[
+"पूतिनस्य",
+"Putinasya"
+]
+],
+"a": 2,
+"xh": "उस रोग को पूयरक्त कहते हैं।",
+"xe": "Puyarakta.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "तीक्ष्ण द्रव्य, कटु सूँघने, सूर्य देखने से होने वाली छींक क्या कहलाती है?",
+"e": "Sneezing from pungent smells or looking at the sun is called?",
+"o": [
+[
+"भ्रंशथु",
+"Bhramshathu"
+],
+[
+"नासाशोष",
+"Nasashosha"
+],
+[
+"नासानाह",
+"Nasanaha"
+],
+[
+"क्षवथु",
+"Kshavathu"
+]
+],
+"a": 3,
+"xh": "यह क्षवथु (आगन्तुज) है।",
+"xe": "Kshavathu.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "दीप्त नासारोग में कैसा विधान किया जाता है?",
+"e": "What regimen is used in dipta nasal disease?",
+"o": [
+[
+"रूक्ष",
+"Drying"
+],
+[
+"पैत्तिक, मधुर, शीतल",
+"Pitta-pacifying, sweet, cool"
+],
+[
+"क्षार",
+"Alkali"
+],
+[
+"तीक्ष्ण, उष्ण",
+"Sharp, hot"
+]
+],
+"a": 1,
+"xh": "दीप्त में सम्पूर्ण पैत्तिक विधान, सब मधुर और शीतल।",
+"xe": "Pitta regimen, sweet and cool.",
+"r": "सु.उ. 23 (नासागतरोगप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "प्रतिश्याय कितने प्रकार का है?",
+"e": "How many types of pratishyaya are there?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+]
+],
+"a": 2,
+"xh": "प्रतिश्याय पाँच प्रकार।",
+"xe": "Five types.",
+"r": "सु.उ. 24 (प्रतिश्यायप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "पीनस रोगी को क्या वर्जित करना चाहिए?",
+"e": "What should a peenasa patient avoid?",
+"o": [
+[
+"विश्राम",
+"Rest"
+],
+[
+"शीतल जल, नया मद्य",
+"Cold water, new wine"
+],
+[
+"लघु भोजन",
+"Light food"
+],
+[
+"उष्ण जल",
+"Warm water"
+]
+],
+"a": 1,
+"xh": "शीतल जल, स्त्री, शीत अवगाहन, चिन्ता, रूक्ष भोजन, वेग रोध, नया मद्य वर्जित।",
+"xe": "Avoid cold water, new wine etc.",
+"r": "सु.उ. 24 (प्रतिश्यायप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "लिङ्गनाश वेध पर कौन-से कथन सही हैं?",
+"e": "Which statements about couching are correct?",
+"s": [
+"दैवकृत छिद्र में वेध",
+"शलाका की नोक से दृष्टिमण्डल का लेखन",
+"रोगी को उल्टा लिटाते हैं"
+],
+"se": [
+"Puncture at the natural spot",
+"Scrape the pupil with the probe tip",
+"Patient lies prone"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रोगी स्थिर बैठा या उत्तान होता है।",
+"xe": "Statements 1 and 2 are correct. The patient is steady, not prone.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "वेध के समय कौन-सी क्रियाएँ की जाती हैं?",
+"e": "Which actions are done during couching?",
+"s": [
+"वातनाशक पत्रों से बाहर स्वेदन",
+"दूसरी ओर की नासा पुट रोकना",
+"नेत्र पर क्षार लगाना"
+],
+"se": [
+"External fomentation with vata leaves",
+"Closing the opposite nostril",
+"Applying alkali to the eye"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। क्षार नहीं लगाया जाता।",
+"xe": "Statements 1 and 2 are correct. No alkali.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "याप्य काच रोगों की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about yapya kacha are correct?",
+"s": [
+"सिरामोक्षण",
+"पुराने सर्पि से विरेचन",
+"केवल वमन"
+],
+"se": [
+"Venesection",
+"Purgation with old ghee",
+"Only emesis"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वातज में दूध मिला एरण्ड तैल भी।",
+"xe": "Statements 1 and 2 are correct. Castor oil with milk for vata.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "तर्पण पर कौन-से कथन सही हैं?",
+"e": "Which statements about tarpana are correct?",
+"s": [
+"वायु, धूप, धूल रहित घर में",
+"रोगी उत्तान सोए",
+"कफ में 1000 वाक्"
+],
+"se": [
+"In a room free of wind, sun, dust",
+"Patient lies supine",
+"1000 matras in kapha"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। कफ में 600, वात में 1000।",
+"xe": "Statements 1 and 2 are correct. 600 in kapha, 1000 in vata.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "stmt",
+"q": "तर्पण के योग्य नेत्र पर कौन-से कथन सही हैं?",
+"e": "Which eyes are fit for tarpana?",
+"s": [
+"अति शुष्क, रूक्ष",
+"शीर्ण पक्ष्म, टेढ़ा",
+"अति स्रावी, कफ भरा"
+],
+"se": [
+"Very dry, rough",
+"Fallen lashes, crooked",
+"Very watery, kapha-laden"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कफ भरे स्रावी नेत्र तर्पण के योग्य नहीं।",
+"xe": "Statements 1 and 2 are correct. Watery kapha eyes are not fit.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "stmt",
+"q": "पुटपाक पर कौन-से कथन सही हैं?",
+"e": "Which statements about putapaka are correct?",
+"s": [
+"स्नेहन पुटपाक मांस, वसा, मज्जा से",
+"रोपण स्तन्य, मधु, घृत, तिक्त से",
+"लेखन 300 वाक्"
+],
+"se": [
+"Snehana from meat, fat, marrow",
+"Ropana from milk, honey, ghee, bitters",
+"Lekhana held 300 matras"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। लेखन 100 वाक्; रोपण 300।",
+"xe": "Statements 1 and 2 are correct. Lekhana 100; ropana 300.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "stmt",
+"q": "आश्च्योतन पर कौन-से कथन सही हैं?",
+"e": "Which statements about eye drops are correct?",
+"s": [
+"रक्त-पित्त में शीतल",
+"वात-कफ में कोष्ण",
+"अति मात्रा से कोई हानि नहीं"
+],
+"se": [
+"Cool in rakta-pitta",
+"Lukewarm in vata-kapha",
+"Overdose is harmless"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अति मात्रा से कषायता, संकोच, स्फुरण।",
+"xe": "Statements 1 and 2 are correct. Overdose causes astringency, contraction, twitching.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "stmt",
+"q": "कुकूणक पर कौन-से कथन सही हैं?",
+"e": "Which statements about kukunaka are correct?",
+"s": [
+"बालकों में होता है",
+"स्तन्य प्रकोप से",
+"केवल वृद्धों में"
+],
+"se": [
+"Occurs in infants",
+"From vitiated breast milk",
+"Only in the elderly"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। यह शिशुओं का रोग है।",
+"xe": "Statements 1 and 2 are correct. It affects infants.",
+"r": "सु.उ. 19 (नयनाभिघातप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कर्णगत रोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about ear diseases are correct?",
+"s": [
+"कर्णार्श चार प्रकार के",
+"विद्रधि दो प्रकार की",
+"कर्णशोफ सात प्रकार के"
+],
+"se": [
+"Four kinds of ear polyps",
+"Two kinds of abscess",
+"Seven kinds of swelling"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। कर्णशोफ चार; अर्बुद सात।",
+"xe": "Statements 1 and 2 are correct. Swellings 4; arbudas 7.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "कृमिकर्ण पर कौन-से कथन सही हैं?",
+"e": "Which statements about krimikarna are correct?",
+"s": [
+"कृमि उत्पन्न होने से",
+"मक्खियों के अण्डे देने से",
+"केवल वायु से"
+],
+"se": [
+"From worms arising",
+"From flies laying eggs",
+"Only from vayu"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। कृमि या मक्खी अण्डों से भरा कान।",
+"xe": "Statements 1 and 2 are correct. Worms or fly eggs.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "कर्ण रोग के सामान्य पथ्य पर कौन-से कथन सही हैं?",
+"e": "Which are general rules in ear disease?",
+"s": [
+"व्यायाम न करें",
+"सिर से स्नान न करें",
+"अधिक बोलें"
+],
+"se": [
+"Avoid exercise",
+"Avoid head bath",
+"Talk a lot"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अधिक न बोलें।",
+"xe": "Statements 1 and 2 are correct. Do not talk much.",
+"r": "सु.उ. 21 (कर्णगतरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कर्णशूल, प्रणाद, बाधिर्य, क्ष्वेड पर कौन-से कथन सही हैं?",
+"e": "Which statements about these four ear diseases are correct?",
+"s": [
+"इनकी सामान्य औषध है",
+"मूत्र, अम्ल, वातघ्न क्वाथ में सिद्ध स्नेह से पूरण",
+"इनमें स्नेह वर्जित"
+],
+"se": [
+"They share a common treatment",
+"Ear-filling with oils cooked in urine, sour, vata decoctions",
+"Oils are forbidden"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। स्नेह पूरण हितकर।",
+"xe": "Statements 1 and 2 are correct. Oil filling is beneficial.",
+"r": "सु.उ. 21 (कर्णगतरोगप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "नासारोगों पर कौन-से कथन सही हैं?",
+"e": "Which statements about nasal diseases are correct?",
+"s": [
+"नासार्श चार",
+"नासाशोफ चार",
+"नासार्बुद पाँच"
+],
+"se": [
+"Four polyps",
+"Four swellings",
+"Five tumours"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। नासार्बुद सात।",
+"xe": "Statements 1 and 2 are correct. Seven tumours.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "नासारोगों के लक्षण पर कौन-से कथन सही हैं?",
+"e": "Which statements about nasal disease features are correct?",
+"s": [
+"पूतिनस्य में मुख-नासा से दुर्गन्ध",
+"नासाप्रतिनाह में नासा ढकी सी",
+"परिस्रव में नासा सूखी रहती"
+],
+"se": [
+"Putinasya: foul smell from mouth and nose",
+"Pratinaha: nose feels blocked",
+"Parisrava: nose stays dry"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। परिस्रव में स्वच्छ जल जैसा स्राव लगातार।",
+"xe": "Statements 1 and 2 are correct. Parisrava has continuous clear discharge.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "पीनस के अपथ्य पर कौन-से कथन सही हैं?",
+"e": "What should a peenasa patient avoid?",
+"s": [
+"शीतल अवगाहन, चिन्ता",
+"वेग रोध, शोक",
+"उष्ण, लघु भोजन"
+],
+"se": [
+"Cold baths, worry",
+"Suppressing urges, grief",
+"Warm light food"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। उष्ण, लघु भोजन पथ्य है।",
+"xe": "Statements 1 and 2 are correct. Warm light food is wholesome.",
+"r": "सु.उ. 24 (प्रतिश्यायप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "तर्पण स्थिति और धारण काल का मिलान करें:",
+"e": "Match the condition with tarpana duration:",
+"A": [
+"स्वस्थ",
+"कफ",
+"पित्त",
+"वात"
+],
+"Ae": [
+"Healthy",
+"Kapha",
+"Pitta",
+"Vata"
+],
+"B": [
+"800 वाक्",
+"600 वाक्",
+"1000 वाक्",
+"500 वाक्"
+],
+"Be": [
+"800 matras",
+"600 matras",
+"1000 matras",
+"500 matras"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+]
+],
+"a": 2,
+"xh": "500, 600, 800, 1000 वाक्।",
+"xe": "As in Uttara 18.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "match",
+"q": "पुटपाक और धारण काल का मिलान करें:",
+"e": "Match the putapaka with its holding time:",
+"A": [
+"लेखन",
+"स्नेहन",
+"रोपण",
+"स्वस्थ तर्पण"
+],
+"Ae": [
+"Lekhana",
+"Snehana",
+"Ropana",
+"Tarpana, healthy"
+],
+"B": [
+"200 वाक्",
+"500 वाक्",
+"100 वाक्",
+"300 वाक्"
+],
+"Be": [
+"200 matras",
+"500 matras",
+"100 matras",
+"300 matras"
+],
+"o": [
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+]
+],
+"a": 3,
+"xh": "लेखन 100, स्नेहन 200, रोपण 300; तर्पण 500।",
+"xe": "As in Uttara 18.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "match",
+"q": "अङ्ग और रोग संख्या का मिलान करें:",
+"e": "Match the organ with its number of diseases:",
+"A": [
+"नेत्र",
+"कर्ण",
+"नासा",
+"दृष्टि"
+],
+"Ae": [
+"Eye",
+"Ear",
+"Nose",
+"Drishti"
+],
+"B": [
+"12",
+"76",
+"31",
+"28"
+],
+"Be": [
+"12",
+"76",
+"31",
+"28"
+],
+"o": [
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+]
+],
+"a": 3,
+"xh": "नेत्र 76, कर्ण 28, नासा 31, दृष्टि 12।",
+"xe": "As in Uttara 1, 7, 20, 22.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "नासारोग और लक्षण का मिलान करें:",
+"e": "Match the nasal disease with its feature:",
+"A": [
+"पूयरक्त",
+"क्षवथु",
+"पूतिनस्य",
+"नासापाक"
+],
+"Ae": [
+"Puyarakta",
+"Kshavathu",
+"Putinasya",
+"Nasapaka"
+],
+"B": [
+"विक्लेद, कोथ",
+"रक्त मिला पूय",
+"बार-बार छींक",
+"मुख-नासा दुर्गन्ध"
+],
+"Be": [
+"Moist rot",
+"Blood-mixed pus",
+"Repeated sneezing",
+"Foul smell"
+],
+"o": [
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 2,
+"xh": "सु.उ. 22 के अनुसार।",
+"xe": "As in Uttara 22.",
+"r": "सु.उ. 22 (नासागतरोगविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "कर्णरोग और लक्षण का मिलान करें:",
+"e": "Match the ear disease with its feature:",
+"A": [
+"प्रणाद",
+"कर्णप्रतिनाह",
+"कृमिकर्ण",
+"कर्णार्बुद"
+],
+"Ae": [
+"Pranada",
+"Karnapratinaha",
+"Krimikarna",
+"Karnarbuda"
+],
+"B": [
+"पिघला कर्णविट् नासा-मुख में",
+"विविध शब्द सुनना",
+"सात प्रकार",
+"कृमि या मक्खी अण्डे"
+],
+"Be": [
+"Liquefied wax to nose-mouth",
+"Hearing noises",
+"Seven kinds",
+"Worms or fly eggs"
+],
+"o": [
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+]
+],
+"a": 2,
+"xh": "सु.उ. 20 के अनुसार।",
+"xe": "As in Uttara 20.",
+"r": "सु.उ. 20 (कर्णगतरोगविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "तर्पण में वातज नेत्ररोग में सबसे अधिक काल धारण होता है।",
+"Ae": "In tarpana, vataja eye disease needs the longest holding time.",
+"R": "वात रूक्ष है और अधिक स्नेहन चाहता है।",
+"Re": "Vata is dry and needs more oleation.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अति मात्रा आश्च्योतन से नेत्र में संकोच और स्फुरण होता है।",
+"Ae": "Excess eye drops cause contraction and twitching.",
+"R": "हीन मात्रा दोषों का अत्यधिक उत्क्लेश करती है।",
+"Re": "Too small a dose greatly stirs the doshas.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता।",
+"xe": "Both true but R does not explain A.",
+"r": "सु.उ. 18 (क्रियाकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कर्ण रोगी को सिर से स्नान करना चाहिए।",
+"Ae": "An ear patient should take a head bath.",
+"R": "कर्ण रोगों में घृतपान और ब्रह्मचर्य हितकर है।",
+"Re": "Ghee and celibacy are good in ear disease.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 21 (कर्णगतरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दीप्त नासारोग में शीतल-मधुर विधान हितकर है।",
+"Ae": "Cool sweet measures help dipta nasal disease.",
+"R": "दीप्त पित्तज रोग है।",
+"Re": "Dipta is a pitta disease.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 23 (नासागतरोगप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "लिङ्गनाश वेध के बाद तुरन्त गुरु भोजन करना चाहिए।",
+"Ae": "Heavy food should be eaten right after couching.",
+"R": "वेध के बाद दस दिन संयम और फिर लघु अन्न कहा गया है।",
+"Re": "Ten days' restraint then light food is advised.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.उ. 17 (दृष्टिगतरोगप्रतिषेध)"
+}
+]
+}

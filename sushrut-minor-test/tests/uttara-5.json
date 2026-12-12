@@ -1,0 +1,1654 @@
+{
+"id": "uttara-5",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 5,
+"chapters": [
+33,
+40
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "अन्धपूतना में अवसेचन हेतु किसके पत्तों का क्वाथ कहा गया है?",
+"e": "For affusion in andhaputana, a decoction of leaves of which trees is advised?",
+"o": [
+[
+"अम्ल वृक्ष",
+"Sour trees"
+],
+[
+"मधुर वृक्ष",
+"Sweet trees"
+],
+[
+"क्षीरी वृक्ष",
+"Latex trees"
+],
+[
+"तिक्त वृक्ष",
+"Bitter trees"
+]
+],
+"a": 3,
+"xh": "तिक्त वृक्षों के पत्तों का क्वाथ अवसेचन में।",
+"xe": "Decoction of bitter-tree leaves.",
+"r": "सु.उ. 33 (अन्धपूतनाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अन्धपूतना में धूपन हेतु पुराना कौन-सा वस्त्र कहा गया है?",
+"e": "Which old cloth is used for fumigation in andhaputana?",
+"o": [
+[
+"भिक्षु संघाटी",
+"Monk's robe"
+],
+[
+"ऊनी कम्बल",
+"Woollen blanket"
+],
+[
+"लाल ध्वज",
+"Red flag"
+],
+[
+"रेशमी वस्त्र",
+"Silk cloth"
+]
+],
+"a": 0,
+"xh": "मुर्गे की विष्ठा, केश, चर्म, सर्प त्वचा और पुरानी भिक्षु संघाटी।",
+"xe": "Cock droppings, hair, skin, snake slough and old monk's robe.",
+"r": "सु.उ. 33 (अन्धपूतनाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "शीतपूतना में तैल पकाने हेतु कौन-सा मूत्र कहा गया है?",
+"e": "Which urine is used to cook oil in shitaputana?",
+"o": [
+[
+"बकरी और गौ का मूत्र",
+"Goat and cow urine"
+],
+[
+"अश्व मूत्र",
+"Horse urine"
+],
+[
+"हाथी मूत्र",
+"Elephant urine"
+],
+[
+"ऊँट मूत्र",
+"Camel urine"
+]
+],
+"a": 0,
+"xh": "बकरी का मूत्र, गोमूत्र, मुस्ता, देवदारु, कुष्ठ, सर्वगन्ध।",
+"xe": "Goat and cow urine with musta, devadaru, kushtha.",
+"r": "सु.उ. 34 (शीतपूतनाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "शीतपूतना में बालक का स्नान कहाँ उपदिष्ट है?",
+"e": "Where is the child bathed in shitaputana?",
+"o": [
+[
+"जलाशय के किनारे",
+"At the bank of a water body"
+],
+[
+"चौराहे पर",
+"At a crossroads"
+],
+[
+"श्मशान में",
+"At a cremation ground"
+],
+[
+"गोष्ठ में",
+"In a cowshed"
+]
+],
+"a": 0,
+"xh": "जलाशय के किनारे स्नान।",
+"xe": "Bath at the bank of a water body.",
+"r": "सु.उ. 34 (शीतपूतनाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "शीतपूतना देवी को कौन-सा उपहार कहा गया है?",
+"e": "What offering is given to the shitaputana deity?",
+"o": [
+[
+"पायस",
+"Payasa"
+],
+[
+"दूध और मधु",
+"Milk and honey"
+],
+[
+"वारुणी और रक्त",
+"Varuni and blood"
+],
+[
+"फूल और फल",
+"Flowers and fruits"
+]
+],
+"a": 2,
+"xh": "वारुणी और रक्त उपहार।",
+"xe": "Varuni (liquor) and blood.",
+"r": "सु.उ. 34 (शीतपूतनाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "मुखमण्डिका में बलि कहाँ दी जाती है?",
+"e": "Where is the bali offered in mukhamandika?",
+"o": [
+[
+"गोष्ठ के बीच",
+"In the middle of a cowshed"
+],
+[
+"नदी तट पर",
+"At a river bank"
+],
+[
+"घर के भीतर",
+"Inside the house"
+],
+[
+"चौराहे पर",
+"At a crossroads"
+]
+],
+"a": 0,
+"xh": "गोष्ठ के बीच बलि; वहीं मन्त्र पूत जल से स्नान।",
+"xe": "Bali in the cowshed; bath there too.",
+"r": "सु.उ. 35 (मुखमण्डिकाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "मुखमण्डिका में धारण हेतु किसकी जिह्वाएँ कही गई हैं?",
+"e": "Whose tongues are worn as amulets in mukhamandika?",
+"o": [
+[
+"मछली, मेंढक, कछुआ",
+"Fish, frog, tortoise"
+],
+[
+"मोर, कौआ, तोता",
+"Peacock, crow, parrot"
+],
+[
+"चाष, चीरल्ली, सर्प",
+"Chasha, chiralli, snake"
+],
+[
+"गाय, बकरी, भेड़",
+"Cow, goat, sheep"
+]
+],
+"a": 2,
+"xh": "चाष, चीरल्ली, सर्प की जिह्वाएँ।",
+"xe": "Tongues of chasha, chiralli, snake.",
+"r": "सु.उ. 35 (मुखमण्डिकाप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "नैगमेष के परिषेक में कौन-सा द्रव्य समूह कहा गया है?",
+"e": "Which set is used for affusion in naigamesha?",
+"o": [
+[
+"कपित्थ, सुवहा, बिम्बी",
+"Kapittha, suvaha, bimbi"
+],
+[
+"बिल्व, अग्निमन्थ, पूतीक",
+"Bilva, agnimantha, putika"
+],
+[
+"निम्ब, पटोल, वासा",
+"Nimba, patola, vasa"
+],
+[
+"अर्क, स्नुही, करवीर",
+"Arka, snuhi, karavira"
+]
+],
+"a": 1,
+"xh": "बिल्व, अग्निमन्थ, पूतीक; बीज सहित सुरा और धान्याम्ल भी।",
+"xe": "Bilva, agnimantha, putika.",
+"r": "सु.उ. 36 (नैगमेषप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार बालग्रह कितने हैं?",
+"e": "How many balagrahas does Sushruta describe?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+],
+[
+"9",
+"9"
+]
+],
+"a": 3,
+"xh": "स्कन्द आदि नौ ग्रह।",
+"xe": "Nine grahas starting with Skanda.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "one",
+"q": "नैगमेष ग्रह किसके द्वारा रचा गया?",
+"e": "Who created the naigamesha graha?",
+"o": [
+[
+"अग्नि",
+"Agni"
+],
+[
+"शिव",
+"Shiva"
+],
+[
+"कृत्तिका",
+"Krittikas"
+],
+[
+"पार्वती",
+"Parvati"
+]
+],
+"a": 3,
+"xh": "नैगमेष पार्वती द्वारा रचा गया, मेष मुख वाला।",
+"xe": "Created by Parvati, ram-faced.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "one",
+"q": "स्कन्दापस्मार ग्रह का दूसरा नाम क्या है?",
+"e": "What is the other name of skandapasmara?",
+"o": [
+[
+"षडानन",
+"Shadanana"
+],
+[
+"गुह",
+"Guha"
+],
+[
+"कुमार",
+"Kumara"
+],
+[
+"विशाख",
+"Vishakha"
+]
+],
+"a": 3,
+"xh": "अग्नि द्वारा रचा, स्कन्द का सखा, विशाख भी कहलाता है।",
+"xe": "Made by Agni, called Vishakha.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "one",
+"q": "स्कन्द ग्रह किसके द्वारा रचा गया?",
+"e": "Who created the skanda graha?",
+"o": [
+[
+"त्रिपुरारि (शिव)",
+"Tripurari (Shiva)"
+],
+[
+"वरुण",
+"Varuna"
+],
+[
+"गङ्गा",
+"Ganga"
+],
+[
+"पार्वती",
+"Parvati"
+]
+],
+"a": 0,
+"xh": "स्कन्द त्रिपुरारि देव द्वारा रचा; दूसरा नाम 'कुमार'।",
+"xe": "Created by Shiva; also called Kumara.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "one",
+"q": "किस ग्रह से ग्रस्त बालक में विकलता या मरण निश्चित माना गया?",
+"e": "In which graha is deformity or death considered certain?",
+"o": [
+[
+"पूतना",
+"Putana"
+],
+[
+"स्कन्दग्रह",
+"Skanda graha"
+],
+[
+"रेवती",
+"Revati"
+],
+[
+"शकुनी",
+"Shakuni"
+]
+],
+"a": 1,
+"xh": "स्कन्दग्रह में विकलता या मरण निश्चित।",
+"xe": "In skanda graha deformity or death is certain.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार योनिव्यापद् कितनी हैं?",
+"e": "How many yonivyapads does Sushruta describe?",
+"o": [
+[
+"24",
+"24"
+],
+[
+"8",
+"8"
+],
+[
+"20",
+"20"
+],
+[
+"10",
+"10"
+]
+],
+"a": 2,
+"xh": "योनि की बीस व्यापद् कही गईं।",
+"xe": "Twenty yonivyapads.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "one",
+"q": "फेन युक्त रज कठिनाई से छोड़ने वाली योनि कौन-सी है?",
+"e": "Which yoni expels frothy menstrual blood with difficulty?",
+"o": [
+[
+"वामिनी",
+"Vamini"
+],
+[
+"फलिनी",
+"Phalini"
+],
+[
+"विप्लुता",
+"Vipluta"
+],
+[
+"उदावर्ता",
+"Udavarta"
+]
+],
+"a": 3,
+"xh": "उदावर्ता फेन युक्त रज कठिनाई से छोड़ती है।",
+"xe": "Udavarta.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "one",
+"q": "नष्ट आर्तव वाली योनिव्यापद् कौन-सी है?",
+"e": "Which yonivyapad has lost menstruation?",
+"o": [
+[
+"परिप्लुता",
+"Paripluta"
+],
+[
+"वन्ध्या",
+"Vandhya"
+],
+[
+"कर्णिनी",
+"Karnini"
+],
+[
+"अत्यानन्दा",
+"Atyananda"
+]
+],
+"a": 1,
+"xh": "नष्ट आर्तव वाली वन्ध्या।",
+"xe": "Vandhya.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "one",
+"q": "रक्तस्राव से टिके-टिके गर्भ को नष्ट करने वाली योनि कौन-सी है?",
+"e": "Which yoni destroys each settled pregnancy by bleeding?",
+"o": [
+[
+"पुत्रघ्नी",
+"Putraghni"
+],
+[
+"स्रंसिनी",
+"Sramsini"
+],
+[
+"लोहितक्षरा",
+"Lohitakshara"
+],
+[
+"वामिनी",
+"Vamini"
+]
+],
+"a": 0,
+"xh": "पुत्रघ्नी।",
+"xe": "Putraghni.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "one",
+"q": "आर्तव रहित, स्तन रहित योनिव्यापद् कौन-सी है?",
+"e": "Which yonivyapad has no menses and no breasts?",
+"o": [
+[
+"महती",
+"Mahati"
+],
+[
+"षण्डी",
+"Shandhi"
+],
+[
+"सूचीवक्त्रा",
+"Suchivaktra"
+],
+[
+"अचरणा",
+"Acharana"
+]
+],
+"a": 1,
+"xh": "षण्डी — आर्तव और स्तन रहित।",
+"xe": "Shandhi.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "one",
+"q": "योनिव्यापद् में प्रतिदिन प्रातः किसका रस सेवन कहा गया है?",
+"e": "Juice of what is to be taken every morning in yonivyapad?",
+"o": [
+[
+"गुडूची",
+"Guduchi"
+],
+[
+"आमलकी",
+"Amalaki"
+],
+[
+"लहसुन",
+"Garlic"
+],
+[
+"इक्षु",
+"Sugarcane"
+]
+],
+"a": 2,
+"xh": "प्रतिदिन प्रातः लहसुन का रस; दूध-मांस रस प्रधान आहार।",
+"xe": "Garlic juice each morning.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार ज्वर के कितने भेद हैं?",
+"e": "How many types of jvara does Sushruta describe?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+],
+[
+"13",
+"13"
+]
+],
+"a": 0,
+"xh": "वात, पित्त, कफ, द्वन्द्व (3), सन्निपात, आगन्तु: आठ।",
+"xe": "Eight types.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "चातुर्थक ज्वर किस धातु में स्थित माना गया है?",
+"e": "Chaturthaka fever lies in which dhatu?",
+"o": [
+[
+"मांस",
+"Mamsa"
+],
+[
+"मेद",
+"Meda"
+],
+[
+"अस्थि-मज्जा",
+"Bone and marrow"
+],
+[
+"रस",
+"Rasa"
+]
+],
+"a": 2,
+"xh": "चातुर्थक अस्थि-मज्जा में।",
+"xe": "In bone and marrow.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "नवज्वर (तरुण ज्वर) में दूध का प्रभाव कैसा कहा गया है?",
+"e": "How does milk act in fresh (taruna) fever?",
+"o": [
+[
+"अमृत समान",
+"Like nectar"
+],
+[
+"केवल पित्त शामक",
+"Only calms pitta"
+],
+[
+"निष्प्रभावी",
+"No effect"
+],
+[
+"विष समान मारता है",
+"Kills like poison"
+]
+],
+"a": 3,
+"xh": "जीर्ण ज्वर में दूध हित, तरुण ज्वर में विष समान।",
+"xe": "Good in chronic, poison in fresh fever.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कफ-वात ज्वर में पीने हेतु कौन-सा जल हित है?",
+"e": "Which water is good to drink in kapha-vata fever?",
+"o": [
+[
+"नारिकेल जल",
+"Coconut water"
+],
+[
+"उष्ण जल",
+"Warm water"
+],
+[
+"इक्षु रस",
+"Cane juice"
+],
+[
+"शीत जल",
+"Cold water"
+]
+],
+"a": 1,
+"xh": "कफ-वात ज्वर में उष्ण जल।",
+"xe": "Warm water.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने अतीसार के कितने भेद कहे?",
+"e": "How many types of atisara does Sushruta describe?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"6",
+"6"
+],
+[
+"4",
+"4"
+]
+],
+"a": 2,
+"xh": "वात, पित्त, कफ, सन्निपात, शोक, आम: छह।",
+"xe": "Six types.",
+"r": "सु.उ. 40 (अतीसारप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "आम मल की पहचान क्या है?",
+"e": "How is ama stool recognised?",
+"o": [
+[
+"गन्ध रहित होता है",
+"It is odourless"
+],
+[
+"जल में डूब जाता है",
+"It sinks in water"
+],
+[
+"सूखा होता है",
+"It is dry"
+],
+[
+"जल में तैरता है",
+"It floats"
+]
+],
+"a": 1,
+"xh": "आम मल जल में डूबता है।",
+"xe": "Ama stool sinks.",
+"r": "सु.उ. 40 (अतीसारप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अन्धपूतना चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about andhaputana treatment are correct?",
+"s": [
+"गात्रों पर सर्वगन्ध प्रदेह",
+"नेत्रों पर शीतल प्रदेह",
+"नेत्रों पर तीक्ष्ण अञ्जन"
+],
+"se": [
+"Sarvagandha paste on the body",
+"Cool paste on the eyes",
+"Sharp collyrium in the eyes"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। नेत्रों पर शीतल प्रदेह कहा गया।",
+"xe": "Statements 1 and 2 are correct. Cool paste on the eyes.",
+"r": "सु.उ. 33 (अन्धपूतनाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अन्धपूतना में धारण हेतु कौन-से द्रव्य कहे गए?",
+"e": "Which herbs are worn as amulets in andhaputana?",
+"s": [
+"कुक्कुटी, मर्कटी",
+"शिम्बी, अनन्ता",
+"वचा, जटिला"
+],
+"se": [
+"Kukkuti, markati",
+"Shimbi, ananta",
+"Vacha, jatila"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। वचा, जटिला नैगमेष में।",
+"xe": "Statements 1 and 2 are correct. Vacha, jatila are for naigamesha.",
+"r": "सु.उ. 33 (अन्धपूतनाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "शीतपूतना चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about shitaputana treatment are correct?",
+"s": [
+"कपित्थ, बिल्व आदि से परिषेक",
+"गृध्र-उलूक विष्ठा, निम्ब पत्र से धूपन",
+"गोष्ठ के बीच पायस बलि"
+],
+"se": [
+"Affusion with kapittha, bilva etc.",
+"Fumigation with vulture-owl droppings, neem",
+"Payasa bali in a cowshed"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। गोष्ठ में पायस बलि मुखमण्डिका में।",
+"xe": "Statements 1 and 2 are correct. Cowshed payasa is mukhamandika.",
+"r": "सु.उ. 34 (शीतपूतनाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "मुखमण्डिका चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about mukhamandika treatment are correct?",
+"s": [
+"भृङ्ग वृक्ष स्वरस से तैल-वसा अभ्यञ्जन",
+"लघु पञ्चमूल में घृत पाक",
+"केवल वमन"
+],
+"se": [
+"Oil-fat from bhringa juices for massage",
+"Ghee cooked with laghu panchamula",
+"Only emesis"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। वमन का निर्देश नहीं।",
+"xe": "Statements 1 and 2 are correct. No emesis.",
+"r": "सु.उ. 35 (मुखमण्डिकाप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "नैगमेष चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about naigamesha treatment are correct?",
+"s": [
+"वचा, वयःस्था, गोलोमी, जटिला धारण",
+"सिद्धार्थक, वचा, हिङ्गु से धूपन",
+"केवल शीत जल स्नान"
+],
+"se": [
+"Wear vacha, vayahstha, golomi, jatila",
+"Fumigate with mustard, vacha, hingu",
+"Only cold baths"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। धारण और धूपन दोनों कहे गए।",
+"xe": "Statements 1 and 2 are correct. Amulets and fumigation are given.",
+"r": "सु.उ. 36 (नैगमेषप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "ग्रह उत्पत्ति पर कौन-से कथन सही हैं?",
+"e": "Which statements about the origin of grahas are correct?",
+"s": [
+"गुह की रक्षा हेतु रचे गए",
+"कृत्तिका, उमा, अग्नि, शिव द्वारा रचित",
+"वरुण द्वारा रचित"
+],
+"se": [
+"Created to protect Guha",
+"Made by Krittikas, Uma, Agni, Shiva",
+"Made by Varuna"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वरुण का उल्लेख नहीं।",
+"xe": "Statements 1 and 2 are correct. Varuna is not named.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "stmt",
+"q": "ग्रहों की वृत्ति (जीविका) किन घरों के बालकों में कही गई?",
+"e": "In which homes' children were the grahas given their living?",
+"s": [
+"जहाँ देव-पितर नहीं पूजे जाते",
+"आचार-शौच से निवृत्त घर",
+"सदाचारी, पूजा करने वाले घर"
+],
+"se": [
+"Where gods and ancestors are not worshipped",
+"Homes without conduct and cleanliness",
+"Pious, worshipping homes"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। अशुद्ध, अपूजक घरों में।",
+"xe": "Statements 1 and 2 are correct. In impure, non-worshipping homes.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "stmt",
+"q": "योनिव्यापद् के कारण पर कौन-से कथन सही हैं?",
+"e": "Which are causes of yonivyapad?",
+"s": [
+"मिथ्याचार",
+"दूषित आर्तव, बीज दोष",
+"दैव"
+],
+"se": [
+"Wrong conduct",
+"Vitiated artava, seed defect",
+"Fate (daiva)"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। मिथ्याचार, दूषित आर्तव, बीज दोष और दैव।",
+"xe": "All three statements are correct. All four causes are named.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "वातज योनिव्यापद् कौन-सी हैं?",
+"e": "Which are vataja yonivyapads?",
+"s": [
+"उदावर्ता, वन्ध्या",
+"विप्लुता, परिप्लुता, वातला",
+"अत्यानन्दा, कर्णिनी"
+],
+"se": [
+"Udavarta, vandhya",
+"Vipluta, paripluta, vatala",
+"Atyananda, karnini"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। अत्यानन्दा, कर्णिनी कफज।",
+"xe": "Statements 1 and 2 are correct. Atyananda, karnini are kaphaja.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "पित्तज योनिव्यापद् कौन-सी हैं?",
+"e": "Which are pittaja yonivyapads?",
+"s": [
+"लोहितक्षरा, वामिनी",
+"स्रंसिनी, पुत्रघ्नी, पित्तला",
+"षण्डी, महती"
+],
+"se": [
+"Lohitakshara, vamini",
+"Sramsini, putraghni, pittala",
+"Shandhi, mahati"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। षण्डी, महती त्रिदोषज।",
+"xe": "Statements 1 and 2 are correct. Shandhi, mahati are tridoshaja.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "योनिव्यापद् चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about yonivyapad treatment are correct?",
+"s": [
+"विशेषकर उत्तरबस्ति",
+"दुर्गन्धित योनि में पञ्च कषाय चूर्ण पूरण",
+"कर्णिनी में शोधन वर्ति"
+],
+"se": [
+"Especially uttara basti",
+"Fill foul yoni with five astringent powders",
+"Cleansing wick in karnini"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। तीनों कथन सही।",
+"xe": "All three statements are correct. All three are correct.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "विषम ज्वर के स्थान पर कौन-से कथन सही हैं?",
+"e": "Which statements about the seats of vishama jvara are correct?",
+"s": [
+"सतत रस-रक्त में",
+"अन्येद्युष्क मांस में",
+"तृतीयक अस्थि में"
+],
+"se": [
+"Satata in rasa-rakta",
+"Anyedyushka in mamsa",
+"Tritiyaka in bone"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। तृतीयक मेद में; चातुर्थक अस्थि-मज्जा में।",
+"xe": "Statements 1 and 2 are correct. Tritiyaka is in meda.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "ज्वर में लङ्घन पर कौन-से कथन सही हैं?",
+"e": "Which statements about fasting in fever are correct?",
+"s": [
+"वातज ज्वर में लङ्घन नहीं",
+"क्षयज और मानस ज्वर में लङ्घन नहीं",
+"सभी ज्वरों में लङ्घन अनिवार्य"
+],
+"se": [
+"No fasting in vataja fever",
+"No fasting in kshayaja and mental fever",
+"Fasting is compulsory in all fevers"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। वात, क्षय, मानस ज्वर में लङ्घन वर्जित।",
+"xe": "Statements 1 and 2 are correct. Avoided in vata, kshaya, mental fever.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "ज्वर में वर्जित कर्म कौन-से हैं?",
+"e": "What is to be avoided in fever?",
+"s": [
+"स्नान, अभ्यङ्ग",
+"दिवास्वप्न, व्यायाम",
+"लघु भोजन"
+],
+"se": [
+"Bathing, massage",
+"Day sleep, exercise",
+"Light food"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। लघु भोजन हित है।",
+"xe": "Statements 1 and 2 are correct. Light food is good.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अतीसार चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about atisara treatment are correct?",
+"s": [
+"पहले लङ्घन",
+"फिर पाचन और यवागू",
+"आम अवस्था में तुरन्त स्तम्भन"
+],
+"se": [
+"First fasting",
+"Then digestives and gruel",
+"Immediate astringents in ama stage"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। आम में स्तम्भन नहीं।",
+"xe": "Statements 1 and 2 are correct. No astringents in ama.",
+"r": "सु.उ. 40 (अतीसारप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "बालग्रह और परिषेक द्रव्य का मिलान करें:",
+"e": "Match the graha with its affusion herbs:",
+"A": [
+"अन्धपूतना",
+"शीतपूतना",
+"मुखमण्डिका",
+"नैगमेष"
+],
+"Ae": [
+"Andhaputana",
+"Shitaputana",
+"Mukhamandika",
+"Naigamesha"
+],
+"B": [
+"तर्कारी, वांशी, एरण्ड",
+"कपित्थ, सुवहा, बिम्बी",
+"तिक्त वृक्ष पत्र",
+"अग्निमन्थ, पूतीक"
+],
+"Be": [
+"Tarkari, vamshi, eranda",
+"Kapittha, suvaha, bimbi",
+"Bitter-tree leaves",
+"Agnimantha, putika"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+]
+],
+"a": 2,
+"xh": "सु.उ. 33–36 के अनुसार।",
+"xe": "As in Uttara 33–36.",
+"r": "सु.उ. 33 (अन्धपूतनाप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "ग्रह और रचयिता का मिलान करें:",
+"e": "Match the graha with its creator:",
+"A": [
+"नैगमेष",
+"स्कन्दापस्मार",
+"स्कन्द",
+"स्त्री रूप ग्रह"
+],
+"Ae": [
+"Naigamesha",
+"Skandapasmara",
+"Skanda",
+"Female grahas"
+],
+"B": [
+"गङ्गा, उमा, कृत्तिका",
+"अग्नि",
+"त्रिपुरारि (शिव)",
+"पार्वती"
+],
+"Be": [
+"Ganga, Uma, Krittikas",
+"Agni",
+"Shiva",
+"Parvati"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+]
+],
+"a": 3,
+"xh": "सु.उ. 37 के अनुसार।",
+"xe": "As in Uttara 37.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "match",
+"q": "योनिव्यापद् और लक्षण का मिलान करें:",
+"e": "Match the yonivyapad with its feature:",
+"A": [
+"विप्लुता",
+"परिप्लुता",
+"अत्यानन्दा",
+"सूचीवक्त्रा"
+],
+"Ae": [
+"Vipluta",
+"Paripluta",
+"Atyananda",
+"Suchivaktra"
+],
+"B": [
+"मैथुन से सन्तोष नहीं",
+"नित्य वेदना",
+"मैथुन में अति पीड़ा",
+"अति संकुचित"
+],
+"Be": [
+"No satisfaction in coitus",
+"Constant pain",
+"Severe pain in coitus",
+"Very narrow"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 2,
+"xh": "सु.उ. 38 के अनुसार।",
+"xe": "As in Uttara 38.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "match",
+"q": "विषम ज्वर और स्थान का मिलान करें:",
+"e": "Match the vishama jvara with its seat:",
+"A": [
+"सतत",
+"अन्येद्युष्क",
+"तृतीयक",
+"चातुर्थक"
+],
+"Ae": [
+"Satata",
+"Anyedyushka",
+"Tritiyaka",
+"Chaturthaka"
+],
+"B": [
+"रस-रक्त",
+"मांस",
+"अस्थि-मज्जा",
+"मेद"
+],
+"Be": [
+"Rasa-rakta",
+"Mamsa",
+"Bone-marrow",
+"Meda"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "सु.उ. 39 के अनुसार।",
+"xe": "As in Uttara 39.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "ज्वर में दोष और पाचन का मिलान करें:",
+"e": "Match the fever dosha with its digestive:",
+"A": [
+"वातज",
+"पित्तज",
+"कफज",
+"पूर्वरूप"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kaphaja",
+"Prodrome"
+],
+"B": [
+"पिप्पल्यादि",
+"अच्छ घृत पान",
+"मुस्ता, कटुकी, इन्द्रयव मधु सहित",
+"पञ्चमूल"
+],
+"Be": [
+"Pippalyadi",
+"Clear ghee",
+"Musta, katuki, indrayava with honey",
+"Panchamula"
+],
+"o": [
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+]
+],
+"a": 2,
+"xh": "सु.उ. 39 के अनुसार।",
+"xe": "As in Uttara 39.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "ग्रह कुछ घरों के बालकों को ही ग्रहण करते हैं।",
+"Ae": "Grahas seize children only of certain homes.",
+"R": "शिव ने उनकी वृत्ति अपूजक, अशुद्ध घरों के बालकों में तय की।",
+"Re": "Shiva fixed their living in impure, non-worshipping homes.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 37 (ग्रहोत्पत्ति)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "नवज्वर (तरुण ज्वर) में दूध देना चाहिए।",
+"Ae": "Milk should be given in fresh fever.",
+"R": "जीर्ण ज्वर में दूध हितकर है।",
+"Re": "Milk is beneficial in chronic fever.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत (तरुण ज्वर में दूध विष समान), R सही।",
+"xe": "A false, R true.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "आम अतीसार में पहले लङ्घन कराना चाहिए।",
+"Ae": "Fasting comes first in ama atisara.",
+"R": "लङ्घन से आम का पाचन होता है।",
+"Re": "Fasting digests ama.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 40 (अतीसारप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "योनिव्यापद् में उत्तरबस्ति विशेष रूप से दी जाती है।",
+"Ae": "Uttara basti is especially given in yonivyapad.",
+"R": "योनिव्यापद् केवल दैव से होती हैं।",
+"Re": "Yonivyapads arise only from fate.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही; R गलत (मिथ्याचार, आर्तव, बीज दोष भी कारण)।",
+"xe": "A true, R false.",
+"r": "सु.उ. 38 (योनिव्यापत्प्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "ज्वर के पूर्वरूप में अच्छ घृत पिलाया जाता है।",
+"Ae": "Clear ghee is given in the prodrome of fever.",
+"R": "ज्वर में स्नान और व्यायाम वर्जित हैं।",
+"Re": "Bathing and exercise are forbidden in fever.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही पर R, A की व्याख्या नहीं।",
+"xe": "Both true, R does not explain A.",
+"r": "सु.उ. 39 (ज्वरप्रतिषेध)"
+}
+]
+}

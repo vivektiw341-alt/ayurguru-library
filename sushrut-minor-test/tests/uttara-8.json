@@ -1,0 +1,1654 @@
+{
+"id": "uttara-8",
+"sthana": "उत्तर तंत्र",
+"en": "Uttara Tantra",
+"test": 8,
+"chapters": [
+57,
+66
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार अरोचक (भक्तोपघात) कितने प्रकार का है?",
+"e": "How many types of arochaka does Sushruta describe?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"7",
+"7"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+]
+],
+"a": 3,
+"xh": "वात, पित्त, कफ, सर्व और चित्त विपर्यय से पाँच।",
+"xe": "Five.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "मुख तिक्तता, हृदय दाह-चोष किस अरोचक में?",
+"e": "Bitter mouth with burning in the chest is which arochaka?",
+"o": [
+[
+"पित्तज",
+"Pittaja"
+],
+[
+"कफज",
+"Kaphaja"
+],
+[
+"मानस",
+"Manasa"
+],
+[
+"वातज",
+"Vataja"
+]
+],
+"a": 0,
+"xh": "पित्तकृत अरोचक।",
+"xe": "Pittaja.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "वातज अरोचक में वमन किसके जल से कराते हैं?",
+"e": "In vataja arochaka emesis is given with water of?",
+"o": [
+[
+"वचा",
+"Vacha"
+],
+[
+"मदनफल",
+"Madanaphala"
+],
+[
+"निम्ब",
+"Neem"
+],
+[
+"गुड़",
+"Jaggery"
+]
+],
+"a": 0,
+"xh": "वात में वचा जल से वमन।",
+"xe": "Vacha water.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "कफज अरोचक में वमन किसके जल से कराते हैं?",
+"e": "In kaphaja arochaka emesis is given with water of?",
+"o": [
+[
+"निम्ब",
+"Neem"
+],
+[
+"वचा",
+"Vacha"
+],
+[
+"इक्षु",
+"Sugarcane"
+],
+[
+"गुड़",
+"Jaggery"
+]
+],
+"a": 0,
+"xh": "कफज में निम्ब जल से वमन।",
+"xe": "Neem water.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मूत्राघात कितने हैं?",
+"e": "How many mutraghatas does Sushruta describe?",
+"o": [
+[
+"13",
+"13"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"20",
+"20"
+]
+],
+"a": 2,
+"xh": "बारह मूत्राघात।",
+"xe": "Twelve.",
+"r": "सु.उ. 58 (मूत्राघातप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मूत्रकृच्छ्र कितने प्रकार का है?",
+"e": "How many types of mutrakricchra does Sushruta describe?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"6",
+"6"
+],
+[
+"5",
+"5"
+]
+],
+"a": 0,
+"xh": "वात, पित्त, कफ, सर्व, अभिघात, शकृत्, अश्मरी, शर्करा: आठ।",
+"xe": "Eight.",
+"r": "सु.उ. 59 (मूत्रकृच्छ्रप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "मूत्रकृच्छ्र में आठवाँ अति कष्टकर किससे है?",
+"e": "The eighth, very painful mutrakricchra is due to?",
+"o": [
+[
+"अभिघात",
+"Injury"
+],
+[
+"अश्मरी",
+"Ashmari"
+],
+[
+"शर्करा",
+"Sharkara (gravel)"
+],
+[
+"शकृत्",
+"Faeces"
+]
+],
+"a": 2,
+"xh": "आठवाँ शर्करा से।",
+"xe": "Sharkara.",
+"r": "सु.उ. 59 (मूत्रकृच्छ्रप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "अमानुष ग्रह कितने प्रकार के कहे गए?",
+"e": "How many kinds of non-human grahas are described?",
+"o": [
+[
+"9",
+"9"
+],
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xh": "देव, असुर, गन्धर्व, यक्ष, पितर, नाग, राक्षस, पिशाच: आठ।",
+"xe": "Eight.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "गीत-गन्ध-माला प्रिय, नदी तट-वन में रहने वाला किस ग्रह से पीड़ित है?",
+"e": "Fond of song, scent, garlands, living by rivers and forests: which graha?",
+"o": [
+[
+"पिशाच",
+"Pishacha"
+],
+[
+"राक्षस",
+"Rakshasa"
+],
+[
+"यक्ष",
+"Yaksha"
+],
+[
+"गन्धर्व",
+"Gandharva"
+]
+],
+"a": 3,
+"xh": "गन्धर्व ग्रह पीड़ित।",
+"xe": "Gandharva.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "देवग्रह किस तिथि को आक्रमण करते हैं?",
+"e": "On which day does the deva graha attack?",
+"o": [
+[
+"अमावस्या",
+"New moon"
+],
+[
+"अष्टमी",
+"Eighth day"
+],
+[
+"पञ्चमी",
+"Fifth day"
+],
+[
+"पूर्णिमा",
+"Full moon"
+]
+],
+"a": 3,
+"xh": "देवग्रह पूर्णिमा को।",
+"xe": "Full moon.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "नाग ग्रह किस तिथि को आक्रमण करते हैं?",
+"e": "On which day does the naga graha attack?",
+"o": [
+[
+"अष्टमी",
+"Eighth day"
+],
+[
+"पूर्णिमा",
+"Full moon"
+],
+[
+"प्रतिपदा",
+"First day"
+],
+[
+"पञ्चमी",
+"Fifth day"
+]
+],
+"a": 3,
+"xh": "नाग पञ्चमी को।",
+"xe": "Fifth day.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार अपस्मार कितने प्रकार का है?",
+"e": "How many types of apasmara does Sushruta describe?",
+"o": [
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+],
+[
+"5",
+"5"
+]
+],
+"a": 0,
+"xh": "वात, पित्त, कफ, सन्निपात: चार।",
+"xe": "Four.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "'विकृत काला सत्त्व मेरे पीछे दौड़ता है' — यह किस अपस्मार में?",
+"e": "'A deformed black being chases me' is said in which apasmara?",
+"o": [
+[
+"कफज",
+"Kaphaja"
+],
+[
+"वातज",
+"Vataja"
+],
+[
+"पित्तज",
+"Pittaja"
+],
+[
+"सन्निपातज",
+"Sannipataja"
+]
+],
+"a": 1,
+"xh": "काला सत्त्व — वातात्मक।",
+"xe": "Vataja.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "'अपस्मार' शब्द में 'अप' का अर्थ क्या है?",
+"e": "In 'apasmara', what does 'apa' mean?",
+"o": [
+[
+"वायु",
+"Air"
+],
+[
+"वृद्धि",
+"Increase"
+],
+[
+"स्मृति का त्याग (नाश)",
+"Loss of memory"
+],
+[
+"जल",
+"Water"
+]
+],
+"a": 2,
+"xh": "स्मृति = अनुभूत ज्ञान; अप = उसका त्याग।",
+"xe": "Loss of memory.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "उन्माद नाम क्यों पड़ा?",
+"e": "Why is it called unmada?",
+"o": [
+[
+"केवल पित्त से",
+"Only from pitta"
+],
+[
+"ग्रहों से ही",
+"Only from grahas"
+],
+[
+"केवल विष से होता है",
+"Only from poison"
+],
+[
+"दोष उन्मार्ग में जाकर मद करते हैं",
+"Doshas go astray and intoxicate"
+]
+],
+"a": 3,
+"xh": "बढ़े दोष उन्मार्ग में आश्रित होकर उन्मत्त करते हैं।",
+"xe": "Doshas go astray and derange.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "ठण्डे जल के ढेर में भी अग्नि की शङ्का किस उन्माद में?",
+"e": "Suspecting fire even in cold water is seen in which unmada?",
+"o": [
+[
+"वातज",
+"Vataja"
+],
+[
+"पित्तज",
+"Pittaja"
+],
+[
+"शोकज",
+"Shokaja"
+],
+[
+"कफज",
+"Kaphaja"
+]
+],
+"a": 1,
+"xh": "पित्तज उन्माद।",
+"xe": "Pittaja.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "जीवनीय गण युक्त चार गुने दूध से पका घृत क्या कहलाता है?",
+"e": "Ghee cooked with jivaniya herbs and fourfold milk is called?",
+"o": [
+[
+"महाकल्याण",
+"Mahakalyana"
+],
+[
+"सिद्धार्थक",
+"Siddharthaka"
+],
+[
+"दाधिक",
+"Dadhika"
+],
+[
+"पञ्चगव्य",
+"Panchagavya"
+]
+],
+"a": 0,
+"xh": "महाकल्याण घृत।",
+"xe": "Mahakalyana ghrita.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "one",
+"q": "रसों के कुल कितने भेद (संयोग) हैं?",
+"e": "How many combinations of rasas are there?",
+"o": [
+[
+"62",
+"62"
+],
+[
+"63",
+"63"
+],
+[
+"57",
+"57"
+],
+[
+"36",
+"36"
+]
+],
+"a": 1,
+"xh": "रसों के तिरसठ भेद।",
+"xe": "Sixty-three.",
+"r": "सु.उ. 63 (रसभेदविकल्प)"
+},
+{
+"t": "one",
+"q": "छहों रसों का संयोग (षट्क) कितने प्रकार का है?",
+"e": "How many six-rasa combinations are there?",
+"o": [
+[
+"15",
+"15"
+],
+[
+"6",
+"6"
+],
+[
+"1",
+"1"
+],
+[
+"20",
+"20"
+]
+],
+"a": 2,
+"xh": "षट्क एक ही।",
+"xe": "Only one.",
+"r": "सु.उ. 63 (रसभेदविकल्प)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार अशन प्रविचार कितने हैं?",
+"e": "How many ashana pravicharas does Sushruta give?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"10",
+"10"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+]
+],
+"a": 0,
+"xh": "12 अशन प्रविचार।",
+"xe": "Twelve.",
+"r": "सु.उ. 64 (स्वस्थवृत्त)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार औषध काल कितने हैं?",
+"e": "How many times for taking medicine does Sushruta give?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"10",
+"10"
+],
+[
+"12",
+"12"
+]
+],
+"a": 2,
+"xh": "10 औषध काल।",
+"xe": "Ten.",
+"r": "सु.उ. 64 (स्वस्थवृत्त)"
+},
+{
+"t": "one",
+"q": "मेद से घिरे, प्रमेही, कफ युक्त देह वालों को कैसा अन्न देना चाहिए?",
+"e": "What food suits those with excess fat, prameha and kapha?",
+"o": [
+[
+"स्निग्ध",
+"Oily"
+],
+[
+"द्रव",
+"Liquid"
+],
+[
+"शीत",
+"Cold"
+],
+[
+"रूक्ष",
+"Dry"
+]
+],
+"a": 3,
+"xh": "रूक्ष अन्न।",
+"xe": "Dry food.",
+"r": "सु.उ. 64 (स्वस्थवृत्त)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार तन्त्रयुक्तियाँ कितनी हैं?",
+"e": "How many tantrayuktis does Sushruta describe?",
+"o": [
+[
+"34",
+"34"
+],
+[
+"32",
+"32"
+],
+[
+"40",
+"40"
+],
+[
+"36",
+"36"
+]
+],
+"a": 1,
+"xh": "बत्तीस तन्त्रयुक्तियाँ।",
+"xe": "Thirty-two.",
+"r": "सु.उ. 65 (तन्त्रयुक्ति)"
+},
+{
+"t": "one",
+"q": "तन्त्रयुक्ति का प्रयोजन क्या है?",
+"e": "What is the purpose of tantrayukti?",
+"o": [
+[
+"रोग गणना",
+"Counting diseases"
+],
+[
+"शल्य कर्म",
+"Surgery"
+],
+[
+"वाक्य योजना और अर्थ योजना",
+"Arranging sentences and meanings"
+],
+[
+"औषध निर्माण",
+"Making medicine"
+]
+],
+"a": 2,
+"xh": "वाक्य योजना और अर्थ योजना।",
+"xe": "Arranging sentences and meanings.",
+"r": "सु.उ. 65 (तन्त्रयुक्ति)"
+},
+{
+"t": "one",
+"q": "दोषों के कुल कितने भेद कहे गए?",
+"e": "How many dosha variations are described?",
+"o": [
+[
+"32",
+"32"
+],
+[
+"62",
+"62"
+],
+[
+"15",
+"15"
+],
+[
+"63",
+"63"
+]
+],
+"a": 1,
+"xh": "तीन दोष बासठ प्रकार।",
+"xe": "Sixty-two.",
+"r": "सु.उ. 66 (दोषभेदविकल्प)"
+},
+{
+"t": "stmt",
+"q": "अरोचक के लक्षण पर कौन-से कथन सही हैं?",
+"e": "Which statements about arochaka signs are correct?",
+"s": [
+"वातज में हृदय शूल, मुख विरसता",
+"कफज में कण्डू, गुरुता, मुख मधुर",
+"पित्तज में मुख मधुर"
+],
+"se": [
+"Vataja: chest pain, tasteless mouth",
+"Kaphaja: itching, heaviness, sweet mouth",
+"Pittaja: sweet mouth"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। पित्तज में मुख तिक्त।",
+"xe": "Statements 1 and 2 are correct. Pittaja has bitter mouth.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "चिन्ताकृत अरोचक के कारण कौन-से हैं?",
+"e": "Which cause the mental (chinta) arochaka?",
+"s": [
+"राग, शोक, भय",
+"अशुचि दर्शन",
+"अति व्यायाम"
+],
+"se": [
+"Passion, grief, fear",
+"Seeing filth",
+"Excess exercise"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। अति व्यायाम नहीं।",
+"xe": "Statements 1 and 2 are correct. Not exercise.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "मूत्राघात के नाम कौन-से हैं?",
+"e": "Which are mutraghatas?",
+"s": [
+"वातकुण्डलिका, अष्ठीला",
+"मूत्रजठर, मूत्रोत्सङ्ग, उष्णवात",
+"शर्करा"
+],
+"se": [
+"Vatakundalika, ashthila",
+"Mutrajathara, mutrotsanga, ushnavata",
+"Sharkara"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। शर्करा मूत्रकृच्छ्र का भेद।",
+"xe": "Statements 1 and 2 are correct. Sharkara is mutrakricchra.",
+"r": "सु.उ. 58 (मूत्राघातप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "मूत्रकृच्छ्र के भेद कौन-से हैं?",
+"e": "Which are types of mutrakricchra?",
+"s": [
+"अभिघात, शकृत्",
+"अश्मरी, शर्करा",
+"मूत्रग्रन्थि"
+],
+"se": [
+"Injury, faeces",
+"Stone, gravel",
+"Mutragranthi"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मूत्रग्रन्थि मूत्राघात।",
+"xe": "Statements 1 and 2 are correct. Mutragranthi is mutraghata.",
+"r": "सु.उ. 59 (मूत्रकृच्छ्रप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अमानुष ग्रहों पर कौन-से कथन सही हैं?",
+"e": "Which statements about non-human grahas are correct?",
+"s": [
+"देव, असुर, गन्धर्व, यक्ष",
+"पितर, नाग, राक्षस, पिशाच",
+"स्कन्द, पूतना"
+],
+"se": [
+"Deva, asura, gandharva, yaksha",
+"Pitri, naga, rakshasa, pishacha",
+"Skanda, putana"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। स्कन्द, पूतना बालग्रह।",
+"xe": "Statements 1 and 2 are correct. Skanda, putana are child grahas.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "ग्रहों के आक्रमण काल पर कौन-से कथन सही हैं?",
+"e": "Which statements about attack times are correct?",
+"s": [
+"असुर दोनों सन्ध्याओं में",
+"यक्ष प्रतिपदा को",
+"पितर पूर्णिमा को"
+],
+"se": [
+"Asura at both twilights",
+"Yaksha on the first day",
+"Pitri on full moon"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। पितर अमावस्या को।",
+"xe": "Statements 1 and 2 are correct. Pitri on new moon.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अपस्मार के लक्षण पर कौन-से कथन सही हैं?",
+"e": "Which statements about apasmara signs are correct?",
+"s": [
+"पित्तज में पीला सत्त्व दिखे",
+"कफज में श्वेत सत्त्व, कफ वमन",
+"वातज में श्वेत सत्त्व"
+],
+"se": [
+"Pittaja: yellow being",
+"Kaphaja: white being, vomits phlegm",
+"Vataja: white being"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। वातज में काला सत्त्व।",
+"xe": "Statements 1 and 2 are correct. Vataja sees a black being.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "अपस्मार चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about apasmara treatment are correct?",
+"s": [
+"कफज में वमन",
+"पुराण घृत पान और अभ्यङ्ग",
+"सिद्धार्थक घृत"
+],
+"se": [
+"Emesis in kaphaja",
+"Old ghee internally and for massage",
+"Siddharthaka ghee"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों कहे गए।",
+"xe": "All three statements are correct. All three are given.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "उन्माद के भेद पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of unmada are correct?",
+"s": [
+"एक-एक दोष, सब दोष और मानस दुःख से",
+"विष से छठा",
+"केवल दो प्रकार"
+],
+"se": [
+"From each dosha, all doshas, mental grief",
+"Sixth from poison",
+"Only two types"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। पाँच और विष से छठा।",
+"xe": "Statements 1 and 2 are correct. Five, sixth from poison.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "कफज उन्माद के लक्षण कौन-से हैं?",
+"e": "Which are signs of kaphaja unmada?",
+"s": [
+"एकान्त प्रिय, अल्पभाषी",
+"निद्राशील, रात्रि में अधिक",
+"ताली बजाना, नाचना"
+],
+"se": [
+"Likes solitude, speaks little",
+"Sleepy, worse at night",
+"Clapping, dancing"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। ताली, नाचना वातज।",
+"xe": "Statements 1 and 2 are correct. Clapping, dancing are vataja.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "उन्माद चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about unmada treatment are correct?",
+"s": [
+"तीक्ष्ण वमन-विरेचन, शिरोविरेचन",
+"सब उन्मादों में चित्त प्रसादन",
+"केवल लङ्घन"
+],
+"se": [
+"Sharp emesis-purgation, head purgation",
+"Calming the mind in all",
+"Only fasting"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। लङ्घन मात्र नहीं।",
+"xe": "Statements 1 and 2 are correct. Not fasting alone.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "stmt",
+"q": "रस संयोग पर कौन-से कथन सही हैं?",
+"e": "Which statements about rasa combinations are correct?",
+"s": [
+"पृथक् रस छः",
+"पञ्चक छः (मधुर से पाँच, अम्ल से एक)",
+"द्विक दस"
+],
+"se": [
+"Single rasas: six",
+"Five-rasa combos: six",
+"Two-rasa combos: ten"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। द्विक पन्द्रह।",
+"xe": "Statements 1 and 2 are correct. Two-rasa combos are fifteen.",
+"r": "सु.उ. 63 (रसभेदविकल्प)"
+},
+{
+"t": "stmt",
+"q": "अन्न के प्रयोग पर कौन-से कथन सही हैं?",
+"e": "Which statements about food use are correct?",
+"s": [
+"तृष्णा, दाह, रक्तपित्त में शीतल अन्न",
+"कफ-वात रोगी को उष्ण अन्न",
+"प्रमेही को स्निग्ध अन्न"
+],
+"se": [
+"Cool food in thirst, burning, raktapitta",
+"Warm food for kapha-vata",
+"Oily food for prameha"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। प्रमेही को रूक्ष अन्न।",
+"xe": "Statements 1 and 2 are correct. Dry food for prameha.",
+"r": "सु.उ. 64 (स्वस्थवृत्त)"
+},
+{
+"t": "stmt",
+"q": "तन्त्रयुक्तियों के नाम कौन-से हैं?",
+"e": "Which are tantrayuktis?",
+"s": [
+"अधिकरण, योग, पदार्थ",
+"अनेकान्त, पूर्वपक्ष, निर्णय",
+"सम्प्राप्ति"
+],
+"se": [
+"Adhikarana, yoga, padartha",
+"Anekanta, purvapaksha, nirnaya",
+"Samprapti"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। सम्प्राप्ति तन्त्रयुक्ति नहीं।",
+"xe": "Statements 1 and 2 are correct. Samprapti is not one.",
+"r": "सु.उ. 65 (तन्त्रयुक्ति)"
+},
+{
+"t": "stmt",
+"q": "दोषभेद पर कौन-से कथन सही हैं?",
+"e": "Which statements about dosha variations are correct?",
+"s": [
+"एकल वृद्धि तीन",
+"दो-दो के संयोग से नौ",
+"धातु-मलों से मिलकर भी केवल 62"
+],
+"se": [
+"Single increase: three",
+"Paired combos: nine",
+"Even with dhatus-malas only 62"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। धातु-मल से मिले दोष असंख्य।",
+"xe": "Statements 1 and 2 are correct. With dhatus-malas they are countless.",
+"r": "सु.उ. 66 (दोषभेदविकल्प)"
+},
+{
+"t": "match",
+"q": "विषय और संख्या का मिलान करें:",
+"e": "Match the topic with its number:",
+"A": [
+"रस भेद",
+"दोष भेद",
+"तन्त्रयुक्ति",
+"औषध काल"
+],
+"Ae": [
+"Rasa combinations",
+"Dosha variations",
+"Tantrayukti",
+"Aushadha kala"
+],
+"B": [
+"10",
+"32",
+"62",
+"63"
+],
+"Be": [
+"10",
+"32",
+"62",
+"63"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+]
+],
+"a": 1,
+"xh": "सु.उ. 63–66 के अनुसार।",
+"xe": "As in Uttara 63–66.",
+"r": "सु.उ. 63 (रसभेदविकल्प)"
+},
+{
+"t": "match",
+"q": "ग्रह और आक्रमण तिथि का मिलान करें:",
+"e": "Match the graha with its attack day:",
+"A": [
+"देव",
+"असुर",
+"यक्ष",
+"नाग"
+],
+"Ae": [
+"Deva",
+"Asura",
+"Yaksha",
+"Naga"
+],
+"B": [
+"पञ्चमी",
+"दोनों सन्ध्या",
+"प्रतिपदा",
+"पूर्णिमा"
+],
+"Be": [
+"Fifth day",
+"Both twilights",
+"First day",
+"Full moon"
+],
+"o": [
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 1,
+"xh": "सु.उ. 60 के अनुसार।",
+"xe": "As in Uttara 60.",
+"r": "सु.उ. 60 (अमानुषोपसर्गप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "अपस्मार और सत्त्व वर्ण का मिलान करें:",
+"e": "Match the apasmara with the colour of the being seen:",
+"A": [
+"वातज",
+"पित्तज",
+"कफज",
+"सन्निपातज"
+],
+"Ae": [
+"Vataja",
+"Pittaja",
+"Kaphaja",
+"Sannipataja"
+],
+"B": [
+"श्वेत",
+"पीला",
+"सब लक्षण",
+"काला"
+],
+"Be": [
+"White",
+"Yellow",
+"All signs",
+"Black"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "सु.उ. 61 के अनुसार।",
+"xe": "As in Uttara 61.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "रोग और भेद संख्या का मिलान करें:",
+"e": "Match the disease with its number of types:",
+"A": [
+"अरोचक",
+"मूत्राघात",
+"मूत्रकृच्छ्र",
+"अपस्मार"
+],
+"Ae": [
+"Arochaka",
+"Mutraghata",
+"Mutrakricchra",
+"Apasmara"
+],
+"B": [
+"4",
+"8",
+"12",
+"5"
+],
+"Be": [
+"4",
+"8",
+"12",
+"5"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+]
+],
+"a": 2,
+"xh": "सु.उ. 57–61 के अनुसार।",
+"xe": "As in Uttara 57–61.",
+"r": "सु.उ. 58 (मूत्राघातप्रतिषेध)"
+},
+{
+"t": "match",
+"q": "व्यक्ति और उचित अन्न का मिलान करें:",
+"e": "Match the person with suitable food:",
+"A": [
+"तृष्णा-दाह पीड़ित",
+"कफ-वात रोगी",
+"व्यायामी, वातिक",
+"प्रमेही, मेदस्वी"
+],
+"Ae": [
+"Thirst-burning",
+"Kapha-vata patient",
+"Exerciser, vata type",
+"Prameha, obese"
+],
+"B": [
+"शीतल",
+"रूक्ष",
+"उष्ण",
+"स्निग्ध"
+],
+"Be": [
+"Cool",
+"Dry",
+"Warm",
+"Oily"
+],
+"o": [
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+]
+],
+"a": 2,
+"xh": "सु.उ. 64 के अनुसार।",
+"xe": "As in Uttara 64.",
+"r": "सु.उ. 64 (स्वस्थवृत्त)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "उन्माद को मानस व्याधि कहा गया।",
+"Ae": "Unmada is called a mental disease.",
+"R": "बढ़े दोष उन्मार्ग में जाकर मन को उन्मत्त करते हैं।",
+"Re": "Aggravated doshas go astray and derange the mind.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 62 (उन्मादप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अपस्मार में रोगी थोड़े समय बाद फिर संज्ञा पाता है।",
+"Ae": "In apasmara the patient regains consciousness after a while.",
+"R": "अपस्मार केवल वात से होता है।",
+"Re": "Apasmara arises only from vata.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही; R गलत (चार प्रकार)।",
+"xe": "A true, R false.",
+"r": "सु.उ. 61 (अपस्मारप्रतिषेध)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "तन्त्रयुक्ति से असत् वादियों के वाक्यों का खण्डन होता है।",
+"Ae": "Tantrayukti refutes false arguments.",
+"R": "तन्त्रयुक्ति वाक्य और अर्थ की योजना करती है।",
+"Re": "Tantrayukti arranges sentences and meaning.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.उ. 65 (तन्त्रयुक्ति)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "रसों के संयोग 62 हैं।",
+"Ae": "There are 62 rasa combinations.",
+"R": "दोषों के भेद 62 हैं।",
+"Re": "There are 62 dosha variations.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत (रस भेद 63), R सही।",
+"xe": "A false (63), R true.",
+"r": "सु.उ. 66 (दोषभेदविकल्प)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कफज अरोचक में निम्ब जल से वमन कराते हैं।",
+"Ae": "Emesis with neem water is given in kaphaja arochaka.",
+"R": "पित्तज अरोचक में गुड़ जल से वमन प्रशस्त है।",
+"Re": "Emesis with jaggery water is praised in pittaja arochaka.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही पर R, A की व्याख्या नहीं।",
+"xe": "Both true, R does not explain A.",
+"r": "सु.उ. 57 (अरोचकप्रतिषेध)"
+}
+]
+}
