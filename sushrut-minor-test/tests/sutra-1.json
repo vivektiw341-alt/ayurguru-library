@@ -7,7 +7,7 @@
 1,
 6
 ],
-"marks": 1,
+"marks": 4,
 "questions": [
 {
 "q": "सुश्रुत के अनुसार आयुर्वेद किस वेद का उपांग है?",
@@ -1649,5 +1649,6 @@
 "xe": "Both are true and R is the reason given for A.",
 "r": "सु.सू. 5/35–36"
 }
-]
+],
+"neg": 1
 }

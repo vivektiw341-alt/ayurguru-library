@@ -24,8 +24,8 @@ function doGet(e) {
 function doPost(e) {
   const d = JSON.parse(e.postData.contents);
   const test = clean_(d.test, 30), id = clean_(d.id, 40);
-  const total = Math.max(0, Math.min(Number(d.total) || 0, 500));
-  const score = Math.max(0, Math.min(Number(d.score) || 0, total));
+  const total = Math.max(0, Math.min(Number(d.total) || 0, 1000));
+  const score = Math.max(-total, Math.min(Number(d.score) || 0, total));
   const lock = LockService.getScriptLock(); lock.waitLock(10000);
   try { sh_().appendRow([new Date(), test, clean_(d.name, 40), clean_(d.college, 60), score, total, Math.max(0, Number(d.sec) || 0), id]); }
   finally { lock.releaseLock(); }

@@ -241,7 +241,7 @@ async function start(id){
  $('s-body').innerHTML='<p class="note">लोड हो रहा है…</p>';
  try{T=await load(id)}catch(e){$('s-body').innerHTML='<p>टेस्ट लोड नहीं हुआ, इंटरनेट जाँचें और पेज रीफ्रेश करें।</p>';return}
  const prof=store.get('sm-prof',{}),done=store.get('sm-done-'+id,null);
- $('s-body').innerHTML=`<div class="mix"><span>50 प्रश्न</span><span>25 वन लाइनर</span><span>15 स्टेटमेंट</span><span>5 मैच</span><span>5 असर्शन-रीज़न</span><span>हर सही उत्तर ${T.marks} अंक</span><span>कोई नेगेटिव मार्किंग नहीं</span></div>
+ $('s-body').innerHTML=`<div class="mix"><span>50 प्रश्न</span><span>25 वन लाइनर</span><span>15 स्टेटमेंट</span><span>5 मैच</span><span>5 असर्शन-रीज़न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span><span>छोड़ा गया 0</span><span>कुल ${T.questions.length*T.marks} अंक</span></div>
  ${done?`<p class="note">आप यह टेस्ट पहले दे चुके हैं (स्कोर ${done.score}/${done.total})। लीडरबोर्ड में पहला प्रयास ही गिना जाता है; अब का प्रयास अभ्यास रहेगा।</p>`:''}
  <form id="sf"><label class="f" for="nm">आपका नाम · Your name</label><input class="t" id="nm" required maxlength="40" autocomplete="name" value="${esc(prof.name||'')}">
  <label class="f" for="cl">कॉलेज / शहर · College or city</label><input class="t" id="cl" maxlength="60" value="${esc(prof.college||'')}">
@@ -280,12 +280,12 @@ $('mod-y').onclick=()=>{$('mod').classList.remove('on');finish()};
 
 async function finish(){
  clearInterval(tick);const sec=Math.floor((Date.now()-t0)/1000),qs=T.questions;
- const ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,score=ok*T.marks;
- const pct=Math.round(ok/total*100),uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
+ const ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
+ const pct=Math.max(0,Math.round(score/(total*T.marks)*100)),uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
  const res={id:uid,test:T.id,name:me.name,college:me.college,score,total:total*T.marks,sec,at:Date.now()};
  if(mode==='ranked')store.set('sm-done-'+T.id,res);
  $('r-top').innerHTML=`<div class="ring" style="--p:${pct}"><div><span><b>${score}</b>/ ${total*T.marks}</span></div></div><div><h2>${pct>=80?'शानदार! Excellent':pct>=50?'अच्छा प्रयास! Good effort':'और अभ्यास करें · Keep practising'}, ${esc(me.name)}</h2>
- <div class="rs"><span>सही ${ok}</span><span>गलत ${total-ok-sk}</span><span>छोड़े ${sk}</span><span>समय ${mmss(sec)}</span><span>${pct}%</span></div>
+ <div class="rs"><span>सही ${ok} (+${ok*T.marks})</span><span>गलत ${wr} (−${wr*T.neg})</span><span>छोड़े ${sk}</span><span>समय ${mmss(sec)}</span><span>${pct}%</span></div>
  <div class="rank" id="r-rank">${mode==='ranked'?'रैंक निकाली जा रही है…':'यह अभ्यास प्रयास है, लीडरबोर्ड में नहीं जुड़ा।'}</div></div>`;
  rv('all');document.querySelectorAll('#r-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.f==='all'));
  show('res');history.replaceState(null,'','#'+T.id+'-result');
