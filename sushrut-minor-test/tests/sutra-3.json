@@ -1,0 +1,1654 @@
+{
+"id": "sutra-3",
+"sthana": "सूत्र स्थान",
+"en": "Sutra Sthana",
+"test": 3,
+"chapters": [
+15,
+22
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार ओज क्या है?",
+"e": "According to Sushruta, what is Ojas?",
+"o": [
+[
+"रक्त धातु का उपधातु",
+"An upadhatu of rakta"
+],
+[
+"पाचक पित्त का एक भेद",
+"A type of pachaka pitta"
+],
+[
+"केवल शुक्र धातु का मल",
+"Only the waste of shukra dhatu"
+],
+[
+"रस से शुक्र तक सभी धातुओं का परम तेज (सार)",
+"The supreme essence of all dhatus from rasa to shukra"
+]
+],
+"a": 3,
+"xh": "रस से शुक्र पर्यन्त सभी धातुओं का जो परम तेज है वही ओज है, और सुश्रुत के मत में वही 'बल' कहलाता है।",
+"xe": "The supreme essence of all dhatus from rasa to shukra is Ojas; Sushruta also calls it Bala.",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "ओज के तीन दोष (विकार) कौन-से हैं?",
+"e": "What are the three disorders of Ojas?",
+"o": [
+[
+"विस्रंस, व्यापत्, क्षय",
+"Visramsa, Vyapat, Kshaya"
+],
+[
+"वृद्धि, क्षय, साम्य",
+"Vriddhi, Kshaya, Samya"
+],
+[
+"आम, पच्यमान, पक्व",
+"Ama, Pachyamana, Pakva"
+],
+[
+"सञ्चय, प्रकोप, प्रसर",
+"Sanchaya, Prakopa, Prasara"
+]
+],
+"a": 0,
+"xh": "ओज (बल) के तीन दोष हैं: विस्रंस (स्थान से हटना), व्यापत् (दूषित होना) और क्षय (कम होना)।",
+"xe": "The three disorders of Ojas are Visramsa (displacement), Vyapat (vitiation) and Kshaya (depletion).",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "दोष, धातु या मल के क्षय की सामान्य चिकित्सा क्या बताई गई है?",
+"e": "What is the general treatment for depletion of dosha, dhatu or mala?",
+"o": [
+[
+"स्वयोनिवर्धन द्रव्यों का सेवन",
+"Substances that increase their own source (svayoni-vardhana)"
+],
+[
+"लङ्घन",
+"Fasting"
+],
+[
+"संशोधन",
+"Purification"
+],
+[
+"रक्तमोक्षण",
+"Bloodletting"
+]
+],
+"a": 0,
+"xh": "क्षीण भाव को बढ़ाने वाले, अर्थात उसी के समान (स्वयोनि) द्रव्यों का सेवन क्षय की चिकित्सा है।",
+"xe": "Depletion is treated with substances that increase the same entity (svayoni-vardhana dravya).",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार स्थौल्य और कार्श्य किसके कारण होते हैं?",
+"e": "According to Sushruta, obesity and emaciation depend on what?",
+"o": [
+[
+"रस (आहार रस)",
+"Rasa (nutrient fluid)"
+],
+[
+"मज्जा",
+"Majja"
+],
+[
+"अस्थि",
+"Asthi"
+],
+[
+"शुक्र",
+"Shukra"
+]
+],
+"a": 0,
+"xh": "सुश्रुत कहते हैं कि स्थौल्य और कार्श्य रस के निमित्त होते हैं: अधिक मधुर, स्निग्ध रस मेद बढ़ाता है और वातल आहार से रस सूखकर कार्श्य होता है।",
+"xe": "Obesity and emaciation are caused by rasa: excess sweet, unctuous rasa builds fat, while vata-increasing food dries rasa and causes emaciation.",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "प्रकुपित दोष धातुओं का क्षय कैसे करता है, इसके लिए कौन-सी उपमा दी गई है?",
+"e": "Which simile is given for how an aggravated dosha depletes the dhatus?",
+"o": [
+[
+"जैसे खम्भे घर को धारण करते हैं",
+"Like pillars holding a house"
+],
+[
+"जैसे बादल वर्षा करते हैं",
+"Like clouds pouring rain"
+],
+[
+"जैसे प्रज्वलित अग्नि उखा (पात्र) में रखे जल को सुखाती है",
+"Like a blazing fire drying water kept in a pot (ukha)"
+],
+[
+"जैसे किण्व उफनता है",
+"Like ferment frothing up"
+]
+],
+"a": 2,
+"xh": "प्रकुपित दोष अपने तेज से धातुओं को वैसे ही सुखाता है जैसे प्रज्वलित अग्नि उखा में रखे जल को।",
+"xe": "An aggravated dosha dries up the dhatus by its heat, as a blazing fire dries water in a pot.",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "बालक का कर्णवेध किस मास में करने का विधान है?",
+"e": "In which month of the child's life is ear piercing advised?",
+"o": [
+[
+"6वें या 7वें मास में",
+"6th or 7th month"
+],
+[
+"पहले मास में",
+"1st month"
+],
+[
+"तीसरे वर्ष में",
+"3rd year"
+],
+[
+"दसवें मास में",
+"10th month"
+]
+],
+"a": 0,
+"xh": "रक्षा और आभूषण के लिए कर्णवेध 6वें या 7वें मास में, शुक्ल पक्ष और प्रशस्त मुहूर्त में करना चाहिए।",
+"xe": "Ear piercing, done for protection and ornament, is advised in the 6th or 7th month in the bright fortnight on an auspicious day.",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "one",
+"q": "कर्णवेध के दो प्रयोजन क्या बताए गए हैं?",
+"e": "What are the two purposes of ear piercing?",
+"o": [
+[
+"रक्तमोक्षण और रक्षा",
+"Bloodletting and protection"
+],
+[
+"श्रवण शक्ति और सौन्दर्य",
+"Hearing and beauty"
+],
+[
+"रक्षा और आभूषण",
+"Protection and ornamentation"
+],
+[
+"शिक्षा और संस्कार",
+"Education and rite"
+]
+],
+"a": 2,
+"xh": "सुश्रुत के अनुसार कर्णवेध रक्षा (रोगों से बचाव) और भूषण (आभूषण धारण) के लिए किया जाता है।",
+"xe": "Sushruta states ear piercing is done for raksha (protection) and bhushana (ornamentation).",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने कुल कितनी कर्णबन्ध आकृतियाँ बताई हैं?",
+"e": "How many types of ear-lobe repair (karnabandha) does Sushruta describe?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"15",
+"15"
+],
+[
+"14",
+"14"
+],
+[
+"12",
+"12"
+]
+],
+"a": 1,
+"xh": "कर्णबन्ध की 15 आकृतियाँ हैं: इनमें 10 साध्य (जैसे नेमिसन्धानक, उत्पलभेद्यक) और 5 असाध्य हैं।",
+"xe": "There are 15 types of karnabandha: 10 curable (e.g. Nemisandhanaka, Utpalabhedyaka) and 5 incurable.",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "one",
+"q": "नासा सन्धान में नई नासिका के लिए मांस कहाँ से लिया जाता है?",
+"e": "In nasa-sandhana (rhinoplasty), where is the flap taken from?",
+"o": [
+[
+"ऊरु से",
+"From the thigh"
+],
+[
+"कर्णपाली से",
+"From the ear lobe"
+],
+[
+"ललाट से, पूर्णतः अलग करके",
+"From the forehead, fully detached"
+],
+[
+"गण्ड (गाल) से, जुड़ा रखते हुए",
+"From the cheek, kept attached (pedicled)"
+]
+],
+"a": 3,
+"xh": "नासिका के प्रमाण का पत्र लेकर उसी माप का मांस गण्ड (गाल) के पार्श्व से सानुबन्ध (जुड़ा हुआ) काटकर नासाग्र पर जोड़ा जाता है।",
+"xe": "A leaf of the nose's size is used as a pattern, and a flap of the same size is cut from the side of the cheek, kept attached, and joined to the nose.",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "one",
+"q": "नासा सन्धान के बाद श्वास के लिए नासिका में क्या रखा जाता है?",
+"e": "After nasa-sandhana, what is placed in the nostrils for breathing?",
+"o": [
+[
+"रुई की वर्ति",
+"A cotton wick"
+],
+[
+"कुछ नहीं",
+"Nothing"
+],
+[
+"शलाका",
+"A probe"
+],
+[
+"दो नाडियाँ (नलिकाएँ)",
+"Two tubes (nadi)"
+]
+],
+"a": 3,
+"xh": "जोड़ने के बाद नासिका में दो नाडियाँ रखकर बाँधा जाता है और पतङ्ग, यष्टीमधु, रसाञ्जन चूर्ण छिड़का जाता है।",
+"xe": "After joining, two tubes are placed in the nostrils and it is dusted with powders of Patanga, Yashtimadhu and Rasanjana.",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "one",
+"q": "शोफ के पाक में पूय (पस) किस दोष के बिना नहीं बनता?",
+"e": "Without which dosha is pus not formed in an inflammatory swelling?",
+"o": [
+[
+"रक्त",
+"Rakta"
+],
+[
+"पित्त",
+"Pitta"
+],
+[
+"वात",
+"Vata"
+],
+[
+"कफ",
+"Kapha"
+]
+],
+"a": 3,
+"xh": "वात के बिना वेदना नहीं, पित्त के बिना पाक नहीं और कफ के बिना पूय नहीं होता; अतः तीनों दोष मिलकर शोफ को पकाते हैं।",
+"xe": "No pain without vata, no suppuration without pitta, no pus without kapha; so all three doshas together ripen a swelling.",
+"r": "सु.सू. 17 (आमपक्वैषणीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार सच्चा वैद्य कौन है?",
+"e": "According to Sushruta, who is a true physician?",
+"o": [
+[
+"जो आम, पच्यमान और पक्व शोफ को जानता है",
+"One who knows the unripe, ripening and ripe swelling"
+],
+[
+"जो केवल नाडी देखता है",
+"One who only reads the pulse"
+],
+[
+"जो सभी औषधियाँ जानता है",
+"One who knows all drugs"
+],
+[
+"जो केवल शस्त्र चलाना जानता है",
+"One who only knows how to use the knife"
+]
+],
+"a": 0,
+"xh": "जो आम, पच्यमान और सम्यक् पक्व शोफ को पहचानता है वही वैद्य है; बाकी तस्कर (चोर) वृत्ति वाले हैं।",
+"xe": "One who knows the unripe, ripening and ripe stages of swelling is a physician; the rest are like thieves.",
+"r": "सु.सू. 17 (आमपक्वैषणीय)"
+},
+{
+"t": "one",
+"q": "आम शोफ का छेदन करने वाले और पक्व की उपेक्षा करने वाले वैद्य को किसके समान माना गया है?",
+"e": "The physician who incises an unripe swelling, or neglects a ripe one, is compared to whom?",
+"o": [
+[
+"राक्षस",
+"A demon"
+],
+[
+"श्वपच (चाण्डाल)",
+"A shvapacha (outcaste)"
+],
+[
+"तस्कर",
+"A thief"
+],
+[
+"मूर्ख",
+"A fool"
+]
+],
+"a": 1,
+"xh": "अज्ञान से आम का छेदन करने वाला और पक्व की उपेक्षा करने वाला, ये दोनों अनिश्चितकारी श्वपच के समान हैं।",
+"xe": "Both the one who cuts the unripe and the one who neglects the ripe swelling are to be regarded as a shvapacha.",
+"r": "सु.सू. 17 (आमपक्वैषणीय)"
+},
+{
+"t": "one",
+"q": "सभी शोफों में सामान्य और प्रथम उपक्रम क्या है?",
+"e": "What is the first and common procedure for all swellings?",
+"o": [
+[
+"उपनाह",
+"Upanaha (poultice)"
+],
+[
+"बन्ध",
+"Bandha (bandaging)"
+],
+[
+"आलेप",
+"Alepa (application of paste)"
+],
+[
+"पाटन",
+"Patana (incision)"
+]
+],
+"a": 2,
+"xh": "आलेप सभी शोफों में प्रथम और प्रधान उपक्रम है; उसके बाद बन्ध प्रधान है।",
+"xe": "Alepa is the first and chief procedure in all swellings; bandaging comes next in importance.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "one",
+"q": "आलेप किस दिशा में लगाना चाहिए?",
+"e": "In which direction should a paste be applied?",
+"o": [
+[
+"गोलाकार",
+"Circular"
+],
+[
+"केवल ऊपर से नीचे",
+"Only top to bottom"
+],
+[
+"अनुलोम (रोम की दिशा में)",
+"Anuloma (along the hair)"
+],
+[
+"प्रतिलोम (रोम के विपरीत)",
+"Pratiloma (against the hair)"
+]
+],
+"a": 3,
+"xh": "आलेप प्रतिलोम लगाना चाहिए, ताकि औषध रोमकूपों और स्वेदवाही सिरामुखों से भीतर जाकर ठीक टिके।",
+"xe": "Paste is applied against the hair so that the drug enters the hair follicles and sweat channels and stays well.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "one",
+"q": "आलेप की मोटाई कितनी होनी चाहिए?",
+"e": "What should be the thickness of an alepa?",
+"o": [
+[
+"एक अङ्गुल",
+"One finger breadth"
+],
+[
+"गीले महिष-चर्म जितनी",
+"As thick as a wet buffalo hide"
+],
+[
+"तिल के बीज जितनी",
+"As thick as a sesame seed"
+],
+[
+"आधा अङ्गुल",
+"Half a finger breadth"
+]
+],
+"a": 1,
+"xh": "आलेप की मोटाई गीले (आर्द्र) महिष-चर्म के बराबर बताई गई है।",
+"xe": "The thickness of alepa should equal that of a wet buffalo hide.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने कितने प्रकार के व्रणबन्ध बताए हैं?",
+"e": "How many types of bandages does Sushruta describe?",
+"o": [
+[
+"14",
+"14"
+],
+[
+"15",
+"15"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+]
+],
+"a": 0,
+"xh": "14 बन्ध हैं: कोश, दाम, स्वस्तिक, अनुवेल्लित, प्रतोली, मण्डल, स्थगिका, यमक, खट्वा, चीन, विबन्ध, वितान, गोफणा, पञ्चाङ्गी।",
+"xe": "There are 14 bandages: Kosha, Dama, Svastika, Anuvellita, Pratoli, Mandala, Sthagika, Yamaka, Khatva, China, Vibandha, Vitana, Gophana, Panchangi.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "one",
+"q": "नेत्र और सन्धियों पर कौन-सा बन्ध बाँधा जाता है?",
+"e": "Which type of bandage tightness is used on the eyes and joints?",
+"o": [
+[
+"गाढ़",
+"Gadha (tight)"
+],
+[
+"शिथिल",
+"Shithila (loose)"
+],
+[
+"सम",
+"Sama (moderate)"
+],
+[
+"कोई बन्ध नहीं",
+"No bandage"
+]
+],
+"a": 1,
+"xh": "नेत्र और सन्धियों में शिथिल बन्ध बाँधा जाता है; स्फिक्, कुक्षि, कक्षा, वङ्क्षण, ऊरु, सिर पर गाढ़ बन्ध।",
+"xe": "Loose bandage is applied on the eyes and joints; tight bandage on buttocks, flanks, axilla, groin, thigh and head.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "one",
+"q": "व्रणी की शय्या में सिर किस दिशा में रखना चाहिए?",
+"e": "In which direction should the wounded patient's head be on the bed?",
+"o": [
+[
+"उत्तर",
+"North"
+],
+[
+"पश्चिम",
+"West"
+],
+[
+"पूर्व",
+"East"
+],
+[
+"दक्षिण",
+"South"
+]
+],
+"a": 2,
+"xh": "व्रणी की शय्या पूर्व की ओर सिर वाली हो, क्योंकि पूर्व दिशा में देवता रहते हैं और उनकी पूजा हेतु सिर पूर्व की ओर रखा जाता है।",
+"xe": "The bed should have the head towards the east, since the gods dwell in the east.",
+"r": "सु.सू. 19 (व्रणितोपासनीय)"
+},
+{
+"t": "one",
+"q": "व्रणितागार में रक्षा के लिए धूपन कितने दिन तक करने को कहा गया है?",
+"e": "For how long is fumigation advised in the ward of a wounded patient?",
+"o": [
+[
+"10 रात, दिन में 2 बार",
+"10 nights, twice a day"
+],
+[
+"7 रात, दिन में 1 बार",
+"7 nights, once a day"
+],
+[
+"3 रात",
+"3 nights"
+],
+[
+"एक मास",
+"One month"
+]
+],
+"a": 0,
+"xh": "सर्षप, निम्ब पत्र, घृत और लवण से दिन में 2 बार, 10 रात तक धूपन करना चाहिए।",
+"xe": "Fumigation with mustard, neem leaves, ghee and salt is done twice a day for 10 nights.",
+"r": "सु.सू. 19 (व्रणितोपासनीय)"
+},
+{
+"t": "one",
+"q": "व्रणी के मैथुन करने से क्या परिणाम बताया गया है?",
+"e": "What result is described if a wounded patient indulges in sexual intercourse?",
+"o": [
+[
+"केवल स्राव",
+"Only discharge"
+],
+[
+"कोई हानि नहीं",
+"No harm"
+],
+[
+"शोथ, राग, वेदना और मृत्यु तक",
+"Swelling, redness, pain and even death"
+],
+[
+"केवल कण्डू",
+"Only itching"
+]
+],
+"a": 2,
+"xh": "आयास से शोथ, जागरण से शोथ और राग, दिवास्वप्न से शोथ, राग और वेदना; और मैथुन से ये सब और मृत्यु भी।",
+"xe": "Exertion causes swelling; night-waking swelling and redness; day sleep swelling, redness and pain; intercourse all these and even death.",
+"r": "सु.सू. 19 (व्रणितोपासनीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने किसे 'एकान्त अहित' द्रव्य का उदाहरण बताया है?",
+"e": "Which is an example of an absolutely unwholesome (ekanta ahita) substance?",
+"o": [
+[
+"जल, घृत, दुग्ध",
+"Water, ghee, milk"
+],
+[
+"मुद्ग",
+"Green gram"
+],
+[
+"ओदन",
+"Cooked rice"
+],
+[
+"अग्नि, क्षार, विष",
+"Fire, alkali, poison"
+]
+],
+"a": 3,
+"xh": "दहन, पचन, मारण करने वाले अग्नि, क्षार और विष एकान्त अहित हैं; जल, घृत, दुग्ध, ओदन एकान्त हित हैं।",
+"xe": "Fire, alkali and poison, which burn, digest and kill, are absolutely unwholesome; water, ghee, milk and rice are absolutely wholesome.",
+"r": "सु.सू. 20 (हिताहितीय)"
+},
+{
+"t": "one",
+"q": "कांस्य पात्र में कितने दिन रखा घृत (कर्म) विरुद्ध माना गया है?",
+"e": "Ghee kept in a bronze vessel for how many days becomes incompatible?",
+"o": [
+[
+"7 रात",
+"7 nights"
+],
+[
+"10 रात",
+"10 nights"
+],
+[
+"1 मास",
+"1 month"
+],
+[
+"3 रात",
+"3 nights"
+]
+],
+"a": 1,
+"xh": "कर्म विरुद्ध में कांस्य पात्र में 10 रात रखा घृत गिनाया गया है।",
+"xe": "Ghee kept in a bronze vessel for 10 nights is listed as incompatible by processing.",
+"r": "सु.सू. 20 (हिताहितीय)"
+},
+{
+"t": "one",
+"q": "किस दिशा की वायु श्रेष्ठ, चक्षुष्य और बलवर्धक बताई गई है?",
+"e": "Wind from which direction is described as the best, good for eyes and strengthening?",
+"o": [
+[
+"उत्तरी",
+"Northern"
+],
+[
+"पश्चिमी",
+"Western"
+],
+[
+"दक्षिणी",
+"Southern"
+],
+[
+"पूर्वी",
+"Eastern"
+]
+],
+"a": 2,
+"xh": "दक्षिणी वायु मधुर, अविदाही, कषाय अनुरस, लघु, श्रेष्ठ, चक्षुष्य, बलवर्धक और रक्तपित्त शामक है।",
+"xe": "The southern wind is sweet, non-burning, light, the best, good for eyes, strengthening and pacifies raktapitta.",
+"r": "सु.सू. 20 (हिताहितीय)"
+},
+{
+"t": "one",
+"q": "'पित्त' शब्द किस धातु से बना है?",
+"e": "From which root is the word 'Pitta' derived?",
+"o": [
+[
+"श्लिष (आलिङ्गन)",
+"Shlish (to embrace)"
+],
+[
+"तप (सन्ताप)",
+"Tap (to heat)"
+],
+[
+"पच (पकाना)",
+"Pach (to cook)"
+],
+[
+"वा (गति)",
+"Va (to move)"
+]
+],
+"a": 1,
+"xh": "वात 'वा' (गति, गन्धन) से, पित्त 'तप' (सन्ताप) से और श्लेष्मा 'श्लिष' (आलिङ्गन) धातु से बने हैं।",
+"xe": "Vata comes from 'va' (movement), Pitta from 'tap' (heating) and Shleshma from 'shlish' (embracing).",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "stmt",
+"q": "ओज के गुणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the qualities of Ojas are correct?",
+"s": [
+"ओज सोमात्मक, स्निग्ध और शुक्ल है",
+"ओज शीत और स्थिर है",
+"ओज उष्ण और रूक्ष है"
+],
+"se": [
+"Ojas is somatmaka, unctuous and white",
+"Ojas is cold and stable",
+"Ojas is hot and dry"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। ओज सोमात्मक, स्निग्ध, शुक्ल, शीत, स्थिर, सर, विविक्त, मृदु और मृत्स्न है; यह उष्ण या रूक्ष नहीं है।",
+"xe": "Statements 1 and 2 are correct. Ojas is somatmaka, unctuous, white, cold, stable, flowing, clear, soft and slimy; it is not hot or dry.",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "प्राकृत मलों के कर्म के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the normal functions of malas are correct?",
+"s": [
+"पुरीष उपस्तम्भ करता है और वायु-अग्नि का धारण करता है",
+"मूत्र बस्ति का पूरण और विक्लेदन करता है",
+"स्वेद त्वचा को सुकुमार रखता है"
+],
+"se": [
+"Purisha gives support and holds vayu and agni",
+"Mutra fills the bladder and keeps moisture",
+"Sweda keeps the skin soft"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। पुरीष का कर्म उपस्तम्भ और वायु-अग्नि धारण; मूत्र का बस्ति पूरण और विक्लेदन; स्वेद का क्लेद और त्वचा की सुकुमारता है।",
+"xe": "All three statements are correct. Purisha supports and holds vayu and agni; mutra fills the bladder and keeps moisture; sweda keeps moisture and softness of skin.",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "दोष, धातु, मल के परिमाण के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the quantity of dosha, dhatu and mala are correct?",
+"s": [
+"शरीरों की भिन्नता के कारण इनका निश्चित परिमाण नहीं बताया जा सकता",
+"इनकी समता का ज्ञान स्वास्थ्य से ही होता है",
+"इनका परिमाण सबमें एक जैसा होता है"
+],
+"se": [
+"Their exact quantity cannot be fixed because bodies differ",
+"Their balance is known only through health",
+"Their quantity is the same in everyone"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। शरीरों की भिन्नता और अस्थिरता के कारण परिमाण निश्चित नहीं; समता का ज्ञान स्वास्थ्य के लक्षणों से होता है।",
+"xe": "Statements 1 and 2 are correct. Because bodies differ and change, no fixed measure exists; their balance is judged by health.",
+"r": "सु.सू. 15 (दोषधातुमलक्षयवृद्धिविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "अज्ञ द्वारा गलत कर्णवेध से सिराओं में उपद्रवों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about complications of wrong ear piercing are correct?",
+"s": [
+"कालिका सिरा के वेध से ज्वर, दाह, शोथ होते हैं",
+"मर्मरिका के वेध से वेदना, ज्वर और ग्रन्थियाँ होती हैं",
+"लोहितिका के वेध से मन्यास्तम्भ, अपतानक होते हैं"
+],
+"se": [
+"Piercing Kalika causes fever, burning, swelling",
+"Piercing Marmarika causes pain, fever and nodules",
+"Piercing Lohitika causes neck stiffness, apatanaka"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। कालिका से ज्वर-दाह-शोथ-वेदना, मर्मरिका से वेदना-ज्वर-ग्रन्थि और लोहितिका से मन्यास्तम्भ, अपतानक आदि होते हैं।",
+"xe": "All three statements are correct. Kalika: fever, burning, swelling; Marmarika: pain, fever, nodules; Lohitika: neck stiffness, apatanaka, etc.",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "stmt",
+"q": "कर्णबन्ध (कर्ण सन्धान) के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about karnabandha are correct?",
+"s": [
+"बँधे कान को तुरन्त बढ़ाने से वह कच्चा रहकर टूट जाता है",
+"दुष्ट रक्त वाले कान का सन्धान नहीं करना चाहिए",
+"सन्धान के बाद व्यायाम और दिवास्वप्न हितकर हैं"
+],
+"se": [
+"A joined ear stretched too early breaks",
+"An ear with vitiated blood should not be joined",
+"Exercise and day sleep are good after joining"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। तुरन्त बढ़ाने से कान आमकोशी होकर टूटता है; अशुद्ध रक्त वाले कान का सन्धान वर्जित है; व्यायाम, दिवास्वप्न आदि वर्ज्य हैं।",
+"xe": "Statements 1 and 2 are correct. An ear stretched too early stays raw and breaks; ears with impure blood are not joined; exercise and day sleep must be avoided.",
+"r": "सु.सू. 16 (कर्णव्यधबन्धविधि)"
+},
+{
+"t": "stmt",
+"q": "पक्व शोफ के लक्षणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements describe a ripe (pakva) swelling?",
+"s": [
+"वेदना शान्त हो जाती है",
+"त्वचा पर वली (झुर्रियाँ) और पाण्डुता",
+"दबाने पर गड्ढा बनकर फिर उठ आता है"
+],
+"se": [
+"Pain subsides",
+"Wrinkles and pallor of skin",
+"On pressing, a pit forms and rises back"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। पक्व शोफ में वेदना शान्ति, पाण्डुता, अल्प शोफ, वली, त्वचा का फटना और दबाने पर गड्ढा बनकर फिर उठना होता है।",
+"xe": "All three statements are correct. A ripe swelling shows less pain, pallor, less swelling, wrinkles, skin cracking, and pitting that rises back.",
+"r": "सु.सू. 17 (आमपक्वैषणीय)"
+},
+{
+"t": "stmt",
+"q": "शस्त्रकर्म से पहले भोजन के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about feeding before surgery are correct?",
+"s": [
+"अन्न के संयोग से मूर्च्छा नहीं होती",
+"मद्यपी को तीक्ष्ण मद्य पिलाया जा सकता है",
+"सभी रोगों में बिना अपवाद भोजन कराना चाहिए"
+],
+"se": [
+"Food prevents fainting",
+"An alcohol user may be given strong wine",
+"Food must be given in every disease without exception"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। भोजन से मूर्च्छा नहीं होती और मत्त व्यक्ति शस्त्र का अनुभव नहीं करता; पर कुछ बताए गए रोगों (जैसे मूढ़गर्भ, उदर, अर्श) में भोजन नहीं कराया जाता।",
+"xe": "Statements 1 and 2 are correct. Food prevents fainting and the intoxicated do not feel the knife; but in certain stated diseases food is withheld.",
+"r": "सु.सू. 17 (आमपक्वैषणीय)"
+},
+{
+"t": "stmt",
+"q": "लेप के प्रकारों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about types of lepa are correct?",
+"s": [
+"प्रलेप शीत और पतला होता है",
+"प्रदेह उष्ण या शीत, गाढ़ा होता है",
+"आलेप मध्यम होता है और रक्त-पित्त प्रसादन करता है"
+],
+"se": [
+"Pralepa is cold and thin",
+"Pradeha is hot or cold and thick",
+"Alepa is intermediate and clears rakta-pitta"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। लेप तीन प्रकार का है: प्रलेप (शीत, पतला), प्रदेह (उष्ण या शीत, गाढ़ा, वात-कफ शामक) और आलेप (मध्यम, रक्त-पित्त प्रसादक)।",
+"xe": "All three statements are correct. Three kinds of lepa: Pralepa (cold, thin), Pradeha (hot or cold, thick, pacifies vata-kapha) and Alepa (medium, clears rakta-pitta).",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "stmt",
+"q": "आलेप के नियमों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about rules of alepa are correct?",
+"s": [
+"रात्रि में आलेप नहीं लगाना चाहिए",
+"सूखते हुए लेप को हटा देना चाहिए",
+"लेप के ऊपर नया लेप लगाना हितकर है"
+],
+"se": [
+"Alepa should not be applied at night",
+"A drying paste should be removed",
+"Applying fresh paste over old paste is good"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। रात्रि में ऊष्मा रुकने से आलेप वर्जित है; सूखा लेप पीडाकारक होने से हटाएँ; बासी लेप या लेप पर लेप कभी न लगाएँ।",
+"xe": "Statements 1 and 2 are correct. No alepa at night as heat is trapped; a dry paste is painful and should be removed; never apply stale paste or paste over paste.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "stmt",
+"q": "बन्ध बदलने के काल के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the interval for changing bandages are correct?",
+"s": [
+"पित्तज व्रण में शरद-ग्रीष्म में दिन में 2 बार",
+"कफज-वातज व्रण में हेमन्त-वसन्त में 3 दिन पर",
+"सभी व्रणों में सप्ताह में एक बार"
+],
+"se": [
+"Pittaja wound: twice a day in autumn and summer",
+"Kaphaja/vataja wound: every 3rd day in winter and spring",
+"All wounds: once a week"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। पित्तज-रक्तज व्रण का बन्ध शरद-ग्रीष्म में दिन में 2 बार और कफज-वातज का हेमन्त-वसन्त में 3 दिन पर बदलें।",
+"xe": "Statements 1 and 2 are correct. Change dressings of pitta/rakta wounds twice daily in autumn and summer, and of kapha/vata wounds every third day in winter and spring.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "stmt",
+"q": "किन व्रणों में बन्ध नहीं करना चाहिए?",
+"e": "In which wounds should bandaging be avoided?",
+"s": [
+"क्षार या अग्नि से दग्ध व्रण",
+"कुष्ठी और मधुमेही की पिडका",
+"अस्थि भग्न और कटी स्नायु"
+],
+"se": [
+"Wounds burnt by alkali or fire",
+"Boils of leprosy and diabetic patients",
+"Fractured bones and cut ligaments"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। क्षार-अग्निदग्ध, कुष्ठी, मधुमेही की पिडका, विषयुक्त व्रण आदि अबन्ध्य हैं; जबकि भग्न अस्थि और कटी स्नायु बन्ध से शीघ्र भरते हैं।",
+"xe": "Statements 1 and 2 are correct. Burns by alkali or fire, boils of leprosy and diabetes, and poisoned wounds are not bandaged; fractures and cut ligaments heal faster with bandage.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "stmt",
+"q": "व्रणी के पथ्य के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the wholesome diet of a wounded patient are correct?",
+"s": [
+"पुराने शालि का भात और जाङ्गल मांस",
+"पटोल, जीवन्ती जैसे शाक",
+"नया धान्य, माष, तिल"
+],
+"se": [
+"Old shali rice and meat of dry-land animals",
+"Vegetables like patola and jivanti",
+"New grain, black gram, sesame"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। पुराना शालि, जाङ्गल मांस, पटोल, जीवन्ती, तण्डुलीयक आदि पथ्य हैं; नया धान्य, माष, तिल आदि पूय बढ़ाने वाले अपथ्य हैं।",
+"xe": "Statements 1 and 2 are correct. Old rice, wild meat, patola and jivanti are wholesome; new grain, black gram and sesame increase pus and are to be avoided.",
+"r": "सु.सू. 19 (व्रणितोपासनीय)"
+},
+{
+"t": "stmt",
+"q": "एकान्त पथ्यतम विहार के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the most wholesome conduct are correct?",
+"s": [
+"ब्रह्मचर्य",
+"रात्रि में सोना",
+"दिन में सोना"
+],
+"se": [
+"Celibacy",
+"Sleeping at night",
+"Sleeping during the day"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। एकान्त पथ्यतम विहार हैं: ब्रह्मचर्य, निवात शयन, उष्ण जल स्नान, रात्रि में सोना और व्यायाम; दिवास्वप्न इनमें नहीं है।",
+"xe": "Statements 1 and 2 are correct. Most wholesome conduct: celibacy, sleeping in a windless place, warm bath, sleeping at night and exercise; day sleep is not included.",
+"r": "सु.सू. 20 (हिताहितीय)"
+},
+{
+"t": "stmt",
+"q": "दोष प्रकोप काल के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the time of dosha aggravation are correct?",
+"s": [
+"वात प्रकोप अन्न पचने के बाद होता है",
+"पित्त प्रकोप मध्याह्न और अर्धरात्रि में होता है",
+"कफ प्रकोप अपराह्ण में होता है"
+],
+"se": [
+"Vata aggravates after food is digested",
+"Pitta aggravates at midday and midnight",
+"Kapha aggravates in the afternoon"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वात: प्रत्यूष, अपराह्ण, अन्न पचने के बाद; पित्त: मध्याह्न, अर्धरात्रि, अन्न पचते समय; कफ: पूर्वाह्ण, प्रदोष और भोजन के तुरन्त बाद।",
+"xe": "Statements 1 and 2 are correct. Vata: dawn, afternoon and after digestion; Pitta: midday, midnight, during digestion; Kapha: forenoon, evening and just after meals.",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "stmt",
+"q": "व्रणवस्तु और व्रण के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the seats of wounds are correct?",
+"s": [
+"व्रणवस्तु 8 हैं",
+"केवल त्वक् में स्थित व्रण सुखसाध्य होता है",
+"आयत, चतुरस्र, वृत्त, त्रिपुटक आकृति वाले व्रण प्रशस्त हैं"
+],
+"se": [
+"There are 8 seats of wounds",
+"A wound confined to skin is easily curable",
+"Wounds that are oblong, square, round or triangular are favourable"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। त्वक्, मांस, सिरा, स्नायु, अस्थि, सन्धि, कोष्ठ, मर्म ये 8 व्रणवस्तु हैं; त्वग्गत व्रण सुखसाध्य; आयत, चतुरस्र, वृत्त, त्रिपुटक आकृतियाँ प्रशस्त हैं।",
+"xe": "All three statements are correct. The 8 seats are skin, muscle, vessels, ligaments, bone, joint, viscera and marma; skin wounds heal easily; oblong, square, round and triangular shapes are favourable.",
+"r": "सु.सू. 22 (व्रणास्रावविज्ञानीय)"
+},
+{
+"t": "match",
+"q": "पञ्च पित्त और उनके स्थान का मिलान करें:",
+"e": "Match the five pittas with their sites:",
+"A": [
+"रञ्जक",
+"साधक",
+"आलोचक",
+"भ्राजक"
+],
+"Ae": [
+"Ranjaka",
+"Sadhaka",
+"Alochaka",
+"Bhrajaka"
+],
+"B": [
+"दृष्टि",
+"त्वक्",
+"हृदय",
+"यकृत्, प्लीहा"
+],
+"Be": [
+"Eye",
+"Skin",
+"Heart",
+"Liver, spleen"
+],
+"o": [
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+]
+],
+"a": 3,
+"xh": "रञ्जक पित्त यकृत्-प्लीहा में, साधक हृदय में, आलोचक दृष्टि में और भ्राजक त्वचा में रहता है; पाचक पक्वाशय-आमाशय के मध्य।",
+"xe": "Ranjaka is in liver and spleen, Sadhaka in the heart, Alochaka in the eye and Bhrajaka in the skin; Pachaka lies between the stomach and intestine.",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "match",
+"q": "पञ्च श्लेष्मा और उनके स्थान का मिलान करें:",
+"e": "Match the five kaphas with their sites:",
+"A": [
+"अवलम्बक",
+"बोधक",
+"तर्पक",
+"श्लेषक"
+],
+"Ae": [
+"Avalambaka",
+"Bodhaka",
+"Tarpaka",
+"Shleshaka"
+],
+"B": [
+"जिह्वामूल, कण्ठ",
+"शिर",
+"सन्धि",
+"उरस्"
+],
+"Be": [
+"Root of tongue, throat",
+"Head",
+"Joints",
+"Chest"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+]
+],
+"a": 2,
+"xh": "अवलम्बक उरस् में, बोधक जिह्वामूल-कण्ठ में, तर्पक शिर में और श्लेषक सन्धियों में रहता है; क्लेदक आमाशय में।",
+"xe": "Avalambaka in chest, Bodhaka at tongue root and throat, Tarpaka in head, Shleshaka in joints; Kledaka in the stomach.",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "match",
+"q": "लेप में स्नेह की मात्रा का मिलान करें:",
+"e": "Match the dosha with the proportion of fat in a paste:",
+"A": [
+"पित्तज",
+"वातज",
+"कफज",
+"आलेप की मोटाई"
+],
+"Ae": [
+"Pittaja",
+"Vataja",
+"Kaphaja",
+"Thickness of alepa"
+],
+"B": [
+"आर्द्र महिष-चर्म",
+"1/6 भाग",
+"1/8 भाग",
+"1/4 भाग"
+],
+"Be": [
+"Wet buffalo hide",
+"1/6 part",
+"1/8 part",
+"1/4 part"
+],
+"o": [
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+]
+],
+"a": 2,
+"xh": "लेप में पित्तज में 1/6, वातज में 1/4 और कफज में 1/8 भाग स्नेह मिलाया जाता है; मोटाई गीले महिष-चर्म जितनी।",
+"xe": "Fat in paste: 1/6 for pitta, 1/4 for vata, 1/8 for kapha; thickness like a wet buffalo hide.",
+"r": "सु.सू. 18 (व्रणालेपनबन्धविधि)"
+},
+{
+"t": "match",
+"q": "दिशा की वायु और उसके गुण का मिलान करें:",
+"e": "Match the wind with its quality:",
+"A": [
+"पूर्वी वायु",
+"दक्षिणी वायु",
+"पश्चिमी वायु",
+"उत्तरी वायु"
+],
+"Ae": [
+"Eastern wind",
+"Southern wind",
+"Western wind",
+"Northern wind"
+],
+"B": [
+"श्रेष्ठ, चक्षुष्य, बलवर्धक",
+"मधुर, लवण, गुरु, विदाही",
+"स्निग्ध, मृदु, शीत, दोषों को कुपित न करने वाली",
+"विशद, रूक्ष, कफ-मेद शोषक"
+],
+"Be": [
+"Best, good for eyes, strengthening",
+"Sweet, salty, heavy, burning",
+"Unctuous, soft, cold, does not provoke doshas",
+"Clear, dry, dries kapha and fat"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+]
+],
+"a": 1,
+"xh": "पूर्वी वायु मधुर-लवण-गुरु-विदाही; दक्षिणी श्रेष्ठ, चक्षुष्य; पश्चिमी विशद, रूक्ष, शोषक; उत्तरी स्निग्ध, मृदु, शीत और दोष अकोपक है।",
+"xe": "East: sweet, salty, heavy; South: best, good for eyes; West: clear, dry, drying; North: unctuous, soft, cold, non-provoking.",
+"r": "सु.सू. 20 (हिताहितीय)"
+},
+{
+"t": "match",
+"q": "व्रणवस्तु और उससे होने वाले स्राव का मिलान करें:",
+"e": "Match the seat of wound with its discharge:",
+"A": [
+"त्वक्",
+"मांस",
+"पक्वाशय",
+"रक्ताशय"
+],
+"Ae": [
+"Skin",
+"Muscle",
+"Intestine (pakvashaya)",
+"Seat of blood"
+],
+"B": [
+"क्षारोदक जैसा",
+"घृत जैसा, गाढ़ा, श्वेत, पिच्छिल",
+"जल जैसा, थोड़ा विस्र, पीताभ",
+"पुलाकोदक (भूसी के जल) जैसा"
+],
+"Be": [
+"Like alkaline water",
+"Ghee-like, thick, white, slimy",
+"Watery, slightly fleshy smell, yellowish",
+"Like water of husk (pulakodaka)"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+]
+],
+"a": 2,
+"xh": "त्वग्गत व्रण का स्राव जल जैसा, मांसगत का घृत जैसा; पक्वाशय से पुलाकोदक जैसा और रक्ताशय से क्षारोदक जैसा स्राव असाध्य है।",
+"xe": "Skin: watery; muscle: ghee-like; from the intestine like husk-water and from the blood seat like alkaline water, both incurable.",
+"r": "सु.सू. 22 (व्रणास्रावविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सुश्रुत के अनुसार कोई द्रव्य एकान्त हित या एकान्त अहित नहीं होता।",
+"Ae": "According to Sushruta, no substance is absolutely wholesome or unwholesome.",
+"R": "द्रव्य स्वभाव और संयोग से एकान्त हित, एकान्त अहित या हिताहित होते हैं।",
+"Re": "By nature and combination, substances are absolutely wholesome, absolutely unwholesome, or both.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: यह कुछ आचार्यों का मत है जिसे सुश्रुत ने खण्डित किया। R सही है: जल, घृत, दुग्ध एकान्त हित और अग्नि, क्षार, विष एकान्त अहित हैं।",
+"xe": "A is false: this is the view of some teachers that Sushruta rejects. R is true: water, ghee, milk are absolutely wholesome; fire, alkali, poison absolutely unwholesome.",
+"r": "सु.सू. 20 (हिताहितीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सञ्चय अवस्था में ही दोषों को दूर करना सबसे अच्छा है।",
+"Ae": "It is best to remove doshas at the stage of accumulation itself.",
+"R": "सञ्चय में दूर किए गए दोष आगे की गति नहीं पाते, जबकि आगे की अवस्थाओं में वे अधिक बलवान होते हैं।",
+"Re": "Doshas removed at accumulation do not progress, while in later stages they grow stronger.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R ही A का कारण है: सञ्चय में हटाए दोष आगे नहीं बढ़ते।",
+"xe": "Both true and R explains A: doshas removed at accumulation cannot progress further.",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दोषों के प्रसर का हेतु वायु है।",
+"Ae": "Vata is the cause of the spread (prasara) of doshas.",
+"R": "वायु गतिमान है और रजोगुण प्रधान है, जो सब भावों का प्रवर्तक है।",
+"Re": "Vata is mobile and predominant in rajas, which sets all things in motion.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की सही व्याख्या है: गतिशील, रजोगुणी वायु ही अचेतन दोषों को फैलाती है।",
+"xe": "Both true and R explains A: mobile, rajasic vata spreads the inert doshas.",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "शरीर को 'त्रिस्थूण' कहा जाता है।",
+"Ae": "The body is called 'tristhuna' (three-pillared).",
+"R": "रक्त दोषों के बिना कभी प्रकुपित नहीं होता।",
+"Re": "Rakta never gets vitiated without the doshas.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "A सही है: वात, पित्त, कफ तीन खम्भों की तरह शरीर को धारण करते हैं। R भी सही है, पर वह A की व्याख्या नहीं करता।",
+"xe": "A is true: vata, pitta and kapha hold the body like three pillars. R is also true but does not explain A.",
+"r": "सु.सू. 21 (व्रणप्रश्न)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "व्रण को दिन में नहीं सोना चाहिए।",
+"Ae": "A wounded patient should not sleep in the day.",
+"R": "दिवास्वप्न से व्रण में कण्डू, गौरव, शोथ, वेदना, राग और अधिक स्राव होता है।",
+"Re": "Day sleep causes itching, heaviness, swelling, pain, redness and excess discharge in the wound.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण बताता है।",
+"xe": "Both A and R are true and R explains A.",
+"r": "सु.सू. 19 (व्रणितोपासनीय)"
+}
+]
+}

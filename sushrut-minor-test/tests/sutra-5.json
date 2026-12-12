@@ -1,0 +1,1654 @@
+{
+"id": "sutra-5",
+"sthana": "सूत्र स्थान",
+"en": "Sutra Sthana",
+"test": 5,
+"chapters": [
+31,
+38
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "बिना अन्य उपद्रव के पैरों से उठा शोथ किसके लिए घातक बताया गया है?",
+"e": "A swelling starting from the feet without other complications is fatal for whom?",
+"o": [
+[
+"बालक",
+"A child"
+],
+[
+"दोनों",
+"Both"
+],
+[
+"स्त्री",
+"A woman"
+],
+[
+"पुरुष",
+"A man"
+]
+],
+"a": 3,
+"xh": "पैरों से उठा शोथ पुरुष को, मुख से उठा स्त्री को और गुह्य से उठा दोनों को मारता है।",
+"xe": "Swelling starting in the feet kills a man, from the face a woman, and from the genitals both.",
+"r": "सु.सू. 31 (छायाविप्रतिपत्ति)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मृत्यु के कारण कौन-से बताए गए हैं?",
+"e": "According to Sushruta, what are the causes of death?",
+"o": [
+[
+"विषम उपचार, पूर्वजन्म के कर्म, प्राणियों की अनित्यता",
+"Wrong treatment, past karma, impermanence of beings"
+],
+[
+"केवल विष",
+"Only poison"
+],
+[
+"केवल अभिघात",
+"Only injury"
+],
+[
+"केवल वृद्धावस्था",
+"Only old age"
+]
+],
+"a": 0,
+"xh": "मृत्यु के कारण विषम उपचार, पूर्वजन्म के कर्म और प्राणियों की अनित्यता बताए गए हैं।",
+"xe": "The causes of death are improper treatment, deeds of past lives and the impermanence of living beings.",
+"r": "सु.सू. 31 (छायाविप्रतिपत्ति)"
+},
+{
+"t": "one",
+"q": "जिस पर श्याव, लोहित, नील या पीत छाया आ जाए, वह कैसा माना जाता है?",
+"e": "A person on whom a dusky, red, blue or yellow shade appears is considered what?",
+"o": [
+[
+"मरणासन्न",
+"Near death"
+],
+[
+"मध्यायु",
+"Of medium lifespan"
+],
+[
+"दीर्घायु",
+"Long-lived"
+],
+[
+"स्वस्थ",
+"Healthy"
+]
+],
+"a": 0,
+"xh": "श्याव, लोहित, नील या पीत छाया आना निश्चित मरणासन्नता का लक्षण है।",
+"xe": "The appearance of a dusky, red, blue or yellow shade indicates certain approaching death.",
+"r": "सु.सू. 31 (छायाविप्रतिपत्ति)"
+},
+{
+"t": "one",
+"q": "जिसकी महाव्याधि अचानक निवृत्त हो जाए और आहार का फल न दिखे, उसका क्या होता है?",
+"e": "What happens to one whose major disease suddenly disappears and food shows no benefit?",
+"o": [
+[
+"वह नष्ट होता है",
+"He perishes"
+],
+[
+"वह स्वस्थ हो जाता है",
+"He recovers"
+],
+[
+"कोई प्रभाव नहीं",
+"No effect"
+],
+[
+"वह याप्य हो जाता है",
+"It becomes yapya"
+]
+],
+"a": 0,
+"xh": "महाव्याधि का अचानक शान्त होना और आहार का फल न दिखना मृत्यु का लक्षण है।",
+"xe": "Sudden disappearance of a major disease with no benefit from food signals death.",
+"r": "सु.सू. 32 (स्वभावविप्रतिपत्ति)"
+},
+{
+"t": "one",
+"q": "अष्ट महागद में कौन-सा रोग शामिल नहीं है?",
+"e": "Which disease is NOT among the eight major diseases (ashta mahagada)?",
+"o": [
+[
+"भगन्दर",
+"Bhagandara"
+],
+[
+"प्रमेह",
+"Prameha"
+],
+[
+"ज्वर",
+"Jvara (fever)"
+],
+[
+"मूढगर्भ",
+"Mudhagarbha"
+]
+],
+"a": 2,
+"xh": "अष्ट महागद हैं: वातव्याधि, प्रमेह, कुष्ठ, अर्श, भगन्दर, अश्मरी, मूढगर्भ, उदर; ज्वर इनमें नहीं है।",
+"xe": "The eight major diseases are vatavyadhi, prameha, kushtha, arsha, bhagandara, ashmari, mudhagarbha, udara; fever is not one.",
+"r": "सु.सू. 33 (अवारणीय)"
+},
+{
+"t": "one",
+"q": "किस भगन्दर रोगी को त्याग देना चाहिए?",
+"e": "Which patient of bhagandara should be refused treatment?",
+"o": [
+[
+"जिसके भगन्दर से वायु, मूत्र, पुरीष, कृमि और शुक्र निकलें",
+"One whose fistula passes flatus, urine, faeces, worms and semen"
+],
+[
+"जिसमें केवल हल्का स्राव हो",
+"One with mild discharge"
+],
+[
+"जो नया रोग हो",
+"A recent case"
+],
+[
+"जो युवा हो",
+"A young patient"
+]
+],
+"a": 0,
+"xh": "जिसके भगन्दर से वायु, मूत्र, पुरीष, कृमि और शुक्र निकलें, वह असाध्य है।",
+"xe": "A fistula passing flatus, urine, faeces, worms and semen is incurable.",
+"r": "सु.सू. 33 (अवारणीय)"
+},
+{
+"t": "one",
+"q": "किस पाण्डु रोगी की मृत्यु निश्चित बताई गई है?",
+"e": "Which pandu patient is said to die?",
+"o": [
+[
+"जिसकी भूख ठीक हो",
+"One with good appetite"
+],
+[
+"जिसे हल्की थकान हो",
+"One with mild fatigue"
+],
+[
+"जिसके दाँत, नख, नेत्र पाण्डु हों और सब कुछ पाण्डु दिखे",
+"One whose teeth, nails, eyes are pale and who sees everything pale"
+],
+[
+"जो युवा हो",
+"A young one"
+]
+],
+"a": 2,
+"xh": "दाँत, नख, नेत्र पाण्डु हों और सब कुछ पाण्डु दिखे, ऐसा पाण्डु रोगी नष्ट होता है।",
+"xe": "The pandu patient with pale teeth, nails and eyes who sees everything pale perishes.",
+"r": "सु.सू. 33 (अवारणीय)"
+},
+{
+"t": "one",
+"q": "अथर्ववेदियों के अनुसार कुल कितनी मृत्यु बताई गई हैं?",
+"e": "According to the followers of Atharvaveda, how many kinds of death are there?",
+"o": [
+[
+"100",
+"100"
+],
+[
+"101",
+"101"
+],
+[
+"108",
+"108"
+],
+[
+"8",
+"8"
+]
+],
+"a": 1,
+"xh": "अथर्ववेदी 101 मृत्यु बताते हैं: 1 कालमृत्यु और शेष 100 आगन्तुज (अकाल)।",
+"xe": "They describe 101 deaths: 1 timely death and 100 untimely (accidental) ones.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "one",
+"q": "युद्ध यात्रा में राजा की विशेष रूप से किससे रक्षा करनी चाहिए?",
+"e": "During a military campaign, the king must be specially guarded against what?",
+"o": [
+[
+"थकान",
+"Fatigue"
+],
+[
+"भूख",
+"Hunger"
+],
+[
+"शीत",
+"Cold"
+],
+[
+"विष",
+"Poison"
+]
+],
+"a": 3,
+"xh": "विजय चाहने वाले राजा की यात्रा में विशेषकर विष से रक्षा करनी चाहिए, क्योंकि शत्रु मार्ग, जल, छाया, भोजन, घास, ईंधन को दूषित करते हैं।",
+"xe": "The king must be specially protected from poison, as enemies poison roads, water, shade, food, fodder and fuel.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "one",
+"q": "चिकित्सा के चार पादों में सबसे प्रधान कौन है?",
+"e": "Which of the four limbs of treatment is the most important?",
+"o": [
+[
+"भेषज",
+"The drug"
+],
+[
+"रोगी",
+"The patient"
+],
+[
+"परिचारक",
+"The attendant"
+],
+[
+"वैद्य",
+"The physician"
+]
+],
+"a": 3,
+"xh": "वैद्य के बिना बाकी तीन पाद निरर्थक हैं, जैसे अध्वर्यु के बिना यज्ञ; गुणवान वैद्य अकेले भी रोगी को तार देता है।",
+"xe": "Without the physician the other three limbs are useless, like a sacrifice without the adhvaryu; a skilled physician alone can save the patient.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "one",
+"q": "चिकित्सा आरम्भ करने से पहले सबसे पहले किसकी परीक्षा करनी चाहिए?",
+"e": "What should be examined first before starting treatment?",
+"o": [
+[
+"सात्म्य",
+"Habituation"
+],
+[
+"देश",
+"Region"
+],
+[
+"अग्नि",
+"Agni"
+],
+[
+"आयु",
+"Lifespan (ayu)"
+]
+],
+"a": 3,
+"xh": "चिकित्सा से पहले सबसे पहले आयु की परीक्षा करें; आयु शेष हो तो व्याधि, ऋतु, अग्नि, वय आदि की परीक्षा करें।",
+"xe": "First examine the lifespan; if life remains, then examine disease, season, agni, age and so on.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "मध्यम आयु वाले व्यक्ति की परम आयु कितनी बताई गई है?",
+"e": "What is the maximum lifespan of a person with medium longevity?",
+"o": [
+[
+"70 वर्ष",
+"70 years"
+],
+[
+"60 वर्ष",
+"60 years"
+],
+[
+"50 वर्ष",
+"50 years"
+],
+[
+"100 वर्ष",
+"100 years"
+]
+],
+"a": 0,
+"xh": "आँखों के नीचे स्पष्ट रेखाएँ, मांसल पैर-कान आदि लक्षण वाले मध्यम आयु वाले की परम आयु 70 वर्ष है।",
+"xe": "One with medium-life signs, like clear lines below the eyes, lives up to 70 years.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "किस आयु में पुरुष और स्त्री को समान वीर्य वाला (पूर्ण) माना गया है?",
+"e": "At what ages are man and woman considered of equal (full) vigour?",
+"o": [
+[
+"पुरुष 30, स्त्री 20",
+"Man 30, woman 20"
+],
+[
+"पुरुष 25 वर्ष, स्त्री 16 वर्ष",
+"Man 25, woman 16"
+],
+[
+"पुरुष 20, स्त्री 12",
+"Man 20, woman 12"
+],
+[
+"दोनों 18",
+"Both 18"
+]
+],
+"a": 1,
+"xh": "25वें वर्ष में पुरुष और 16वें वर्ष में स्त्री को समान वीर्य वाला जानना चाहिए।",
+"xe": "A man of 25 and a woman of 16 are to be regarded as of equal vigour.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "विषमाग्नि किस दोष से होती है?",
+"e": "Vishamagni (irregular digestion) is caused by which dosha?",
+"o": [
+[
+"सम दोष",
+"Balanced doshas"
+],
+[
+"पित्त",
+"Pitta"
+],
+[
+"वात",
+"Vata"
+],
+[
+"कफ",
+"Kapha"
+]
+],
+"a": 2,
+"xh": "विषमाग्नि वात से, तीक्ष्णाग्नि पित्त से, मन्दाग्नि कफ से और समाग्नि सम दोषों से होती है।",
+"xe": "Irregular agni is due to vata, sharp agni to pitta, dull agni to kapha and balanced agni to balanced doshas.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार 'बाल' अवस्था कब तक मानी गई है?",
+"e": "According to Sushruta, childhood lasts until what age?",
+"o": [
+[
+"20 वर्ष तक",
+"Up to 20 years"
+],
+[
+"25 वर्ष तक",
+"Up to 25 years"
+],
+[
+"12 वर्ष तक",
+"Up to 12 years"
+],
+[
+"16 वर्ष से कम",
+"Below 16 years"
+]
+],
+"a": 3,
+"xh": "16 वर्ष से कम बाल, 16 से 70 मध्य और 70 से ऊपर वृद्ध; बाल के भेद क्षीरप, क्षीरान्नाद, अन्नाद हैं।",
+"xe": "Below 16 is childhood, 16 to 70 middle age, above 70 old age; children are milk-fed, milk-and-food-fed, or food-fed.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "बाल अवस्था में कौन-सा दोष अधिक बढ़ता है?",
+"e": "Which dosha predominates in childhood?",
+"o": [
+[
+"पित्त",
+"Pitta"
+],
+[
+"श्लेष्मा",
+"Kapha"
+],
+[
+"सब समान",
+"All equal"
+],
+[
+"वात",
+"Vata"
+]
+],
+"a": 1,
+"xh": "बाल में श्लेष्मा, मध्य में पित्त और वृद्ध में वायु अधिक बढ़ता है।",
+"xe": "Kapha predominates in childhood, pitta in middle age and vata in old age.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "सत्त्व की परिभाषा क्या है?",
+"e": "How is sattva (mental strength) defined?",
+"o": [
+[
+"व्यसन और अभ्युदय में मन को व्याकुल न होने देने वाला",
+"That which keeps the mind steady in adversity and prosperity"
+],
+[
+"शुक्र धातु",
+"Semen"
+],
+[
+"अग्नि बल",
+"Digestive power"
+],
+[
+"शारीरिक बल",
+"Physical strength"
+]
+],
+"a": 0,
+"xh": "सत्त्व वह है जो विपत्ति, अभ्युदय और क्रिया आदि अवसरों पर मन को व्याकुल न होने दे।",
+"xe": "Sattva is what keeps one unshaken in calamity, prosperity and action.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "जाङ्गल देश में कौन-से रोग अधिक होते हैं?",
+"e": "Which diseases are more common in the jangala (dry) region?",
+"o": [
+[
+"कफ-वात रोग",
+"Kapha-vata diseases"
+],
+[
+"वात-पित्त रोग",
+"Vata-pitta diseases"
+],
+[
+"केवल कफ रोग",
+"Only kapha diseases"
+],
+[
+"कोई रोग नहीं",
+"No diseases"
+]
+],
+"a": 1,
+"xh": "जाङ्गल देश खुला, अल्प वर्षा वाला, उष्ण वायु वाला है; वहाँ वात-पित्त रोग अधिक होते हैं; आनूप में कफ-वात।",
+"xe": "The jangala region is open, dry and hot, with more vata-pitta diseases; the marshy anupa has more kapha-vata diseases.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "one",
+"q": "कौन-से द्रव्य पुराने होने पर ही श्रेष्ठ बताए गए हैं?",
+"e": "Which drugs are said to be better when old?",
+"o": [
+[
+"केवल मूल",
+"Only roots"
+],
+[
+"सब औषधियाँ",
+"All drugs"
+],
+[
+"मधु, घृत, गुड, पिप्पली, विडङ्ग",
+"Honey, ghee, jaggery, pippali, vidanga"
+],
+[
+"केवल पत्र",
+"Only leaves"
+]
+],
+"a": 2,
+"xh": "सब औषध नए लें, सिवाय मधु, घृत, गुड, पिप्पली और विडङ्ग के, जो पुराने श्रेष्ठ हैं।",
+"xe": "All drugs should be fresh except honey, ghee, jaggery, pippali and vidanga, which are better old.",
+"r": "सु.सू. 36 (भूमिप्रविभागीय)"
+},
+{
+"t": "one",
+"q": "औषधियों की पहचान किनसे करनी चाहिए?",
+"e": "From whom should one learn to identify medicinal plants?",
+"o": [
+[
+"गोपाल, तपस्वी, व्याध और वनचारी",
+"Cowherds, ascetics, hunters and forest dwellers"
+],
+[
+"केवल राजा से",
+"Only the king"
+],
+[
+"केवल ग्रन्थ से",
+"Only books"
+],
+[
+"व्यापारियों से",
+"Traders"
+]
+],
+"a": 0,
+"xh": "गोपाल, तपस्वी, व्याध, अन्य वनचारी और कन्दमूलाहारी लोगों से औषधियों की पहचान करें।",
+"xe": "Learn plant identification from cowherds, ascetics, hunters, forest dwellers and root-eaters.",
+"r": "सु.सू. 36 (भूमिप्रविभागीय)"
+},
+{
+"t": "one",
+"q": "पृथ्वी और जल गुण बहुल भूमि से कौन-से द्रव्य लेने चाहिए?",
+"e": "Drugs for which action are collected from land rich in earth and water qualities?",
+"o": [
+[
+"शिरोविरेचन",
+"Nasal purgation"
+],
+[
+"संशमन",
+"Pacification"
+],
+[
+"विरेचन",
+"Purgation (virechana)"
+],
+[
+"वमन",
+"Emesis (vamana)"
+]
+],
+"a": 2,
+"xh": "पृथ्वी+जल गुण बहुल भूमि से विरेचन द्रव्य, अग्नि+आकाश+वायु गुण बहुल से वमन द्रव्य और उभय गुण से उभयतोभाग द्रव्य लें।",
+"xe": "Purgatives from earth-water rich land, emetics from fire-air-space rich land, and drugs of both actions from mixed land.",
+"r": "सु.सू. 36 (भूमिप्रविभागीय)"
+},
+{
+"t": "one",
+"q": "वातज शोथहर प्रलेप में कौन-से द्रव्य हैं?",
+"e": "Which drugs form the paste for vataja swelling?",
+"o": [
+[
+"दूर्वा, नलमूल, मधुक, चन्दन",
+"Durva, nala root, madhuka, chandana"
+],
+[
+"लोध्र, हरीतकी, सारिवा",
+"Lodhra, haritaki, sariva"
+],
+[
+"अजगन्धा, अश्वगन्धा, अजशृङ्गी",
+"Ajagandha, ashwagandha, ajashringi"
+],
+[
+"मातुलुङ्ग, अग्निमन्थ, देवदारु, शुण्ठी, रास्ना",
+"Matulunga, agnimantha, devadaru, shunthi, rasna"
+]
+],
+"a": 3,
+"xh": "वातज शोथ में मातुलुङ्ग, अग्निमन्थ, भद्रदारु, महौषध, अहिंस्रा, रास्ना; पित्तज में दूर्वा, नलमूल, मधुक, चन्दन; कफज में अजगन्धा आदि।",
+"xe": "Vataja: matulunga, agnimantha, devadaru, shunthi, rasna; pittaja: durva, nala, madhuka, chandana; kaphaja: ajagandha etc.",
+"r": "सु.सू. 37 (मिश्रक)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने संक्षेप में द्रव्यों के कितने गण बताए हैं?",
+"e": "How many groups (gana) of drugs does Sushruta list?",
+"o": [
+[
+"45",
+"45"
+],
+[
+"37",
+"37"
+],
+[
+"32",
+"32"
+],
+[
+"50",
+"50"
+]
+],
+"a": 1,
+"xh": "सुश्रुत ने द्रव्यसंग्रहणीय अध्याय में संक्षेप में 37 गण बताए हैं (चरक के 50 महाकषाय हैं)।",
+"xe": "Sushruta lists 37 groups of drugs (Charaka has 50 mahakashayas).",
+"r": "सु.सू. 38 (द्रव्यसंग्रहणीय)"
+},
+{
+"t": "one",
+"q": "अश्मरी, शर्करा और मूत्रकृच्छ्र नाशक, वातविकार हर गण कौन-सा है?",
+"e": "Which gana relieves vata disorders, stone, gravel and dysuria?",
+"o": [
+[
+"सारिवादि गण",
+"Sarivadi gana"
+],
+[
+"काकोल्यादि गण",
+"Kakolyadi gana"
+],
+[
+"वीरतर्वादि गण",
+"Viratarvadi gana"
+],
+[
+"आरग्वधादि गण",
+"Aragvadhadi gana"
+]
+],
+"a": 2,
+"xh": "वीरतर्वादि गण वातविकार, अश्मरी, शर्करा, मूत्रकृच्छ्र, मूत्राघात नाशक है; ऊषकादि भी अश्मरी हर है पर वह कफ-मेद शोषक है।",
+"xe": "Viratarvadi gana relieves vata disorders, stone, gravel and dysuria; Ushakadi also helps stone but mainly dries kapha and fat.",
+"r": "सु.सू. 38 (द्रव्यसंग्रहणीय)"
+},
+{
+"t": "one",
+"q": "जीवन, बृंहण, वृष्य और स्तन्यजनन गण कौन-सा है?",
+"e": "Which gana is vitalising, nourishing, aphrodisiac and galactagogue?",
+"o": [
+[
+"सालसारादि गण",
+"Salasaradi gana"
+],
+[
+"काकोल्यादि गण",
+"Kakolyadi gana"
+],
+[
+"अर्कादि गण",
+"Arkadi gana"
+],
+[
+"मुस्तादि गण",
+"Mustadi gana"
+]
+],
+"a": 1,
+"xh": "काकोल्यादि गण पित्त-रक्त-वात नाशक, जीवन, बृंहण, वृष्य, स्तन्यजनन और कफकारक है।",
+"xe": "Kakolyadi gana pacifies pitta, rakta and vata and is vitalising, nourishing, aphrodisiac and promotes lactation.",
+"r": "सु.सू. 38 (द्रव्यसंग्रहणीय)"
+},
+{
+"t": "stmt",
+"q": "छाया और मुख के अरिष्ट लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about fatal signs of face and shade are correct?",
+"s": [
+"नीचे का ओष्ठ लटके और ऊपर का उठ जाए तो जीवन दुर्लभ",
+"जिह्वा कृष्ण, स्तब्ध, सूजी हो तो शीघ्र मृत्यु",
+"केशों में माँग बनना दीर्घायु का लक्षण है"
+],
+"se": [
+"Lower lip hanging and upper raised: survival rare",
+"Tongue black, stiff and swollen: quick death",
+"A parting forming in the hair is a sign of long life"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। ओष्ठ विकृति और कृष्ण-स्तब्ध जिह्वा मृत्यु सूचक हैं; केशों में सीमन्त बनना भी शीघ्र मृत्यु का लक्षण है, दीर्घायु का नहीं।",
+"xe": "Statements 1 and 2 are correct. Lip deformity and a black stiff tongue foretell death; a parting forming in the hair also means early death, not long life.",
+"r": "सु.सू. 31 (छायाविप्रतिपत्ति)"
+},
+{
+"t": "stmt",
+"q": "मरणासन्न के लक्षणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about signs of approaching death are correct?",
+"s": [
+"काकोच्छ्वास (कौवे जैसा श्वास)",
+"ललाट पर जूँ आना और कौवों का बलि न खाना",
+"अङ्गों का अचानक अत्यधिक हल्का या भारी होना"
+],
+"se": [
+"Crow-like breathing",
+"Lice on the forehead and crows refusing the offering",
+"Body suddenly becoming very light or heavy"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। काकोच्छ्वास, ललाट पर जूँ, कौवों का बलि न खाना और अङ्गों का अचानक हल्का या भारी होना, ये सब मरणासन्नता के लक्षण हैं।",
+"xe": "All three statements are correct. Crow-like breathing, lice on the forehead, crows refusing offerings and sudden lightness or heaviness of body all signal death.",
+"r": "सु.सू. 31 (छायाविप्रतिपत्ति)"
+},
+{
+"t": "stmt",
+"q": "स्वभावविप्रतिपत्ति के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about reversal of natural features are correct?",
+"s": [
+"शुक्ल अङ्ग का कृष्ण होना मृत्यु सूचक है",
+"स्थिर का मृदु और मृदु का कठोर होना",
+"सम्यक् चिकित्सा से भी विकार बढ़ते जाना शुभ है"
+],
+"se": [
+"White parts turning black signals death",
+"Firm becoming soft and soft becoming hard",
+"A disease growing despite proper treatment is a good sign"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। स्वाभाविक भावों का उलटा होना मृत्यु सूचक है; सम्यक् चिकित्सा से भी विकार बढ़ना गतायु का लक्षण है, शुभ नहीं।",
+"xe": "Statements 1 and 2 are correct. Reversal of natural features signals death; a disease worsening despite good treatment is a sign of ended life, not a good one.",
+"r": "सु.सू. 32 (स्वभावविप्रतिपत्ति)"
+},
+{
+"t": "stmt",
+"q": "अष्ट महागद के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the eight major diseases are correct?",
+"s": [
+"ये स्वभाव से ही दुश्चिकित्स्य हैं",
+"उपद्रवों से युक्त होने पर ये रसायन के बिना अवार्य हो जाते हैं",
+"अश्मरी और उदर इनमें शामिल हैं"
+],
+"se": [
+"They are difficult to treat by nature",
+"With complications they become incurable without rasayana",
+"Ashmari and udara are among them"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। अष्ट महागद स्वभाव से दुश्चिकित्स्य हैं और उपद्रवों के साथ अवार्य हो जाते हैं; अश्मरी और उदर इनमें गिने गए हैं।",
+"xe": "All three statements are correct. The eight major diseases are hard to treat by nature, incurable with complications, and include stone and abdominal diseases.",
+"r": "सु.सू. 33 (अवारणीय)"
+},
+{
+"t": "stmt",
+"q": "ज्वर के असाध्य लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about fatal signs in fever are correct?",
+"s": [
+"बाहर शीत और भीतर उष्ण",
+"रोम खड़े, नेत्र लाल, सदा मुख से श्वास",
+"भूख का सामान्य होना"
+],
+"se": [
+"Cold outside and hot inside",
+"Hair standing, red eyes, constant mouth breathing",
+"Normal appetite"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। बाहर शीत, भीतर उष्ण, संज्ञाहीनता, रोमहर्ष, लाल नेत्र और मुख से श्वास ज्वर के मारक लक्षण हैं; सामान्य भूख ऐसा लक्षण नहीं।",
+"xe": "Statements 1 and 2 are correct. Cold outside with heat inside, unconsciousness, raised hair, red eyes and mouth breathing are fatal fever signs; normal appetite is not.",
+"r": "सु.सू. 33 (अवारणीय)"
+},
+{
+"t": "stmt",
+"q": "चिकित्सा के चार पादों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the four limbs of treatment are correct?",
+"s": [
+"वैद्य, रोगी, भेषज और परिचारक चार पाद हैं",
+"वैद्य के बिना बाकी तीन पाद निरर्थक हैं",
+"गुणवान वैद्य अकेले भी रोगी को तार सकता है"
+],
+"se": [
+"Physician, patient, drug and attendant are the four limbs",
+"Without the physician the other three are useless",
+"A skilled physician alone can save the patient"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। चार पाद हैं: वैद्य, रोगी, भेषज, परिचारक; वैद्य के बिना बाकी निरर्थक हैं और गुणवान वैद्य अकेले भी नाविक की तरह रोगी को पार लगाता है।",
+"xe": "All three statements are correct. The four limbs are physician, patient, drug and attendant; without the physician the rest fail, and a good physician alone can save like a helmsman.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "stmt",
+"q": "रोगी पाद के गुणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the qualities of a good patient are correct?",
+"s": [
+"आयुष्मान, सत्त्ववान और साध्य",
+"द्रव्यवान, आस्तिक और वैद्य के वचन में रहने वाला",
+"लघुहस्त और शूर"
+],
+"se": [
+"Long-lived, strong-minded and curable",
+"Wealthy, a believer and obedient to the physician",
+"Light-handed and brave"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रोगी के गुण: आयुष्मान, सत्त्ववान, साध्य, द्रव्यवान, आत्मवान, आस्तिक, वैद्यवाक्यस्थ; लघुहस्त और शूर वैद्य के गुण हैं।",
+"xe": "Statements 1 and 2 are correct. Patient qualities: long-lived, strong-minded, curable, wealthy, self-controlled, believing and obedient; light hand and courage belong to the physician.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "stmt",
+"q": "दीर्घायु के लक्षणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about signs of long life are correct?",
+"s": [
+"गूढ़ सन्धि, सिरा, स्नायु",
+"संहत अङ्ग और स्थिर इन्द्रियाँ",
+"छोटे पर्व और वक्ष पर अवलीढ चिह्न"
+],
+"se": [
+"Well-hidden joints, veins and ligaments",
+"Compact body and steady senses",
+"Short finger joints and whorl marks on the chest"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। गूढ़ सन्धि-सिरा-स्नायु, संहत अङ्ग, स्थिर इन्द्रियाँ दीर्घायु के लक्षण हैं; छोटे पर्व और अवलीढ चिह्न अल्पायु के लक्षण हैं।",
+"xe": "Statements 1 and 2 are correct. Hidden joints and vessels, compact body and steady senses indicate long life; short finger joints and whorls indicate short life.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "stmt",
+"q": "व्याधि के भेदों (औपसर्गिक आदि) पर कौन-से कथन सही हैं?",
+"e": "Which statements about aupasargika and related disease types are correct?",
+"s": [
+"औपसर्गिक व्याधि पहले की व्याधि में बाद में होने वाली, 'उपद्रव' है",
+"प्राक्केवल बिना पूर्वरूप और बिना उपद्रव की व्याधि है",
+"अन्यलक्षण व्याधि भविष्य की व्याधि का सूचक (पूर्वरूप) है"
+],
+"se": [
+"Aupasargika is a later disease within an existing one, i.e. a complication",
+"Prakkevala has neither prodrome nor complication",
+"Anyalakshana indicates a future disease (prodrome)"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। औपसर्गिक उपद्रव है, प्राक्केवल बिना पूर्वरूप-उपद्रव की और अन्यलक्षण भावी व्याधि का पूर्वरूप है।",
+"xe": "All three statements are correct. Aupasargika is a complication, prakkevala has no prodrome or complication, and anyalakshana is a prodrome of a future disease.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "stmt",
+"q": "अग्नि की चिकित्सा के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about treatment of agni are correct?",
+"s": [
+"समाग्नि का रक्षण करें",
+"विषमाग्नि में स्निग्ध, अम्ल, लवण",
+"तीक्ष्णाग्नि में कटु, उष्ण, रूक्ष"
+],
+"se": [
+"Protect balanced agni",
+"For irregular agni: unctuous, sour, salty",
+"For sharp agni: pungent, hot, dry"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। समाग्नि का रक्षण, विषमाग्नि में स्निग्ध-अम्ल-लवण और तीक्ष्णाग्नि में मधुर-स्निग्ध-शीत व विरेचन; कटु-उष्ण-रूक्ष नहीं।",
+"xe": "Statements 1 and 2 are correct. Preserve balanced agni; irregular agni gets unctuous, sour, salty; sharp agni gets sweet, unctuous, cold and purgation, not pungent-hot-dry.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "stmt",
+"q": "मध्य वय के भेदों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about stages of middle age are correct?",
+"s": [
+"वृद्धि 20 वर्ष तक",
+"यौवन 30 वर्ष तक",
+"सम्पूर्णता 50 वर्ष तक"
+],
+"se": [
+"Growth up to 20 years",
+"Youth up to 30 years",
+"Completeness up to 50 years"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मध्य वय में वृद्धि 20 तक, यौवन 30 तक, सम्पूर्णता 40 तक और हानि 70 तक मानी गई है।",
+"xe": "Statements 1 and 2 are correct. Middle age: growth to 20, youth to 30, completeness to 40 and decline to 70.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "stmt",
+"q": "भेषज पाद के गुणों पर कौन-से कथन सही हैं?",
+"e": "Which statements about qualities of a good drug are correct?",
+"s": [
+"प्रशस्त देश में उत्पन्न और प्रशस्त दिन में उखाड़ी गई",
+"उचित मात्रा, मनोज्ञ, गन्ध-वर्ण-रस युक्त",
+"ग्लानि करने वाली और अतियोग में विकार करने वाली"
+],
+"se": [
+"Grown in a good region and collected on an auspicious day",
+"Proper dose, pleasant, with good smell, colour and taste",
+"Causing nausea and harmful in excess"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। अच्छी औषध प्रशस्त देश-दिन की, उचित मात्रा, मनोज्ञ, दोषनाशक, ग्लानि न करने वाली और अतियोग में भी विकार न करने वाली होती है।",
+"xe": "Statements 1 and 2 are correct. A good drug is from a good place and time, in right dose, pleasant, removes doshas, does not cause nausea and is safe even in excess.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "stmt",
+"q": "मिश्रक अध्याय के व्रण द्रव्यों पर कौन-से कथन सही हैं?",
+"e": "Which statements about wound-care drugs in the Mishraka chapter are correct?",
+"s": [
+"शण, मूलक, शिग्रु फल, तिल, सर्षप पाचन (शोथ पकाने वाले) हैं",
+"चिरबिल्व, दन्ती, चित्रक, कबूतर की बीट दारण हैं",
+"काकोल्यादि गण अवसादन (मांस दबाने) के लिए है"
+],
+"se": [
+"Hemp, radish, drumstick fruit, sesame, mustard ripen swellings",
+"Chirabilva, danti, chitraka, pigeon droppings burst abscesses",
+"Kakolyadi gana is for suppressing excess granulation"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। पाचन और दारण द्रव्य सही हैं; काकोल्यादि रोपण और उत्सादन में आता है; अवसादन के लिए कासीस, सैन्धव, मनःशिला आदि हैं।",
+"xe": "Statements 1 and 2 are correct. The ripening and bursting drugs are correct; kakolyadi is for healing and building flesh, while kasisa, rock salt, realgar suppress excess flesh.",
+"r": "सु.सू. 37 (मिश्रक)"
+},
+{
+"t": "stmt",
+"q": "गणों के कर्म के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the actions of ganas are correct?",
+"s": [
+"वचादि और हरिद्रादि गण स्तन्यशोधक हैं",
+"न्यग्रोधादि गण व्रण्य, संग्राही और भग्नसाधक है",
+"आरग्वधादि गण स्तन्यजनन और बृंहण है"
+],
+"se": [
+"Vachadi and haridradi purify breast milk",
+"Nyagrodhadi heals wounds, is astringent and unites fractures",
+"Aragvadhadi promotes lactation and nourishment"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। वचादि-हरिद्रादि स्तन्यशोधक, न्यग्रोधादि व्रण्य-संग्राही-भग्नसाधक हैं; आरग्वधादि कफ-विष नाशक व व्रणशोधक है, स्तन्यजनन नहीं।",
+"xe": "Statements 1 and 2 are correct. Vachadi and haridradi purify milk; nyagrodhadi heals wounds and fractures; aragvadhadi removes kapha and poison and cleans wounds, not galactagogue.",
+"r": "सु.सू. 38 (द्रव्यसंग्रहणीय)"
+},
+{
+"t": "stmt",
+"q": "गणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the ganas are correct?",
+"s": [
+"सारिवादि गण पिपासाघ्न और विशेष रूप से दाहनाशक है",
+"गुडूच्यादि गण सभी ज्वरों का नाशक है",
+"मुष्ककादि गण शर्करा (मूत्र) का श्रेष्ठ नाशक है"
+],
+"se": [
+"Sarivadi relieves thirst and especially burning",
+"Guduchyadi cures all fevers",
+"Mushkakadi is best for urinary gravel"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। सारिवादि दाहनाशक, गुडूच्यादि सर्वज्वरनाशक और मुष्ककादि मेदोघ्न व शर्करा का श्रेष्ठ नाशक है।",
+"xe": "All three statements are correct. Sarivadi relieves burning, guduchyadi cures all fevers, and mushkakadi reduces fat and is best for gravel.",
+"r": "सु.सू. 38 (द्रव्यसंग्रहणीय)"
+},
+{
+"t": "match",
+"q": "अग्नि और दोष का मिलान करें:",
+"e": "Match the type of agni with its dosha:",
+"A": [
+"विषमाग्नि",
+"तीक्ष्णाग्नि",
+"मन्दाग्नि",
+"समाग्नि"
+],
+"Ae": [
+"Vishama agni",
+"Tikshna agni",
+"Manda agni",
+"Sama agni"
+],
+"B": [
+"सम दोष",
+"वात",
+"कफ",
+"पित्त"
+],
+"Be": [
+"Balanced doshas",
+"Vata",
+"Kapha",
+"Pitta"
+],
+"o": [
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 1,
+"xh": "विषमाग्नि वात से, तीक्ष्णाग्नि पित्त से, मन्दाग्नि कफ से और समाग्नि सम दोषों से होती है।",
+"xe": "Irregular agni from vata, sharp from pitta, dull from kapha, balanced from balanced doshas.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "match",
+"q": "बाल अवस्था के भेद और काल का मिलान करें:",
+"e": "Match the stage of childhood with its period:",
+"A": [
+"क्षीरप",
+"क्षीरान्नाद",
+"अन्नाद",
+"वृद्ध"
+],
+"Ae": [
+"Kshirapa",
+"Kshirannada",
+"Annada",
+"Old age"
+],
+"B": [
+"70 वर्ष से ऊपर",
+"2 वर्ष तक",
+"1 वर्ष तक",
+"2 वर्ष के बाद"
+],
+"Be": [
+"Above 70 years",
+"Up to 2 years",
+"Up to 1 year",
+"After 2 years"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+]
+],
+"a": 2,
+"xh": "क्षीरप 1 वर्ष तक, क्षीरान्नाद 2 वर्ष तक, अन्नाद उसके बाद (16 तक); 70 से ऊपर वृद्ध।",
+"xe": "Milk-fed up to 1 year, milk-and-food up to 2, food-fed thereafter; above 70 is old age.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "match",
+"q": "गण और उसके प्रमुख कर्म का मिलान करें:",
+"e": "Match the gana with its main action:",
+"A": [
+"वरुणादि",
+"सालसारादि",
+"उत्पलादि",
+"त्रप्वादि"
+],
+"Ae": [
+"Varunadi",
+"Salasaradi",
+"Utpaladi",
+"Trapvadi"
+],
+"B": [
+"आभ्यन्तर विद्रधि, कफ-मेद हर",
+"दाह, पिपासा, मूर्च्छा",
+"गर विष और कृमि",
+"कुष्ठ, प्रमेह, पाण्डु"
+],
+"Be": [
+"Internal abscess, kapha-fat",
+"Burning, thirst, fainting",
+"Artificial poison and worms",
+"Skin disease, prameha, anaemia"
+],
+"o": [
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+]
+],
+"a": 0,
+"xh": "वरुणादि आभ्यन्तर विद्रधि-कफ-मेद, सालसारादि कुष्ठ-प्रमेह-पाण्डु, उत्पलादि दाह-पिपासा-मूर्च्छा और त्रप्वादि गर-कृमि नाशक है।",
+"xe": "Varunadi: internal abscess and fat; Salasaradi: skin disease, prameha, anaemia; Utpaladi: burning, thirst, fainting; Trapvadi: artificial poison and worms.",
+"r": "सु.सू. 38 (द्रव्यसंग्रहणीय)"
+},
+{
+"t": "match",
+"q": "व्रणोपचार के कर्म और उसके द्रव्य का मिलान करें:",
+"e": "Match the wound-care action with its drugs:",
+"A": [
+"पाचन",
+"दारण",
+"उत्सादन",
+"अवसादन"
+],
+"Ae": [
+"Pachana",
+"Darana",
+"Utsadana",
+"Avasadana"
+],
+"B": [
+"शण, मूलक, तिल, सर्षप, किण्व",
+"अपामार्ग, अश्वगन्धा, काकोल्यादि",
+"कासीस, सैन्धव, मनःशिला",
+"चिरबिल्व, दन्ती, चित्रक"
+],
+"Be": [
+"Hemp, radish, sesame, mustard, yeast",
+"Apamarga, ashwagandha, kakolyadi",
+"Kasisa, rock salt, realgar",
+"Chirabilva, danti, chitraka"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+]
+],
+"a": 2,
+"xh": "पाचन से शोथ पकता है, दारण से फूटता है, उत्सादन से मांस भरता है और अवसादन से बढ़ा मांस दबता है।",
+"xe": "Pachana ripens, darana bursts, utsadana builds flesh, avasadana reduces excess flesh.",
+"r": "सु.सू. 37 (मिश्रक)"
+},
+{
+"t": "match",
+"q": "देश और उसके लक्षण का मिलान करें:",
+"e": "Match the region with its feature:",
+"A": [
+"आनूप",
+"जाङ्गल",
+"साधारण",
+"सात्म्य"
+],
+"Ae": [
+"Anupa",
+"Jangala",
+"Sadharana",
+"Satmya"
+],
+"B": [
+"अल्प जल, वात-पित्त रोग अधिक",
+"दोनों के लक्षण",
+"सेवन करने पर सुख ही दे",
+"बहुत जल, कफ-वात रोग अधिक"
+],
+"Be": [
+"Little water, more vata-pitta diseases",
+"Features of both",
+"Gives only comfort when used",
+"Much water, more kapha-vata diseases"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 2,
+"xh": "आनूप में कफ-वात, जाङ्गल में वात-पित्त रोग अधिक; साधारण में दोनों लक्षण; और जो सेवन पर सुख दे वह सात्म्य है।",
+"xe": "Anupa: more kapha-vata diseases; jangala: more vata-pitta; sadharana: both; satmya is what gives comfort when used.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "चिकित्सा से पहले आयु की परीक्षा सबसे पहले करनी चाहिए।",
+"Ae": "Lifespan must be examined first before treatment.",
+"R": "आयु शेष होने पर ही व्याधि, ऋतु, अग्नि आदि की परीक्षा सार्थक है।",
+"Re": "Only if life remains is examining disease, season, agni etc. meaningful.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A का कारण है।",
+"xe": "Both A and R are true and R explains A.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "बल ही अधिकरणों में प्रधान है।",
+"Ae": "Strength (bala) is the chief among the factors examined.",
+"R": "सभी कृश व्यक्ति दुर्बल और सभी स्थूल व्यक्ति बलवान होते हैं।",
+"Re": "All thin people are weak and all fat people are strong.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही है: बलवान में ही सब क्रियाएँ सम्भव हैं। R गलत है: कुछ कृश प्राणवान और कुछ स्थूल अल्पबल होते हैं।",
+"xe": "A is true: all procedures are possible only in the strong. R is false: some thin people are strong and some fat people weak.",
+"r": "सु.सू. 35 (आतुरोपक्रमणीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "वैद्य को राजा का देवता की तरह ध्यान रखना चाहिए।",
+"Ae": "The physician should care for the king as for a deity.",
+"R": "राजा पर संकट होने से प्रजा का भी विनाश होता है।",
+"Re": "When the king is in danger, the people also perish.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है: राजा की रक्षा पर ही धर्म और प्रजा निर्भर है।",
+"xe": "Both true and R explains A: dharma and the people depend on the king's safety.",
+"r": "सु.सू. 34 (युक्तसेनीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "सब औषध ताज़ी (नई) ही लेनी चाहिए, बिना किसी अपवाद के।",
+"Ae": "All drugs must be fresh, without exception.",
+"R": "क्षीरयुक्त (आर्द्र) औषधियाँ वीर्यवान होती हैं।",
+"Re": "Fresh, sap-filled herbs are potent.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: मधु, घृत, गुड, पिप्पली, विडङ्ग पुराने श्रेष्ठ हैं। R सही है।",
+"xe": "A is false: honey, ghee, jaggery, pippali and vidanga are better old. R is true.",
+"r": "सु.सू. 36 (भूमिप्रविभागीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "जल का रस अव्यक्त होता है।",
+"Ae": "The taste of water is unmanifest.",
+"R": "वह अव्यक्त रस भूमि के रस से व्यक्त होता है।",
+"Re": "That unmanifest taste becomes manifest through the qualities of the soil.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "A और R दोनों सही हैं, पर R यह बताता है कि रस व्यक्त कैसे होता है; यह A का कारण नहीं है।",
+"xe": "Both are true, but R explains how taste becomes manifest, not why water's taste is unmanifest.",
+"r": "सु.सू. 36 (भूमिप्रविभागीय)"
+}
+]
+}

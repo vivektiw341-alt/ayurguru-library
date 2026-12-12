@@ -1,0 +1,1654 @@
+{
+"id": "sutra-2",
+"sthana": "सूत्र स्थान",
+"en": "Sutra Sthana",
+"test": 2,
+"chapters": [
+7,
+14
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार यन्त्रों की कुल संख्या कितनी है?",
+"e": "According to Sushruta, how many yantras (blunt instruments) are there?",
+"o": [
+[
+"108",
+"108"
+],
+[
+"120",
+"120"
+],
+[
+"100",
+"100"
+],
+[
+"101",
+"101"
+]
+],
+"a": 3,
+"xh": "सुश्रुत ने कुल 101 यन्त्र बताए हैं: स्वस्तिक 24, सन्दंश 2, ताल 2, नाडी 20, शलाका 28, उपयन्त्र 25 और हस्त 1।",
+"xe": "Sushruta describes 101 yantras: Svastika 24, Sandamsha 2, Tala 2, Nadi 20, Shalaka 28, Upayantra 25 and the hand 1.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "one",
+"q": "सभी यन्त्रों में प्रधान यन्त्र कौन-सा माना गया है?",
+"e": "Which is considered the chief of all yantras?",
+"o": [
+[
+"हस्त",
+"Hasta (the hand)"
+],
+[
+"सिंहमुख",
+"Simhamukha"
+],
+[
+"सन्दंश",
+"Sandamsha"
+],
+[
+"कङ्कमुख",
+"Kankamukha"
+]
+],
+"a": 0,
+"xh": "हस्त (हाथ) सबसे प्रधान यन्त्र है, क्योंकि हाथ के बिना कोई यन्त्र काम नहीं करता और सब यन्त्रकर्म हाथ के अधीन हैं।",
+"xe": "The hand is the chief yantra, since no instrument works without it.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "one",
+"q": "स्वस्तिक यन्त्रों की संख्या कितनी है?",
+"e": "How many Svastika yantras are described?",
+"o": [
+[
+"24",
+"24"
+],
+[
+"28",
+"28"
+],
+[
+"20",
+"20"
+],
+[
+"25",
+"25"
+]
+],
+"a": 0,
+"xh": "स्वस्तिक यन्त्र 24 हैं, जिनके मुख सिंह, व्याघ्र, काक, कङ्क आदि पशु-पक्षियों के मुख जैसे होते हैं; ये 18 अङ्गुल लम्बे होते हैं।",
+"xe": "There are 24 Svastika yantras with animal- and bird-shaped mouths, each 18 angula long.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "one",
+"q": "सन्दंश यन्त्र की लम्बाई कितनी बताई गई है?",
+"e": "What is the length of the Sandamsha yantra?",
+"o": [
+[
+"16 अङ्गुल",
+"16 angula"
+],
+[
+"18 अङ्गुल",
+"18 angula"
+],
+[
+"10 अङ्गुल",
+"10 angula"
+],
+[
+"12 अङ्गुल",
+"12 angula"
+]
+],
+"a": 0,
+"xh": "सन्दंश यन्त्र 2 (सनिग्रह, अनिग्रह) और 16 अङ्गुल के होते हैं; त्वचा, मांस, सिरा, स्नायु में फँसे शल्य निकालने में प्रयोग होते हैं। स्वस्तिक 18 और ताल 12 अङ्गुल।",
+"xe": "Sandamsha (2 types) are 16 angula long; Svastika are 18 and Tala 12 angula.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार सबसे प्रधान (श्रेष्ठ) यन्त्र, जो आसानी से घूमकर गूढ़ शल्य निकालता है, कौन-सा है?",
+"e": "Which instrument is called the best because it turns easily and extracts deep foreign bodies?",
+"o": [
+[
+"काकमुख",
+"Kakamukha"
+],
+[
+"सिंहमुख",
+"Simhamukha"
+],
+[
+"कङ्कमुख",
+"Kankamukha"
+],
+[
+"श्येनमुख",
+"Shyenamukha"
+]
+],
+"a": 2,
+"xh": "कङ्कमुख यन्त्र सबसे प्रधान है, क्योंकि यह आसानी से घूमता है, भीतर अच्छी तरह प्रवेश करता है और शल्य को पकड़कर निकालता है।",
+"xe": "Kankamukha is the best yantra: it turns easily, enters well and grips and extracts the shalya.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने यन्त्र-दोष कितने बताए हैं?",
+"e": "How many defects of yantras does Sushruta describe?",
+"o": [
+[
+"12",
+"12"
+],
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+],
+[
+"24",
+"24"
+]
+],
+"a": 0,
+"xh": "यन्त्रदोष 12 हैं: अतिस्थूल, असार, अतिदीर्घ, अतिह्रस्व, अग्राही, विषमग्राही, वक्र, शिथिल, अत्युन्नत, मृदुकील, मृदुमुख, मृदुपाश। (यन्त्रकर्म 24 और शस्त्रदोष 8 हैं।)",
+"xe": "There are 12 yantra defects. (Yantra actions number 24; shastra defects number 8.)",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शस्त्रों की संख्या कितनी है?",
+"e": "How many shastras (sharp instruments) does Sushruta describe?",
+"o": [
+[
+"24",
+"24"
+],
+[
+"101",
+"101"
+],
+[
+"20",
+"20"
+],
+[
+"14",
+"14"
+]
+],
+"a": 2,
+"xh": "शस्त्र 20 हैं: मण्डलाग्र, करपत्र, वृद्धिपत्र, नखशस्त्र, मुद्रिका, उत्पलपत्रक, अर्धधार, सूची, कुशपत्र, आटीमुख, शरारिमुख, अन्तर्मुख, त्रिकूर्चक, कुठारिका, व्रीहिमुख, आरा, वेतसपत्रक, बडिश, दन्तशङ्कु, एषणी।",
+"xe": "Sushruta lists 20 shastras, from Mandalagra to Eshani.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "one",
+"q": "भेदन कर्म के लिए शस्त्र की धार कितनी मोटी होनी चाहिए?",
+"e": "How thick should the edge be for bhedana (incising)?",
+"o": [
+[
+"अर्धमासूरी",
+"Half a lentil"
+],
+[
+"मासूरी (मसूर जितनी)",
+"Masuri (thickness of a lentil)"
+],
+[
+"कैशिकी (बाल जितनी)",
+"Kaishiki (a hair)"
+],
+[
+"अर्धकैशिकी",
+"Half a hair"
+]
+],
+"a": 1,
+"xh": "भेदन — मासूरी; लेखन — अर्धमासूरी; व्यधन व विस्रावण — कैशिकी; छेदन — अर्धकैशिकी धार।",
+"xe": "Bhedana: masuri; lekhana: half masuri; vyadhana and visravana: kaishiki; chhedana: half kaishiki.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "one",
+"q": "सिराव्यधन और स्नायु-छेदन के शस्त्र को किससे पायना (पानी चढ़ाना) करना चाहिए?",
+"e": "Instruments for venesection and cutting ligaments should be tempered in?",
+"o": [
+[
+"उदक (जल)",
+"Water"
+],
+[
+"घृत",
+"Ghee"
+],
+[
+"क्षार",
+"Alkali"
+],
+[
+"तैल",
+"Oil"
+]
+],
+"a": 3,
+"xh": "शस्त्र पायना 3 प्रकार: क्षार पायित — शर, शल्य, अस्थि छेदन; उदक पायित — मांस छेदन-भेदन; तैल पायित — सिराव्यधन, स्नायु छेदन।",
+"xe": "Kshara tempering is for arrows, foreign bodies and bone; water for flesh; oil for veins and ligaments.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "one",
+"q": "शस्त्र की धार को स्थिर रखने के लिए किस काष्ठ का फलक प्रयोग होता है?",
+"e": "Which wooden board is used to preserve the edge of instruments?",
+"o": [
+[
+"खदिर",
+"Khadira"
+],
+[
+"देवदारु",
+"Devadaru"
+],
+[
+"शाल",
+"Shala"
+],
+[
+"शाल्मली",
+"Shalmali"
+]
+],
+"a": 3,
+"xh": "धार तेज़ करने (निशान) के लिए माष वर्ण की चिकनी शिला, और धार को स्थिर रखने के लिए शाल्मली (सेमल) काष्ठ का फलक बताया गया है।",
+"xe": "A smooth black-gram coloured stone sharpens; a Shalmali wood board preserves the edge.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "one",
+"q": "बालक और शस्त्र से डरने वालों में छेदन के लिए कौन-सा अनुशस्त्र प्रयोग किया जा सकता है?",
+"e": "Which anushastra may be used for excision in children and those afraid of instruments?",
+"o": [
+[
+"बाल",
+"Hair"
+],
+[
+"शेफालिका",
+"Shephalika"
+],
+[
+"गोजी",
+"Goji"
+],
+[
+"त्वक्सार (बाँस)",
+"Tvaksara (bamboo)"
+]
+],
+"a": 3,
+"xh": "बालक, भीरु और शस्त्र न मिलने पर छेदन में त्वक्सार, स्फटिक, काच, कुरुविन्द का प्रयोग करें। गोजी, शेफालिका, शाकपत्र मुख-वर्त्म रोगों के विस्रावण में।",
+"xe": "Tvaksara, crystal, glass and kuruvinda are used for excision; Goji, Shephalika and Shakapatra for scraping in mouth and eyelid diseases.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "one",
+"q": "योग्यासूत्रीय के अनुसार लेख्य कर्म का अभ्यास किस पर करना चाहिए?",
+"e": "Per Yogyasutriya, lekhana (scraping) should be practised on?",
+"o": [
+[
+"रोम सहित फैलाया चर्म",
+"Stretched skin with hair"
+],
+[
+"पनस फल",
+"Jackfruit"
+],
+[
+"जल-पंक भरी दृति",
+"Bag filled with water and mud"
+],
+[
+"उत्पल नाल",
+"Lotus stalk"
+]
+],
+"a": 0,
+"xh": "छेद्य — पुष्पफल, अलाबु, कालिन्दक आदि; भेद्य — जल-पंक भरी दृति, बस्ति; लेख्य — रोम सहित फैलाया चर्म; वेध्य — मृत पशु की सिरा, उत्पल नाल; आहार्य — पनस, बिम्बी, बिल्व मज्जा।",
+"xe": "Lekhana is practised on stretched hairy skin; vedhana on veins of dead animals and lotus stalks.",
+"r": "सु.सू. 9 (योग्यासूत्रीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार रोग जानने के कितने उपाय हैं?",
+"e": "According to Sushruta, how many means are there to know a disease?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"6",
+"6"
+],
+[
+"3",
+"3"
+],
+[
+"10",
+"10"
+]
+],
+"a": 1,
+"xh": "कुछ आचार्य दर्शन, स्पर्शन, प्रश्न — 3 उपाय मानते हैं; सुश्रुत के मत में 6 उपाय हैं: 5 ज्ञानेन्द्रियाँ (श्रोत्र, स्पर्श, चक्षु, रसना, घ्राण) और प्रश्न।",
+"xe": "Others accept 3 (inspection, palpation, questioning); Sushruta accepts 6: the five senses plus questioning.",
+"r": "सु.सू. 10 (विशिखानुप्रवेशनीय)"
+},
+{
+"t": "one",
+"q": "शस्त्र और अनुशस्त्रों में सबसे प्रधान किसे कहा गया है?",
+"e": "Which is called the foremost among shastra and anushastra?",
+"o": [
+[
+"सूची",
+"Suchi"
+],
+[
+"अग्नि",
+"Agni"
+],
+[
+"क्षार",
+"Kshara"
+],
+[
+"जलौका",
+"Jalauka"
+]
+],
+"a": 2,
+"xh": "क्षार प्रधान है, क्योंकि यह छेद्य, भेद्य, लेख्य कर्म करता है, त्रिदोषघ्न है और विशेष क्रियाओं में प्रयोग होता है। (अग्नि को क्षार से भी श्रेष्ठ कहा गया है।)",
+"xe": "Kshara is foremost: it excises, incises and scrapes, and pacifies all three doshas. (Agni is called even superior to kshara.)",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "one",
+"q": "प्रतीवाप डाले बिना पकाया गया क्षार क्या कहलाता है?",
+"e": "Kshara prepared without adding prativapa is called?",
+"o": [
+[
+"पानीय",
+"Paniya"
+],
+[
+"मध्यम",
+"Madhyama"
+],
+[
+"पाक्य (तीक्ष्ण)",
+"Pakya (strong)"
+],
+[
+"संव्यूहिम (मृदु)",
+"Samvyuhima (mild)"
+]
+],
+"a": 3,
+"xh": "बिना प्रतीवाप के पकाया क्षार संव्यूहिम (मृदु) है; प्रतीवाप सहित पकाया क्षार पाक्य (तीक्ष्ण) है।",
+"xe": "Without prativapa it is Samvyuhima (mild); with prativapa it is Pakya (strong).",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "one",
+"q": "क्षार निर्माण के लिए मुख्य रूप से किस वृक्ष का प्रयोग होता है?",
+"e": "Which tree is mainly used to prepare kshara?",
+"o": [
+[
+"निम्ब",
+"Nimba"
+],
+[
+"मुष्कक (मोखा)",
+"Mushkaka"
+],
+[
+"वट",
+"Vata"
+],
+[
+"अर्क",
+"Arka"
+]
+],
+"a": 1,
+"xh": "शरद ऋतु में पर्वत पर उगे, मध्यम आयु के बड़े काले मुष्कक वृक्ष को जलाकर क्षार बनाया जाता है; कुटज, पलाश, अश्वकर्ण आदि भी लिए जाते हैं।",
+"xe": "Kshara is prepared by burning a large black Mushkaka tree; Kutaja, Palasha and others are also used.",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "one",
+"q": "सम्यक् क्षार दग्ध का लक्षण क्या है?",
+"e": "What is the sign of proper kshara cauterisation?",
+"o": [
+[
+"कृष्णता (काला पड़ना)",
+"Blackening"
+],
+[
+"पीतता",
+"Yellowness"
+],
+[
+"श्वेतता",
+"Whiteness"
+],
+[
+"रक्तता (लाल होना)",
+"Redness"
+]
+],
+"a": 0,
+"xh": "रोग-स्थान का कृष्ण (काला) पड़ना सम्यक् दग्ध का लक्षण है; उसके बाद अम्ल वर्ग, सर्पि और मधुक से शमन किया जाता है।",
+"xe": "Blackening of the part is the sign of proper kshara burn; it is then neutralised with sour substances, ghee and madhuka.",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "one",
+"q": "अग्निकर्म को क्षार से भी श्रेष्ठ क्यों कहा गया है?",
+"e": "Why is Agnikarma called superior even to kshara?",
+"o": [
+[
+"यह दर्द रहित है",
+"It is painless"
+],
+[
+"अग्नि से दग्ध रोगों की पुनरावृत्ति नहीं होती",
+"Diseases treated by cautery do not recur"
+],
+[
+"यह सभी ऋतुओं में होता है",
+"It can be done in all seasons"
+],
+[
+"इसमें कोई उपकरण नहीं लगता",
+"It needs no instruments"
+]
+],
+"a": 1,
+"xh": "अग्नि से दग्ध रोगों का पुनर्भाव नहीं होता, और भेषज, शस्त्र, क्षार से असाध्य रोग भी अग्नि से साध्य होते हैं।",
+"xe": "Diseases burnt by agni do not recur, and conditions not cured by drugs, surgery or kshara yield to it.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "one",
+"q": "त्वक्गत अग्निकर्म के लिए इनमें से कौन-सा उपकरण है?",
+"e": "Which of these is used for agnikarma of the skin?",
+"o": [
+[
+"क्षौद्र (मधु)",
+"Honey"
+],
+[
+"जाम्बवौष्ठ",
+"Jambavaushtha"
+],
+[
+"पिप्पली",
+"Pippali"
+],
+[
+"गुड",
+"Jaggery"
+]
+],
+"a": 2,
+"xh": "त्वक्गत — पिप्पली, अजाशकृत्, गोदन्त, शर, शलाका; मांसगत — जाम्बवौष्ठ व अन्य लौह; सिरा-स्नायु-सन्धि-अस्थिगत — क्षौद्र, गुड, स्नेह।",
+"xe": "Skin: pippali, goat dung, cow tooth, shara, shalaka; flesh: jambavaushtha; vessels, ligaments, joints, bone: honey, jaggery, fat.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "one",
+"q": "सम्यग्दग्ध (अग्निकर्म) का वर्ण किसके समान बताया गया है?",
+"e": "The colour of a properly cauterised area resembles?",
+"o": [
+[
+"तालफल (ताड़ फल)",
+"Ripe palm fruit"
+],
+[
+"कपोत",
+"Pigeon"
+],
+[
+"मनःशिला",
+"Realgar"
+],
+[
+"अञ्जन",
+"Collyrium"
+]
+],
+"a": 0,
+"xh": "सम्यग्दग्ध: गहरा नहीं, तालफल वर्ण, सुसंस्थित।",
+"xe": "A proper burn is not deep, has the colour of a ripe palm fruit and is well-formed.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "one",
+"q": "रक्तमोक्षण का सबसे सुकुमार (कोमल) उपाय कौन-सा है?",
+"e": "Which is the gentlest method of bloodletting?",
+"o": [
+[
+"अलाबु",
+"Alabu (gourd)"
+],
+[
+"सिराव्यध",
+"Siravyadha"
+],
+[
+"जलौका",
+"Jalauka (leech)"
+],
+[
+"शृङ्ग",
+"Shringa (horn)"
+]
+],
+"a": 2,
+"xh": "राजा, धनी, बालक, वृद्ध, भीरु, दुर्बल, स्त्री और सुकुमार व्यक्तियों के लिए जलौका रक्तमोक्षण का सबसे सुकुमार उपाय है।",
+"xe": "Leech therapy is the gentlest bloodletting, for kings, the wealthy, children, the elderly, the timid, the weak, women and the delicate.",
+"r": "सु.सू. 13 (जलौकावचारणीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत ने जलौका के कितने प्रकार बताए हैं?",
+"e": "How many kinds of leeches does Sushruta describe?",
+"o": [
+[
+"8 (4 सविष, 4 निर्विष)",
+"8 (4 + 4)"
+],
+[
+"10 (5 सविष, 5 निर्विष)",
+"10 (5 + 5)"
+],
+[
+"6 (सभी निर्विष)",
+"6 (all non-poisonous)"
+],
+[
+"12 (6 सविष, 6 निर्विष)",
+"12 (6 poisonous, 6 non-poisonous)"
+]
+],
+"a": 3,
+"xh": "जलौका 12 प्रकार की: 6 सविष (कृष्णा, कर्बुरा, अलगर्दा, इन्द्रायुधा, सामुद्रिका, गोचन्दना) और 6 निर्विष (कपिला, पिङ्गला, शङ्कुमुखी, मूषिका, पुण्डरीकमुखी, सावरिका)।",
+"xe": "Twelve kinds: six poisonous and six non-poisonous.",
+"r": "सु.सू. 13 (जलौकावचारणीय)"
+},
+{
+"t": "one",
+"q": "रक्त की गन्ध से जलौका मुख न छोड़े तो उसके मुख पर क्या छिड़कें?",
+"e": "If the leech does not let go, what should be sprinkled on its mouth?",
+"o": [
+[
+"मधु",
+"Honey"
+],
+[
+"सैन्धव चूर्ण",
+"Rock salt powder"
+],
+[
+"तण्डुल कण्डन",
+"Rice husk"
+],
+[
+"हरिद्रा",
+"Turmeric"
+]
+],
+"a": 1,
+"xh": "दंश स्थान पर तोद और कण्डू होने पर जलौका शुद्ध रक्त लेने लगती है; तब हटा दें, और मुख न छोड़े तो सैन्धव चूर्ण छिड़कें।",
+"xe": "When pricking and itching start, the leech is drawing pure blood; remove it, sprinkling rock salt on its mouth if needed.",
+"r": "सु.सू. 13 (जलौकावचारणीय)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार रस धातु का स्थान कहाँ है?",
+"e": "According to Sushruta, where is the seat of Rasa dhatu?",
+"o": [
+[
+"प्लीहा",
+"Pliha (spleen)"
+],
+[
+"आमाशय",
+"Amashaya"
+],
+[
+"हृदय",
+"Hridaya (heart)"
+],
+[
+"यकृत्",
+"Yakrit (liver)"
+]
+],
+"a": 2,
+"xh": "रस का स्थान हृदय है; हृदय से 24 धमनियों (10 ऊर्ध्वगा, 10 अधोगा, 4 तिर्यग्गा) द्वारा पूरे शरीर का तर्पण करता है। यकृत्-प्लीहा में पहुँचकर रस रंजित होकर रक्त बनता है।",
+"xe": "Rasa is seated in the heart and nourishes the body through 24 dhamanis; it becomes blood after being coloured in the liver and spleen.",
+"r": "सु.सू. 14 (शोणितवर्णनीय)"
+},
+{
+"t": "one",
+"q": "रक्तस्राव रोकने के उपायों में 'स्कन्दन' किससे किया जाता है?",
+"e": "In arresting haemorrhage, 'Skandana' is done with?",
+"o": [
+[
+"भस्म (क्षार)",
+"Ash / alkali"
+],
+[
+"हिम (शीत)",
+"Cold"
+],
+[
+"अग्नि",
+"Fire"
+],
+[
+"कषाय",
+"Astringents"
+]
+],
+"a": 1,
+"xh": "4 उपाय: सन्धान — कषाय से; स्कन्दन — हिम (शीत) से, जो रक्त जमाता है; पाचन — भस्म से; दहन — अग्नि से, जो सिराओं को सिकोड़ता है।",
+"xe": "Sandhana uses astringents, Skandana cold, Pachana ash, and Dahana fire.",
+"r": "सु.सू. 14 (शोणितवर्णनीय)"
+},
+{
+"t": "stmt",
+"q": "यन्त्रों के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about yantras are correct?",
+"s": [
+"नाडी यन्त्र 20 हैं",
+"शलाका यन्त्र 28 हैं",
+"उपयन्त्र 24 हैं"
+],
+"se": [
+"Nadi yantras are 20",
+"Shalaka yantras are 28",
+"Upayantras are 24"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। उपयन्त्र 25 हैं; 24 स्वस्तिक यन्त्र हैं।",
+"xe": "Statements 1 and 2 are correct. Upayantras are 25; it is the Svastika yantras that number 24.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "stmt",
+"q": "ताल यन्त्र के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about Tala yantra are correct?",
+"s": [
+"ये 2 प्रकार के हैं — एकताल और द्विताल",
+"इनकी लम्बाई 12 अङ्गुल है",
+"ये मुख्यतः त्वचा और मांस से शल्य निकालने में प्रयोग होते हैं"
+],
+"se": [
+"They are of 2 kinds — Ekatala and Dvitala",
+"They are 12 angula long",
+"They are mainly used to remove foreign bodies from skin and flesh"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। ताल यन्त्र मछली के तालु जैसे होते हैं और कान, नाक, नाडी के शल्य निकालते हैं; त्वचा-मांस के लिए सन्दंश।",
+"xe": "Statements 1 and 2 are correct. Tala yantras are like a fish palate and remove foreign bodies from ear, nose and channels; Sandamsha is for skin and flesh.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "stmt",
+"q": "शस्त्र दोषों के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about defects of instruments are correct?",
+"s": [
+"शस्त्र दोष 8 हैं",
+"कुण्ठ (भोथरा) और खण्ड (टूटा) शस्त्र दोष हैं",
+"करपत्र में खरधार होना दोष नहीं माना गया"
+],
+"se": [
+"There are 8 defects of shastras",
+"Blunt and broken are defects",
+"A saw-like edge is not a defect in Karapatra"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। 8 दोष: वक्र, कुण्ठ, खण्ड, खरधार, अतिस्थूल, अतितुच्छ, अतिदीर्घ, अतिह्रस्व। करपत्र अपवाद है, क्योंकि अस्थि काटने के लिए खरधार आवश्यक है।",
+"xe": "All three statements are correct. Karapatra is the exception because a serrated edge is needed to cut bone.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "stmt",
+"q": "अनुशस्त्रों के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about anushastras are correct?",
+"s": [
+"जलौका, अग्नि और क्षार अनुशस्त्र हैं",
+"आहार्य, छेद्य, भेद्य में जहाँ सम्भव हो नख का प्रयोग करें",
+"मुख और वर्त्म रोगों के विस्रावण में करपत्र का प्रयोग करें"
+],
+"se": [
+"Leech, fire and alkali are anushastras",
+"Nails may be used where possible for extraction, excision and incision",
+"Karapatra is used to drain mouth and eyelid diseases"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मुख और वर्त्म रोगों के विस्रावण में गोजी, शेफालिका, शाकपत्र का प्रयोग होता है, करपत्र का नहीं।",
+"xe": "Statements 1 and 2 are correct. Mouth and eyelid diseases are drained with Goji, Shephalika and Shakapatra, not Karapatra.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "stmt",
+"q": "योग्या (अभ्यास) के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about yogya (practice) are correct?",
+"s": [
+"भेद्य का अभ्यास जल व पंक भरी दृति या बस्ति पर करें",
+"वेध्य का अभ्यास मृत पशु की सिरा या उत्पल नाल पर करें",
+"एष्य का अभ्यास पनस और बिल्व फल पर करें"
+],
+"se": [
+"Practise incision on a bag or bladder filled with water and mud",
+"Practise puncturing on veins of dead animals or lotus stalks",
+"Practise probing on jackfruit and bilva"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। एष्य का अभ्यास घुन लगी लकड़ी, वेणु, नल, नाली पर होता है; पनस, बिम्बी, बिल्व मज्जा पर आहार्य का अभ्यास।",
+"xe": "Statements 1 and 2 are correct. Probing is practised on worm-eaten wood, bamboo and reeds; jackfruit and bilva are for extraction.",
+"r": "सु.सू. 9 (योग्यासूत्रीय)"
+},
+{
+"t": "stmt",
+"q": "विशिखा में प्रवेश (प्रैक्टिस आरम्भ) करने वाले वैद्य के लिए कौन-से कथन सही हैं?",
+"e": "Which statements about a physician entering practice are correct?",
+"s": [
+"तन्त्र पढ़ा हो और कर्म देखा व योग्या की हो",
+"राजा की अनुमति (राजानुज्ञा) प्राप्त हो",
+"श्वेत वस्त्र, छत्र, दण्ड और जूते धारण किए हो"
+],
+"se": [
+"Has studied the texts, seen procedures and practised",
+"Has the king's permission",
+"Wears white clothes and carries an umbrella, staff and shoes"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। विशिखानुप्रवेशनीय में ये सभी गुण बताए गए हैं।",
+"xe": "All three statements are correct. All are described in Vishikhanupraveshaniya.",
+"r": "सु.सू. 10 (विशिखानुप्रवेशनीय)"
+},
+{
+"t": "stmt",
+"q": "साध्यासाध्यता के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about prognosis are correct?",
+"s": [
+"याप्य रोगों का यापन करें",
+"असाध्य रोगों की चिकित्सा आरम्भ न करें",
+"एक वर्ष से पुराने रोगों की चिकित्सा अवश्य करें"
+],
+"se": [
+"Palliate the yapya diseases",
+"Do not begin treating incurable diseases",
+"Always treat diseases older than a year"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। एक वर्ष से अधिक पुराने रोग प्रायः छोड़ देने चाहिए।",
+"xe": "Statements 1 and 2 are correct. Diseases older than a year should generally be avoided.",
+"r": "सु.सू. 10 (विशिखानुप्रवेशनीय)"
+},
+{
+"t": "stmt",
+"q": "क्षार के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about kshara are correct?",
+"s": [
+"क्षार 2 प्रकार का है — प्रतिसारणीय और पानीय",
+"प्रतिसारणीय क्षार मृदु, मध्य और तीक्ष्ण 3 प्रकार का है",
+"पानीय क्षार का प्रयोग किलास और दद्रु में होता है"
+],
+"se": [
+"Kshara is of 2 kinds — external and internal",
+"External kshara is mild, medium or strong",
+"Internal kshara is used in Kilasa and Dadru"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। किलास, दद्रु, कुष्ठ आदि प्रतिसारणीय क्षार के रोग हैं; पानीय क्षार गुल्म, उदर, अश्मरी, अजीर्ण आदि में।",
+"xe": "Statements 1 and 2 are correct. Kilasa and Dadru are treated with external kshara; internal kshara is for gulma, udara, ashmari and indigestion.",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "stmt",
+"q": "क्षार के गुणों के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about the qualities of kshara are correct?",
+"s": [
+"श्रेष्ठ क्षार न अति तीक्ष्ण, न अति मृदु होता है",
+"श्रेष्ठ क्षार शुक्ल, श्लक्ष्ण और पिच्छिल होता है",
+"श्रेष्ठ क्षार विष्यन्दी (फैलने वाला) होता है"
+],
+"se": [
+"Good kshara is neither too strong nor too mild",
+"Good kshara is white, smooth and slimy",
+"Good kshara spreads"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। क्षार के 8 गुणों में अविष्यन्दी (न फैलने वाला) गुण है, विष्यन्दी नहीं।",
+"xe": "Statements 1 and 2 are correct. One of the 8 virtues is that it does not spread (avishyandi).",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "stmt",
+"q": "अग्निकर्म के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about agnikarma are correct?",
+"s": [
+"शरद और ग्रीष्म को छोड़कर सभी ऋतुओं में अग्निकर्म करें",
+"अश्मरी, भगन्दर, अर्श, मुखरोग में अभुक्त (निराहार) अवस्था में अग्निकर्म करें",
+"अन्य रोगों में पिच्छिल अन्न खिलाकर अग्निकर्म करें"
+],
+"se": [
+"Do agnikarma in all seasons except Sharad and Grishma",
+"In ashmari, bhagandara, arsha and mouth diseases, do it on an empty stomach",
+"In other diseases, feed slimy food before agnikarma"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। आत्ययिक अवस्था में शरद-ग्रीष्म में भी शीत उपचार करके अग्निकर्म किया जा सकता है।",
+"xe": "All three statements are correct. In emergencies it may be done even in Sharad and Grishma with cooling measures.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "stmt",
+"q": "दहन विशेष (अग्निकर्म के आकार) के संबंध में कौन-से सही हैं?",
+"e": "Which are among the four patterns of cauterisation?",
+"s": [
+"वलय",
+"बिन्दु",
+"अर्धचन्द्र"
+],
+"se": [
+"Valaya (ring)",
+"Bindu (dot)",
+"Ardhachandra (crescent)"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। दहन विशेष 4 हैं: वलय, बिन्दु, विलेखा और प्रतिसारण। अर्धचन्द्र इनमें नहीं है।",
+"xe": "Statements 1 and 2 are correct. The four are Valaya, Bindu, Vilekha and Pratisarana.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "stmt",
+"q": "दोष के अनुसार रक्तमोक्षण के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about bloodletting by dosha are correct?",
+"s": [
+"वात-दुष्ट रक्त में शृङ्ग",
+"पित्त-दुष्ट रक्त में अलाबु",
+"कफ-दुष्ट रक्त में अलाबु"
+],
+"se": [
+"Horn for vata-vitiated blood",
+"Gourd for pitta-vitiated blood",
+"Gourd for kapha-vitiated blood"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 3 सही हैं। पित्त-दुष्ट रक्त में जलौका (शीत, मधुर) प्रयोग होती है; अलाबु (कटु, रूक्ष, तीक्ष्ण) कफ में।",
+"xe": "Statements 1 and 3 are correct. Leeches (cool, sweet) are for pitta; gourd (pungent, dry, sharp) for kapha.",
+"r": "सु.सू. 13 (जलौकावचारणीय)"
+},
+{
+"t": "stmt",
+"q": "सविष जलौका के संबंध में कौन-से नाम सही हैं?",
+"e": "Which are poisonous leeches?",
+"s": [
+"कृष्णा",
+"कपिला",
+"इन्द्रायुधा"
+],
+"se": [
+"Krishna",
+"Kapila",
+"Indrayudha"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 3 सही हैं। कपिला निर्विष जलौका है। सविष: कृष्णा, कर्बुरा, अलगर्दा, इन्द्रायुधा, सामुद्रिका, गोचन्दना।",
+"xe": "Statements 1 and 3 are correct. Kapila is non-poisonous.",
+"r": "सु.सू. 13 (जलौकावचारणीय)"
+},
+{
+"t": "stmt",
+"q": "रस धातु के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about Rasa dhatu are correct?",
+"s": [
+"रस प्रत्येक धातु में 3015 कला तक रहता है",
+"रस एक मास में शुक्र (स्त्रियों में आर्तव) बनता है",
+"'रस' शब्द 'रस' धातु से बना है, जिसका अर्थ गति है"
+],
+"se": [
+"Rasa stays 3015 kala in each dhatu",
+"Rasa becomes shukra (artava in women) in one month",
+"The word comes from the root 'ras', meaning movement"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। कुल 18090 कलाएँ (3015 × 6); जो प्रतिदिन गमन करता है, वह रस।",
+"xe": "All three statements are correct. Total 18090 kala (3015 × 6); rasa is so named because it moves every day.",
+"r": "सु.सू. 14 (शोणितवर्णनीय)"
+},
+{
+"t": "stmt",
+"q": "रक्तमोक्षण के संबंध में कौन-से कथन सही हैं?",
+"e": "Which statements about bloodletting are correct?",
+"s": [
+"शस्त्र विस्रावण 2 प्रकार का है — प्रच्छान और सिराव्यध",
+"सर्वाङ्ग शोथ में रक्तमोक्षण करना चाहिए",
+"दुष्ट रक्त कुछ शेष रहने पर ही रुक जाएँ, अधिक रक्त न निकालें"
+],
+"se": [
+"Surgical bloodletting is of 2 kinds — scarification and venesection",
+"Bloodletting should be done in generalised oedema",
+"Stop while some vitiated blood remains rather than drawing too much"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 3 सही हैं। सर्वाङ्ग शोथ, पाण्डु, अर्श, उदर, शोष और गर्भिणी के शोथ में रक्तमोक्षण वर्जित है।",
+"xe": "Statements 1 and 3 are correct. Bloodletting is contraindicated in generalised oedema, anaemia, piles, ascites, wasting and pregnancy.",
+"r": "सु.सू. 14 (शोणितवर्णनीय)"
+},
+{
+"t": "match",
+"q": "यन्त्र और उसकी संख्या का मिलान करें:",
+"e": "Match the yantra with its number:",
+"A": [
+"स्वस्तिक",
+"नाडी",
+"शलाका",
+"उपयन्त्र"
+],
+"Ae": [
+"Svastika",
+"Nadi",
+"Shalaka",
+"Upayantra"
+],
+"B": [
+"25",
+"20",
+"28",
+"24"
+],
+"Be": [
+"25",
+"20",
+"28",
+"24"
+],
+"o": [
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 2,
+"xh": "स्वस्तिक 24, नाडी 20, शलाका 28, उपयन्त्र 25; सन्दंश 2, ताल 2।",
+"xe": "Svastika 24, Nadi 20, Shalaka 28, Upayantra 25.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "match",
+"q": "कर्म और शस्त्र की धार का मिलान करें:",
+"e": "Match the procedure with the edge thickness:",
+"A": [
+"भेदन",
+"लेखन",
+"विस्रावण",
+"छेदन"
+],
+"Ae": [
+"Bhedana",
+"Lekhana",
+"Visravana",
+"Chhedana"
+],
+"B": [
+"अर्धमासूरी",
+"कैशिकी",
+"मासूरी",
+"अर्धकैशिकी"
+],
+"Be": [
+"Half masuri",
+"Kaishiki",
+"Masuri",
+"Half kaishiki"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 3,
+"xh": "भेदन — मासूरी; लेखन — अर्धमासूरी; व्यधन/विस्रावण — कैशिकी; छेदन — अर्धकैशिकी।",
+"xe": "Bhedana masuri, lekhana half masuri, visravana kaishiki, chhedana half kaishiki.",
+"r": "सु.सू. 8 (शस्त्रावचारणीय)"
+},
+{
+"t": "match",
+"q": "अग्निदग्ध के प्रकार और लक्षण का मिलान करें:",
+"e": "Match the type of burn with its feature:",
+"A": [
+"प्लुष्ट",
+"दुर्दग्ध",
+"सम्यग्दग्ध",
+"अतिदग्ध"
+],
+"Ae": [
+"Plushta",
+"Durdagdha",
+"Samyagdagdha",
+"Atidagdha"
+],
+"B": [
+"तालफल वर्ण, गहरा नहीं",
+"स्फोट, तीव्र दाह व वेदना",
+"मांस लटकना, सिरा-अस्थि नाश",
+"विवर्णता, अत्यधिक झुलसना"
+],
+"Be": [
+"Palm-fruit colour, not deep",
+"Blisters, severe burning and pain",
+"Hanging flesh, destruction of vessels and bone",
+"Discolouration, scorching"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+]
+],
+"a": 2,
+"xh": "अग्निदग्ध 4 प्रकार: प्लुष्ट, दुर्दग्ध, सम्यग्दग्ध, अतिदग्ध।",
+"xe": "Four types of burns: Plushta, Durdagdha, Samyagdagdha, Atidagdha.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "match",
+"q": "दुष्ट रक्त और रक्तमोक्षण साधन का मिलान करें:",
+"e": "Match the vitiated blood with the bloodletting tool:",
+"A": [
+"वात दुष्ट",
+"पित्त दुष्ट",
+"कफ दुष्ट",
+"अति रक्तस्राव रोकना"
+],
+"Ae": [
+"Vata-vitiated",
+"Pitta-vitiated",
+"Kapha-vitiated",
+"Arresting excess bleeding"
+],
+"B": [
+"जलौका",
+"अलाबु",
+"शृङ्ग",
+"दहन"
+],
+"Be": [
+"Leech",
+"Gourd",
+"Horn",
+"Cautery"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 3,
+"xh": "वात — शृङ्ग (उष्ण, मधुर, स्निग्ध); पित्त — जलौका (शीत); कफ — अलाबु (रूक्ष)। अन्य उपायों से न रुके तो दहन सबसे श्रेष्ठ।",
+"xe": "Vata: horn; pitta: leech; kapha: gourd. If bleeding persists, cautery is best.",
+"r": "सु.सू. 13, 14"
+},
+{
+"t": "match",
+"q": "रक्तस्तम्भन उपाय और उसके साधन का मिलान करें:",
+"e": "Match the haemostatic method with its means:",
+"A": [
+"सन्धान",
+"स्कन्दन",
+"पाचन",
+"दहन"
+],
+"Ae": [
+"Sandhana",
+"Skandana",
+"Pachana",
+"Dahana"
+],
+"B": [
+"भस्म",
+"कषाय",
+"हिम",
+"अग्नि"
+],
+"Be": [
+"Ash",
+"Astringent",
+"Cold",
+"Fire"
+],
+"o": [
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+]
+],
+"a": 2,
+"xh": "सन्धान — कषाय से व्रण जुड़ता है; स्कन्दन — हिम से रक्त जमता है; पाचन — भस्म से; दहन — अग्नि से सिराएँ सिकुड़ती हैं।",
+"xe": "Sandhana with astringents, Skandana with cold, Pachana with ash, Dahana with fire.",
+"r": "सु.सू. 14 (शोणितवर्णनीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "कङ्कमुख यन्त्र सबसे प्रधान यन्त्र है।",
+"Ae": "Kankamukha is the best yantra.",
+"R": "यह आसानी से घूमता है, भीतर प्रवेश करता है और शल्य को पकड़कर निकालता है।",
+"Re": "It turns easily, enters well and grips and extracts the foreign body.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "दोनों सही हैं और R ही A का कारण है।",
+"xe": "Both are true and R is the stated reason.",
+"r": "सु.सू. 7 (यन्त्रविधि)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "क्षार की अधिक तीक्ष्णता अम्ल द्रव्यों से शान्त हो जाती है।",
+"Ae": "The sharpness of kshara is neutralised by sour substances.",
+"R": "क्षार में मधुर रस प्रधान होता है।",
+"Re": "Sweet taste predominates in kshara.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही है। R गलत है: क्षार में कटु रस प्रधान और लवण अनुरस है; अम्ल के साथ मिलकर यह मधुरता को प्राप्त होकर शान्त होता है।",
+"xe": "A is true. R is false: kshara is predominantly pungent with salty after-taste; combined with sour it turns sweet and calms down.",
+"r": "सु.सू. 11 (क्षारपाकविधि)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "प्लुष्ट दग्ध में उष्ण उपचार सुख देता है।",
+"Ae": "In Plushta burns, warm treatment gives relief.",
+"R": "जल स्वभाव से शीत है और रक्त को अत्यधिक जमा (स्कन्दित) देता है।",
+"Re": "Water is cold by nature and congeals the blood.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "दोनों सही हैं और R, A का कारण है: शीत रक्त को स्कन्दित करता है, इसलिए प्लुष्ट में उष्ण क्रिया सुखकर है, शीत कदापि नहीं।",
+"xe": "Both are true and R explains A: cold congeals blood, so warmth, never cold, suits Plushta.",
+"r": "सु.सू. 12 (अग्निकर्मविधि)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दुर्वान्त (ठीक से वमन न कराई गई) जलौका को फिर से वमन कराना चाहिए।",
+"Ae": "An improperly emptied leech should be made to vomit again.",
+"R": "दुर्वान्त जलौका 'इन्द्रमद' नामक असाध्य रोग से ग्रस्त हो जाती है।",
+"Re": "An improperly emptied leech gets an incurable disease called Indramada.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "दोनों सही हैं और R, A का कारण है।",
+"xe": "Both are true and R explains A.",
+"r": "सु.सू. 13 (जलौकावचारणीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "आर्तव शोणित आग्नेय है।",
+"Ae": "Artava (menstrual blood) is agneya (fiery).",
+"R": "स्त्रियों में रज 12 वर्ष से आरम्भ होकर 50 वर्ष पर क्षीण होता है।",
+"Re": "In women menstruation begins at 12 and ceases at 50.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों कथन सही हैं, पर R आयु-सीमा बताता है। आर्तव के आग्नेय होने का कारण है कि गर्भ अग्नीषोमीय होता है (शुक्र सौम्य, आर्तव आग्नेय)।",
+"xe": "Both are true, but R gives the age range. Artava is agneya because the embryo is agni-somiya (shukra saumya, artava agneya).",
+"r": "सु.सू. 14 (शोणितवर्णनीय)"
+}
+]
+}

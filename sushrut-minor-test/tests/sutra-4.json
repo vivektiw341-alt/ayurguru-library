@@ -1,0 +1,1654 @@
+{
+"id": "sutra-4",
+"sthana": "सूत्र स्थान",
+"en": "Sutra Sthana",
+"test": 4,
+"chapters": [
+23,
+30
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "'याप्य' रोग की सही परिभाषा क्या है?",
+"e": "What is the correct definition of a 'yapya' disease?",
+"o": [
+[
+"जो शस्त्रकर्म से ही ठीक हो",
+"One curable only by surgery"
+],
+[
+"जो तुरन्त मृत्यु दे",
+"One that kills at once"
+],
+[
+"जो बिना चिकित्सा ठीक हो जाए",
+"One that heals without treatment"
+],
+[
+"जो चिकित्सा चलने तक दबा रहे और बन्द होते ही लौट आए",
+"One held in check only while treatment continues"
+]
+],
+"a": 3,
+"xh": "याप्य वह रोग है जिसे चिकित्सा धारण किए रहती है; चिकित्सा बन्द होते ही वह शीघ्र बढ़ जाता है।",
+"xe": "A yapya disease is one sustained by treatment; when treatment stops, it soon relapses.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "one",
+"q": "चिकित्सा न कराने पर साध्य रोग का क्या होता है?",
+"e": "What happens to a curable disease when no treatment is given?",
+"o": [
+[
+"साध्य याप्य, याप्य असाध्य और असाध्य प्राणघातक हो जाता है",
+"Curable becomes yapya, yapya becomes incurable, incurable kills"
+],
+[
+"वह सदा साध्य रहता है",
+"It always stays curable"
+],
+[
+"वह केवल याप्य बनता है",
+"It only becomes yapya"
+],
+[
+"वह स्वयं ठीक हो जाता है",
+"It heals by itself"
+]
+],
+"a": 0,
+"xh": "क्रिया न करने वालों के साध्य रोग याप्य, याप्य असाध्य हो जाते हैं और असाध्य प्राण ले लेते हैं।",
+"xe": "Without treatment, curable diseases become palliable, palliable become incurable, and incurable ones take life.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "one",
+"q": "वसा, मेद, मज्जा या मस्तुलुङ्ग बहाने वाला व्रण कब सिद्ध (साध्य) होता है?",
+"e": "When is a wound discharging fat, marrow or brain matter curable?",
+"o": [
+[
+"जब वह आगन्तुज हो",
+"When it is traumatic (agantuja)"
+],
+[
+"जब वह पित्तज हो",
+"When it is pittaja"
+],
+[
+"जब वह दोषज हो",
+"When it is doshaja"
+],
+[
+"कभी नहीं",
+"Never"
+]
+],
+"a": 0,
+"xh": "ऐसा व्रण आगन्तुज (चोट से) हो तो सिद्ध होता है, दोषज हो तो नहीं।",
+"xe": "Such a wound heals if it is traumatic, but not if it arises from doshas.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "one",
+"q": "रोहण (भरते हुए) व्रण का वर्ण कैसा होता है?",
+"e": "What is the colour of a healing (rohana) wound?",
+"o": [
+[
+"कपोत (कबूतर) वर्ण",
+"Pigeon (grey) coloured"
+],
+[
+"श्याव",
+"Dusky"
+],
+[
+"पीत",
+"Yellow"
+],
+[
+"नील",
+"Blue"
+]
+],
+"a": 0,
+"xh": "रोहण व्रण कपोत वर्ण, क्लेद रहित, स्थिर किनारे वाला और चिपिटिका (पपड़ी) युक्त होता है।",
+"xe": "A healing wound is pigeon-coloured, free of moisture, with firm edges and scab formation.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार 'व्याधि' की परिभाषा क्या है?",
+"e": "How does Sushruta define 'vyadhi' (disease)?",
+"o": [
+[
+"धातुओं का क्षय",
+"Depletion of dhatus"
+],
+[
+"दोषों की समता",
+"Balance of doshas"
+],
+[
+"दुःख का संयोग",
+"Contact with suffering (dukha)"
+],
+[
+"अग्नि की वृद्धि",
+"Increase of agni"
+]
+],
+"a": 2,
+"xh": "जो दुःख से संयोग कराए वह व्याधि है; दुःख तीन प्रकार का है: आध्यात्मिक, आधिभौतिक, आधिदैविक।",
+"xe": "Disease is that which brings suffering; suffering is of three kinds: adhyatmika, adhibhautika and adhidaivika.",
+"r": "सु.सू. 24 (व्याधिसमुद्देशीय)"
+},
+{
+"t": "one",
+"q": "कुष्ठ, अर्श जैसे वंशानुगत रोग किस वर्ग में आते हैं?",
+"e": "Hereditary diseases like kushtha and arsha belong to which group?",
+"o": [
+[
+"आदिबलप्रवृत्त",
+"Adibala-pravritta"
+],
+[
+"जन्मबलप्रवृत्त",
+"Janmabala-pravritta"
+],
+[
+"संघातबलप्रवृत्त",
+"Sanghatabala-pravritta"
+],
+[
+"दोषबलप्रवृत्त",
+"Doshabala-pravritta"
+]
+],
+"a": 0,
+"xh": "शुक्र-शोणित के दोष से होने वाले कुष्ठ, अर्श आदि आदिबलप्रवृत्त हैं; इनके भेद मातृज और पितृज हैं।",
+"xe": "Diseases from defects of sperm and ovum, like kushtha and arsha, are adibala-pravritta, of maternal or paternal origin.",
+"r": "सु.सू. 24 (व्याधिसमुद्देशीय)"
+},
+{
+"t": "one",
+"q": "कुपित दोष जहाँ रुककर व्याधि उत्पन्न करते हैं, उस कारण को क्या कहते हैं?",
+"e": "What is the factor where circulating doshas lodge and cause disease?",
+"o": [
+[
+"ओजक्षय",
+"Loss of ojas"
+],
+[
+"अग्निमान्द्य",
+"Weak digestion"
+],
+[
+"खवैगुण्य (स्रोतों की विगुणता)",
+"Khavaigunya (defect in the channels)"
+],
+[
+"प्रज्ञापराध",
+"Error of intellect"
+]
+],
+"a": 2,
+"xh": "कुपित दोष शरीर में घूमते हुए जहाँ स्रोतों की विगुणता (खवैगुण्य) पाते हैं, वहीं रुककर व्याधि उत्पन्न करते हैं।",
+"xe": "Moving doshas lodge wherever the channels are defective (khavaigunya) and produce disease there.",
+"r": "सु.सू. 24 (व्याधिसमुद्देशीय)"
+},
+{
+"t": "one",
+"q": "भगन्दर किस शस्त्रकर्म का उदाहरण है?",
+"e": "Bhagandara (fistula-in-ano) is an example of which surgical procedure?",
+"o": [
+[
+"भेद्य",
+"Bhedya (incision)"
+],
+[
+"छेद्य",
+"Chhedya (excision)"
+],
+[
+"लेख्य",
+"Lekhya (scraping)"
+],
+[
+"वेध्य",
+"Vedhya (puncturing)"
+]
+],
+"a": 1,
+"xh": "भगन्दर, अर्बुद, अर्श, चर्मकील आदि छेद्य रोग हैं।",
+"xe": "Bhagandara, arbuda, arsha and charmakila are diseases to be excised (chhedya).",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "अश्मरी और मूढगर्भ किस शस्त्रकर्म में आते हैं?",
+"e": "Ashmari (stone) and mudhagarbha belong to which procedure?",
+"o": [
+[
+"विस्राव्य",
+"Visravya (draining)"
+],
+[
+"सीव्य",
+"Sivya (suturing)"
+],
+[
+"एष्य",
+"Eshya (probing)"
+],
+[
+"आहार्य",
+"Aharya (extraction)"
+]
+],
+"a": 3,
+"xh": "शर्करा, दन्तमल, कर्णमल, अश्मरी, शल्य, मूढगर्भ और गुद में जमा मल आहार्य हैं।",
+"xe": "Gravel, tartar, ear wax, stone, foreign bodies, obstructed foetus and impacted faeces are extracted (aharya).",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "नाडी व्रण और शल्य युक्त व्रण किस कर्म के योग्य हैं?",
+"e": "Sinus tracts and wounds with foreign bodies call for which procedure?",
+"o": [
+[
+"लेख्य",
+"Lekhya"
+],
+[
+"छेद्य",
+"Chhedya"
+],
+[
+"भेद्य",
+"Bhedya"
+],
+[
+"एष्य",
+"Eshya (probing)"
+]
+],
+"a": 3,
+"xh": "नाडी, शल्य युक्त व्रण और उन्मार्गी व्रण एष्य (एषणी से खोज) हैं।",
+"xe": "Sinuses, wounds with foreign bodies and wounds with wrong tracks are to be probed (eshya).",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "अल्प मांस वाले स्थान और सन्धि पर किस सूची का प्रयोग होता है?",
+"e": "Which needle is used on joints and places with little muscle?",
+"o": [
+[
+"कोई भी",
+"Any"
+],
+[
+"धनुर्वक्र सूची",
+"Curved needle"
+],
+[
+"त्र्यस्र सूची, 3 अङ्गुल",
+"Triangular needle, 3 angula"
+],
+[
+"वृत्त (गोल) सूची, 2 अङ्गुल",
+"Round needle, 2 angula"
+]
+],
+"a": 3,
+"xh": "वृत्त सूची 2 अङ्गुल की, अल्प मांस वाले स्थान और सन्धि पर; त्र्यस्र 3 अङ्गुल की, मांसल स्थान पर; धनुर्वक्र मर्म, फलकोश, उदर पर।",
+"xe": "The round 2-angula needle is for joints and thin areas; the triangular 3-angula for fleshy parts; the curved one for marma, scrotum and abdomen.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "सूची का अग्र भाग किसके समान गोल होना चाहिए?",
+"e": "The tip of the suture needle should be round like what?",
+"o": [
+[
+"मालती पुष्प का वृन्त",
+"The stalk of the malati flower"
+],
+[
+"तिल का बीज",
+"A sesame seed"
+],
+[
+"सर्षप बीज",
+"A mustard seed"
+],
+[
+"यव का दाना",
+"A barley grain"
+]
+],
+"a": 0,
+"xh": "सूची का अग्र मालती पुष्प के वृन्त जितना गोल होना चाहिए।",
+"xe": "The needle tip should be as round as the stalk of a malati flower.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "अष्टविध शस्त्रकर्म की कितनी व्यापद (त्रुटियाँ) बताई गई हैं?",
+"e": "How many faults of the eightfold surgical procedures are described?",
+"o": [
+[
+"6",
+"6"
+],
+[
+"4",
+"4"
+],
+[
+"3",
+"3"
+],
+[
+"8",
+"8"
+]
+],
+"a": 1,
+"xh": "चार व्यापद हैं: हीन, अतिरिक्त, तिर्यक् छेदन और अपना अङ्ग काट लेना।",
+"xe": "The four faults are: deficient, excessive, oblique cutting, and injuring oneself.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "अयुक्ति से क्षार, शस्त्र, अग्नि का बार-बार प्रयोग करने वाले वैद्य को किसके समान त्यागने को कहा गया है?",
+"e": "A physician who misuses alkali, knife and fire is to be shunned like what?",
+"o": [
+[
+"पागल कुत्ते के समान",
+"A mad dog"
+],
+[
+"चोर के समान",
+"A thief"
+],
+[
+"उग्र विषैले सर्प के समान",
+"A fierce venomous snake"
+],
+[
+"शत्रु के समान",
+"An enemy"
+]
+],
+"a": 2,
+"xh": "जीने की इच्छा वाला ऐसे वैद्य को उग्र विषैले सर्प की तरह दूर से ही त्यागे।",
+"xe": "One who wishes to live should avoid such a physician from afar, like a fierce venomous snake.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "सिरा के विद्ध होने का विशेष लक्षण क्या है?",
+"e": "What is the special sign of an injured vein (sira viddha)?",
+"o": [
+[
+"सन्धि कर्म का रुकना",
+"Loss of joint movement"
+],
+[
+"स्पर्श ज्ञान न होना",
+"Loss of touch sensation"
+],
+[
+"कुब्जता",
+"Hunchback"
+],
+[
+"इन्द्रगोप जैसा लाल, अधिक रक्त बहना",
+"Profuse bright red bleeding like indragopa insect"
+]
+],
+"a": 3,
+"xh": "सिरा विद्ध में इन्द्रगोप (बीरबहूटी) जैसा लाल, अधिक रक्त बहता है।",
+"xe": "An injured vein bleeds profusely with bright red blood like the indragopa insect.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "one",
+"q": "'शल्य' शब्द किस धातु से बना है?",
+"e": "From which root is the word 'shalya' derived?",
+"o": [
+[
+"शस् (काटना)",
+"Shas (to cut)"
+],
+[
+"शल, श्वल (आशु गमन)",
+"Shal, shval (to move quickly)"
+],
+[
+"शृ (हिंसा)",
+"Shri (to harm)"
+],
+[
+"शिल (बाँधना)",
+"Shil (to bind)"
+]
+],
+"a": 1,
+"xh": "'शल' और 'श्वल' धातु, जिनका अर्थ आशु गमन (शीघ्र जाना) है, से 'शल्य' शब्द बना है।",
+"xe": "Shalya derives from 'shal' and 'shval', meaning to move quickly.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "आगन्तुक शल्यों में सबसे मुख्य किसे माना गया है?",
+"e": "Among foreign bodies, which is considered the most important?",
+"o": [
+[
+"शर (बाण)",
+"The arrow"
+],
+[
+"अस्थि",
+"Bone"
+],
+[
+"तृण",
+"Grass"
+],
+[
+"काँटा",
+"Thorn"
+]
+],
+"a": 0,
+"xh": "लोह शल्यों में भी शर मुख्य है, क्योंकि उसे रोकना कठिन है, उसका मुख अणु होता है और वह दूर तक जाता है।",
+"xe": "Among iron objects the arrow is chief: hard to stop, fine-pointed and far-reaching.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "शरीर में देर तक रहने पर सुवर्ण, रजत, ताम्र जैसे शल्यों का क्या होता है?",
+"e": "What happens to gold, silver or copper foreign bodies that stay long in the body?",
+"o": [
+[
+"मुड़ जाते हैं",
+"They bend"
+],
+[
+"पित्त के तेज से पिघल जाते हैं",
+"They melt by the heat of pitta"
+],
+[
+"शीघ्र पका देते हैं",
+"They cause quick suppuration"
+],
+[
+"कुछ नहीं होता",
+"Nothing happens"
+]
+],
+"a": 1,
+"xh": "सुवर्ण, रजत, ताम्र, रीति, त्रपु, सीसक देर तक रहने पर पित्त के तेज से पिघल जाते हैं; लकड़ी, बाँस, तृण शल्य रक्त-मांस को शीघ्र पकाते हैं।",
+"xe": "Gold, silver, copper, brass, tin and lead melt by pitta's heat; wood, bamboo and grass cause quick suppuration.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "अनवबद्ध शल्य निकालने के कितने उपाय बताए गए हैं?",
+"e": "How many methods are described for removing a loose (anavabaddha) foreign body?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"15",
+"15"
+],
+[
+"20",
+"20"
+]
+],
+"a": 2,
+"xh": "स्वभाव, पाचन, भेदन, दारण, पीडन, प्रमार्जन, निर्ध्मापन, वमन, विरेचन, प्रक्षालन, प्रतिमर्श, प्रवाहण, आचूषण, अयस्कान्त और हर्ष, ये 15 उपाय हैं।",
+"xe": "There are 15 methods, including natural expulsion, suppuration, incision, pressing, vomiting, purging, sucking, magnet and joy.",
+"r": "सु.सू. 27 (शल्यापनयनीय)"
+},
+{
+"t": "one",
+"q": "कण्ठ में अटके लाख (जातुष) के शल्य को कैसे निकालते हैं?",
+"e": "How is a lac foreign body stuck in the throat removed?",
+"o": [
+[
+"नाडी में तप्त शलाका डालकर, फिर शीत जल से जमाकर",
+"A heated rod through a tube, then cooling it with water"
+],
+[
+"वमन से",
+"By vomiting"
+],
+[
+"अयस्कान्त से",
+"With a magnet"
+],
+[
+"कन्धे पर मुट्ठी मारकर",
+"By striking the shoulder"
+]
+],
+"a": 0,
+"xh": "कण्ठ में नाडी डालकर उसमें अग्नि-तप्त शलाका डाली जाती है; लाख उससे चिपकती है, फिर शीत जल से जमाकर निकाली जाती है।",
+"xe": "A heated rod is passed through a tube to stick to the lac, which is set by cold water and pulled out.",
+"r": "सु.सू. 27 (शल्यापनयनीय)"
+},
+{
+"t": "one",
+"q": "कण्ठ में अटके ग्रास (कौर) को निकालने के लिए क्या करते हैं?",
+"e": "What is done to dislodge a morsel of food stuck in the throat?",
+"o": [
+[
+"तप्त शलाका डालना",
+"Inserting a heated rod"
+],
+[
+"भस्म में गाड़ना",
+"Burying in ash"
+],
+[
+"अनजाने में कन्धे पर मुट्ठी से मारना",
+"Striking the unaware person on the shoulder with a fist"
+],
+[
+"केशोण्डुक निगलवाना",
+"Swallowing a ball of hair"
+]
+],
+"a": 2,
+"xh": "ग्रास शल्य में निःशङ्क, अनजान व्यक्ति के कन्धे पर मुट्ठी से मारें और स्नेह, मद्य या जल पिलाएँ।",
+"xe": "For a stuck morsel, strike the unsuspecting person's shoulder with a fist and give fat, wine or water to drink.",
+"r": "सु.सू. 27 (शल्यापनयनीय)"
+},
+{
+"t": "one",
+"q": "प्राकृत (स्वाभाविक) व्रण की गन्ध कैसी होती है?",
+"e": "What is the natural smell of a wound?",
+"o": [
+[
+"लौह जैसी",
+"Metallic"
+],
+[
+"सड़ी मछली जैसी",
+"Like rotten fish"
+],
+[
+"मद्य और चन्दन जैसी",
+"Like wine and sandal"
+],
+[
+"लाजा, अतसी या तैल जैसी, थोड़ी विस्र",
+"Like parched grain, linseed or oil, slightly fleshy"
+]
+],
+"a": 3,
+"xh": "प्राकृत व्रण गन्ध लाजा, अतसी, तैल जैसी और थोड़ी विस्र होती है; रक्त से लौह गन्ध आती है।",
+"xe": "A normal wound smells like parched grain, linseed or oil, slightly fleshy; blood gives a metallic smell.",
+"r": "सु.सू. 28 (विपरीताविपरीतव्रणविज्ञानीय)"
+},
+{
+"t": "one",
+"q": "स्वप्न में ज्वर रोगी का किससे मित्रता करना अशुभ बताया गया है?",
+"e": "In a dream, friendship with which animal is ominous for a fever patient?",
+"o": [
+[
+"सर्प",
+"Snake"
+],
+[
+"कुत्ता",
+"Dog"
+],
+[
+"गाय",
+"Cow"
+],
+[
+"बन्दर",
+"Monkey"
+]
+],
+"a": 1,
+"xh": "ज्वरी का कुत्ते से, शोषी का बन्दर से, उन्मादी का राक्षसों से मित्रता का स्वप्न अशुभ है।",
+"xe": "Friendship with a dog for fever, a monkey for consumption, and demons for insanity are ominous dreams.",
+"r": "सु.सू. 29 (विपरीताविपरीतस्वप्ननिदर्शनीय)"
+},
+{
+"t": "one",
+"q": "स्वप्न में सर्प, जलौका या भ्रमर का काटना क्या सूचित करता है?",
+"e": "In a dream, being bitten by a snake, leech or bee indicates what?",
+"o": [
+[
+"कुछ नहीं",
+"Nothing"
+],
+[
+"रोग वृद्धि",
+"Worsening of disease"
+],
+[
+"आरोग्य और धन लाभ",
+"Health and wealth"
+],
+[
+"मृत्यु",
+"Death"
+]
+],
+"a": 2,
+"xh": "सर्प, जलौका या भ्रमर का काटना आरोग्य और धन लाभ का सूचक प्रशस्त स्वप्न है।",
+"xe": "Being bitten by a snake, leech or bee in a dream is auspicious, indicating health and wealth.",
+"r": "सु.सू. 29 (विपरीताविपरीतस्वप्ननिदर्शनीय)"
+},
+{
+"t": "one",
+"q": "किसे न देख पाने वाले व्यक्ति को 'गतायु' कहा गया है?",
+"e": "A person who cannot see what is called 'gatayu' (life ended)?",
+"o": [
+[
+"चन्द्रमा",
+"The Moon"
+],
+[
+"अरुन्धती, ध्रुव या आकाशगङ्गा",
+"Arundhati, Dhruva or the Milky Way"
+],
+[
+"इन्द्रधनुष",
+"A rainbow"
+],
+[
+"सूर्य",
+"The Sun"
+]
+],
+"a": 1,
+"xh": "नक्षत्रों सहित अरुन्धती, ध्रुव या आकाशगङ्गा को न देख पाने वाले को गतायु कहते हैं।",
+"xe": "One who cannot see Arundhati, Dhruva or the Milky Way is called gatayu.",
+"r": "सु.सू. 30 (पञ्चेन्द्रियार्थविप्रतिपत्ति)"
+},
+{
+"t": "stmt",
+"q": "सुखसाध्य व्रण वाले रोगी के गुणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which qualities make a patient's wound easy to heal?",
+"s": [
+"वयःस्थ (युवा) और दृढ़ शरीर",
+"प्राणवान और सत्त्ववान",
+"वृद्ध, कृश और भीरु"
+],
+"se": [
+"Young and firm-bodied",
+"Strong in life force and mind",
+"Old, thin and timid"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। वयःस्थ, दृढ़, प्राणवान और सत्त्ववान रोगी का व्रण सुखसाध्य है; वृद्ध, कृश, अल्पप्राण, भीरु में कष्टसाध्य।",
+"xe": "Statements 1 and 2 are correct. Young, firm, strong and mentally stable patients heal easily; old, thin, weak and timid ones with difficulty.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "stmt",
+"q": "सुखरोपणीय व्रण स्थानों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about sites where wounds heal easily are correct?",
+"s": [
+"स्फिक्, पायु, प्रजनन",
+"ललाट, गण्ड, ओष्ठ",
+"अक्षि, नासा, नाभि"
+],
+"se": [
+"Buttocks, anus, genitals",
+"Forehead, cheek, lips",
+"Eye, nose, navel"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। स्फिक्, पायु, प्रजनन, ललाट, गण्ड, ओष्ठ, पृष्ठ, कर्णफल, कोष, उदर, जत्रु, मुख के भीतर व्रण सुख से भरते हैं; अक्षि, नासा, नाभि आदि में दुश्चिकित्स्य।",
+"xe": "Statements 1 and 2 are correct. Wounds on buttocks, anus, genitals, forehead, cheek, lips etc. heal easily; those on eye, nose and navel are hard to treat.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "stmt",
+"q": "शुद्ध व्रण के लक्षणों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements describe a clean (shuddha) wound?",
+"s": [
+"तीनों दोषों से अनाक्रान्त",
+"वेदना रहित और स्राव रहित",
+"किनारे श्याव और पिडका युक्त"
+],
+"se": [
+"Free from all three doshas",
+"Painless and without discharge",
+"Dusky edges with small papules"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। शुद्ध व्रण तीनों दोषों से अनाक्रान्त, श्याव ओष्ठ, पिडका युक्त, सम, वेदना रहित और स्राव रहित होता है।",
+"xe": "All three statements are correct. A clean wound is free of doshas, with dusky edges and papules, even, painless and without discharge.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "stmt",
+"q": "व्याधि के भेदों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about classes of disease are correct?",
+"s": [
+"व्याधि 2 प्रकार की: शस्त्रसाध्य और स्नेहादि क्रियासाध्य",
+"शस्त्रसाध्य व्याधि में स्नेह आदि क्रिया निषिद्ध नहीं",
+"स्नेहादि क्रियासाध्य व्याधि में शस्त्रकर्म आवश्यक है"
+],
+"se": [
+"Disease is of 2 kinds: surgical and medical",
+"In surgical diseases, oleation etc. are not forbidden",
+"In medical diseases, surgery is essential"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शस्त्रसाध्य में स्नेहादि क्रिया की मनाही नहीं, पर स्नेहादि क्रियासाध्य में शस्त्रकर्म नहीं किया जाता।",
+"xe": "Statements 1 and 2 are correct. Medical measures are allowed in surgical diseases, but surgery is not done in medically treatable diseases.",
+"r": "सु.सू. 24 (व्याधिसमुद्देशीय)"
+},
+{
+"t": "stmt",
+"q": "जन्मबलप्रवृत्त व्याधि के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about janmabala-pravritta diseases are correct?",
+"s": [
+"ये माता के अपचार से होती हैं",
+"पङ्गु, जात्यन्ध, बधिर, मूक इसके उदाहरण हैं",
+"इसके भेद रसकृत और दौहृद-अपचारकृत हैं"
+],
+"se": [
+"They arise from the mother's faulty conduct",
+"Lameness, congenital blindness, deafness, dumbness are examples",
+"Its types are rasakrita and dauhrida-apacharakrita"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। जन्मबलप्रवृत्त व्याधियाँ माता के अपचार से होती हैं, जैसे पङ्गु, जात्यन्ध, बधिर, मूक, वामन; भेद रसकृत और दौहृद-अपचारकृत।",
+"xe": "All three statements are correct. Janmabala diseases arise from the mother's faults, e.g. lameness, blindness, deafness, dwarfism; of rasakrita and dauhrida types.",
+"r": "सु.सू. 24 (व्याधिसमुद्देशीय)"
+},
+{
+"t": "stmt",
+"q": "सब व्याधियों के मूल के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about the root of all diseases are correct?",
+"s": [
+"सब व्याधियों का मूल वात, पित्त, श्लेष्मा हैं",
+"जैसे सब विकार सत्त्व, रज, तम से अलग नहीं, वैसे ही सब रोग त्रिदोष से अलग नहीं",
+"व्याधियों का दोषों से कोई सम्बन्ध नहीं"
+],
+"se": [
+"Vata, pitta and kapha are the root of all diseases",
+"Like all creation is not apart from sattva, rajas, tamas, all disease is not apart from tridosha",
+"Diseases have no relation to doshas"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। सुश्रुत कहते हैं कि सब विकार वात-पित्त-कफ से अलग नहीं हैं, जैसे संसार के सब भाव सत्त्व, रज, तम से अलग नहीं।",
+"xe": "Statements 1 and 2 are correct. Sushruta states no disease is apart from vata, pitta and kapha, just as all creation is not apart from the three gunas.",
+"r": "सु.सू. 24 (व्याधिसमुद्देशीय)"
+},
+{
+"t": "stmt",
+"q": "सीवन (सिलाई) के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about suturing are correct?",
+"s": [
+"सद्योव्रण सीव्य है",
+"क्षार, अग्नि या विष युक्त व्रण सीव्य नहीं",
+"भीतर शल्य वाले व्रण को तुरन्त सिल देना चाहिए"
+],
+"se": [
+"A fresh wound is to be sutured",
+"Wounds with alkali, fire or poison are not sutured",
+"A wound with a foreign body inside should be sutured at once"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। सद्योव्रण सीव्य है; क्षार, अग्नि, विष युक्त, वायु निकालने वाले और भीतर रक्त या शल्य वाले व्रण नहीं सिले जाते।",
+"xe": "Statements 1 and 2 are correct. Fresh wounds are sutured; wounds with alkali, fire, poison, air leak, or retained blood or foreign body are not.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "stmt",
+"q": "सीवन सूत्र के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about suture materials are correct?",
+"s": [
+"शण और क्षौम सूत्र",
+"स्नायु और बाल",
+"मूर्वा और गुडूची के तन्तु"
+],
+"se": [
+"Hemp and linen thread",
+"Tendon and hair",
+"Fibres of murva and guduchi"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। सीवन के लिए शण, क्षौम सूत्र, स्नायु, बाल, मूर्वा और गुडूची के तन्तु बताए गए हैं।",
+"xe": "All three statements are correct. Suture materials include hemp, linen, tendon, hair, and fibres of murva and guduchi.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "stmt",
+"q": "वैद्य और रोगी के सम्बन्ध पर कौन-से कथन सही हैं?",
+"e": "Which statements about the physician-patient relationship are correct?",
+"s": [
+"रोगी माता-पिता पर शङ्का कर सकता है, पर वैद्य पर विश्वास करता है",
+"वैद्य को रोगी का पुत्र की तरह पालन करना चाहिए",
+"हितकारी कर्म से वैद्य को धर्म, अर्थ, कीर्ति मिलती है"
+],
+"se": [
+"A patient may doubt parents but trusts the physician",
+"The physician should care for the patient like a son",
+"Beneficial work brings the physician dharma, wealth and fame"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। रोगी स्वयं को वैद्य को सौंप देता है, इसलिए वैद्य उसका पुत्र की तरह पालन करे; इससे धर्म, अर्थ, कीर्ति और स्वर्ग मिलता है।",
+"xe": "All three statements are correct. The patient entrusts himself to the physician, who must care for him like a son, gaining dharma, wealth, fame and heaven.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "stmt",
+"q": "शल्य के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about shalya are correct?",
+"s": [
+"शल्य 2 प्रकार: शारीर और आगन्तुक",
+"रोम, नख, दुष्ट दोष शारीर शल्य हैं",
+"शल्यों की 7 गतियाँ होती हैं"
+],
+"se": [
+"Shalya is of 2 types: bodily and external",
+"Hair, nails and vitiated doshas are bodily shalya",
+"Foreign bodies have 7 directions of movement"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शल्य शारीर और आगन्तुक दो प्रकार के हैं; रोम, नख, दुष्ट दोष शारीर शल्य हैं; शल्यों की 5 गतियाँ हैं, 7 नहीं।",
+"xe": "Statements 1 and 2 are correct. Shalya is bodily or external; hair, nails and vitiated doshas are bodily; foreign bodies have 5 courses, not 7.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "शल्य निकालने की विधि पर कौन-से कथन सही हैं?",
+"e": "Which statements about removing foreign bodies are correct?",
+"s": [
+"प्रतिलोम शल्य को आने के मार्ग से पीछे की ओर निकालें",
+"अनुलोम शल्य को आगे की ओर निकालें",
+"हृदय के पास के शल्य को रोगी को शीत जल से चौंकाकर निकालें"
+],
+"se": [
+"A pratiloma shalya is pulled back along its entry path",
+"An anuloma shalya is pushed forward",
+"A shalya near the heart is removed after startling the patient with cold water"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। प्रतिलोम को पीछे (अर्वाचीन) और अनुलोम को आगे (पराचीन) निकालते हैं; हृदय के पास के शल्य में रोगी को शीत जल से उद्वेजित करके मार्ग अनुसार निकालते हैं।",
+"xe": "All three statements are correct. Pratiloma is withdrawn backwards, anuloma pushed forward; near the heart, the patient is startled with cold water before removal.",
+"r": "सु.सू. 27 (शल्यापनयनीय)"
+},
+{
+"t": "stmt",
+"q": "अरिष्ट के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about arishta (fatal signs) are correct?",
+"s": [
+"जैसे पुष्प फल का भविष्य बताता है, वैसे अरिष्ट मृत्यु का",
+"सूक्ष्म होने से अज्ञ लोग अरिष्ट नहीं पकड़ पाते",
+"अरिष्ट होने पर भी मृत्यु कभी नहीं होती"
+],
+"se": [
+"Arishta foretells death as a flower foretells fruit",
+"Being subtle, arishta is missed by the ignorant",
+"Even with arishta, death never follows"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। अरिष्ट मृत्यु के सूचक हैं, जैसे पुष्प फल का, धूम अग्नि का; सूक्ष्मता से अज्ञ उन्हें नहीं पकड़ पाते; अरिष्ट होने पर मृत्यु निश्चित कही गई है।",
+"xe": "Statements 1 and 2 are correct. Arishta foretell death as flowers foretell fruit; the ignorant miss them; death is said to be certain once they appear.",
+"r": "सु.सू. 28 (विपरीताविपरीतव्रणविज्ञानीय)"
+},
+{
+"t": "stmt",
+"q": "निष्फल स्वप्नों के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about fruitless dreams are correct?",
+"s": [
+"दिन में देखा स्वप्न निष्फल है",
+"चिन्ता से उत्पन्न स्वप्न निष्फल है",
+"भूला हुआ स्वप्न निष्फल है"
+],
+"se": [
+"A dream seen by day is fruitless",
+"A dream caused by worry is fruitless",
+"A forgotten dream is fruitless"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। प्रकृति अनुसार, भूला हुआ, टूटा हुआ, चिन्ता से उत्पन्न और दिन में देखा स्वप्न निष्फल होता है।",
+"xe": "All three statements are correct. Dreams based on one's constitution, forgotten, interrupted, worry-born or seen by day are fruitless.",
+"r": "सु.सू. 29 (विपरीताविपरीतस्वप्ननिदर्शनीय)"
+},
+{
+"t": "stmt",
+"q": "अशुभ स्वप्न देखने के बाद क्या करने को कहा गया है?",
+"e": "What is advised after seeing an inauspicious dream?",
+"s": [
+"ब्राह्मणों को माष, तिल, लौह, स्वर्ण दान",
+"त्रिपदा गायत्री का जप",
+"तुरन्त शस्त्रकर्म कराना"
+],
+"se": [
+"Donate black gram, sesame, iron and gold to brahmins",
+"Chant the three-footed Gayatri",
+"Undergo surgery at once"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। अशुभ स्वप्न के बाद प्रातः माष, तिल, लौह, स्वर्ण दान और शुभ मन्त्र व त्रिपदा गायत्री का जप करें।",
+"xe": "Statements 1 and 2 are correct. After an ominous dream, donate black gram, sesame, iron and gold and chant auspicious mantras and the Gayatri.",
+"r": "सु.सू. 29 (विपरीताविपरीतस्वप्ननिदर्शनीय)"
+},
+{
+"t": "stmt",
+"q": "इन्द्रियार्थ अरिष्ट के बारे में कौन-से कथन सही हैं?",
+"e": "Which statements about sense-organ arishta are correct?",
+"s": [
+"उष्ण को शीत और शीत को उष्ण अनुभव करना",
+"दिन में तारे जलते-से देखना",
+"सुगन्ध को सुगन्ध ही पहचानना"
+],
+"se": [
+"Feeling hot as cold and cold as hot",
+"Seeing stars blazing in daytime",
+"Recognising a fragrance correctly"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। स्पर्श, चक्षु आदि इन्द्रियों के विषय उलटे ग्रहण होना अरिष्ट है; सुगन्ध को सही पहचानना सामान्य है, अरिष्ट नहीं।",
+"xe": "Statements 1 and 2 are correct. Perverted perception, like feeling hot as cold or seeing stars by day, is arishta; correct smell is normal.",
+"r": "सु.सू. 30 (पञ्चेन्द्रियार्थविप्रतिपत्ति)"
+},
+{
+"t": "match",
+"q": "शस्त्रकर्म और उसके रोग का मिलान करें:",
+"e": "Match the surgical procedure with its disease:",
+"A": [
+"भेद्य",
+"लेख्य",
+"आहार्य",
+"सीव्य"
+],
+"Ae": [
+"Bhedya",
+"Lekhya",
+"Aharya",
+"Sivya"
+],
+"B": [
+"अश्मरी",
+"विद्रधि (सन्निपातज छोड़कर)",
+"रोहिणी, किलास",
+"सद्योव्रण"
+],
+"Be": [
+"Stone",
+"Abscess (except sannipataja)",
+"Rohini, kilasa",
+"Fresh wound"
+],
+"o": [
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+]
+],
+"a": 2,
+"xh": "विद्रधि भेद्य, रोहिणी-किलास लेख्य, अश्मरी आहार्य और सद्योव्रण सीव्य है।",
+"xe": "Abscess is incised, rohini and kilasa scraped, stone extracted, and fresh wound sutured.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "match",
+"q": "सूची (सुई) और उसके प्रयोग स्थान का मिलान करें:",
+"e": "Match the needle with its site of use:",
+"A": [
+"वृत्त सूची",
+"त्र्यस्र सूची",
+"धनुर्वक्र सूची",
+"सूची अग्र"
+],
+"Ae": [
+"Round needle",
+"Triangular needle",
+"Curved needle",
+"Needle tip"
+],
+"B": [
+"मर्म, फलकोश, उदर",
+"मांसल स्थान",
+"मालती पुष्प वृन्त जैसा",
+"सन्धि, अल्प मांस स्थान"
+],
+"Be": [
+"Marma, scrotum, abdomen",
+"Fleshy areas",
+"Like malati flower stalk",
+"Joints, thin areas"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+]
+],
+"a": 1,
+"xh": "वृत्त सूची सन्धि और अल्प मांस पर, त्र्यस्र मांसल स्थान पर, धनुर्वक्र मर्म-फलकोश-उदर पर; अग्र मालती वृन्त जैसा।",
+"xe": "Round needle for joints, triangular for fleshy parts, curved for marma, scrotum and abdomen; the tip like a malati stalk.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "match",
+"q": "विद्ध स्थान और उसके लक्षण का मिलान करें:",
+"e": "Match the injured structure with its sign:",
+"A": [
+"सिरा विद्ध",
+"स्नायु विद्ध",
+"अस्थि विद्ध",
+"मांसमर्म आघात"
+],
+"Ae": [
+"Vein injury",
+"Ligament injury",
+"Bone injury",
+"Muscle marma injury"
+],
+"B": [
+"दिन-रात घोर वेदना",
+"स्पर्श ज्ञान नहीं, पाण्डु वर्ण",
+"कुब्जता, अङ्ग अवसाद",
+"इन्द्रगोप जैसा लाल, अधिक रक्तस्राव"
+],
+"Be": [
+"Severe pain day and night",
+"Loss of touch, pallor",
+"Hunchback, weakness of parts",
+"Bright red profuse bleeding"
+],
+"o": [
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-2, c-3, d-4",
+"a-1, b-2, c-3, d-4"
+]
+],
+"a": 0,
+"xh": "सिरा विद्ध में अधिक लाल रक्त, स्नायु विद्ध में कुब्जता, अस्थि विद्ध में दिन-रात वेदना और मांसमर्म में स्पर्श ज्ञान का नाश व पाण्डुता।",
+"xe": "Vein: profuse red bleeding; ligament: hunchback; bone: constant pain; muscle marma: numbness and pallor.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "match",
+"q": "रोग और उसके अशुभ स्वप्न का मिलान करें:",
+"e": "Match the disease with its ominous dream:",
+"A": [
+"शोष",
+"उन्माद",
+"अपस्मार",
+"रक्तपित्त"
+],
+"Ae": [
+"Consumption",
+"Insanity",
+"Epilepsy",
+"Raktapitta"
+],
+"B": [
+"राक्षसों से मित्रता",
+"बन्दर से मित्रता",
+"प्रेतों के साथ घूमना",
+"रक्त पीना"
+],
+"Be": [
+"Friendship with demons",
+"Friendship with monkey",
+"Roaming with ghosts",
+"Drinking blood"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 3,
+"xh": "शोषी का बन्दर से, उन्मादी का राक्षसों से मित्रता, अपस्मारी का प्रेतों के साथ घूमना और रक्तपित्ती का रक्त पीना अशुभ स्वप्न है।",
+"xe": "Monkey for consumption, demons for insanity, ghosts for epilepsy and drinking blood for raktapitta are ominous dreams.",
+"r": "सु.सू. 29 (विपरीताविपरीतस्वप्ननिदर्शनीय)"
+},
+{
+"t": "match",
+"q": "शल्य के द्रव्य और शरीर में उसके परिणाम का मिलान करें:",
+"e": "Match the foreign body material with its fate in the body:",
+"A": [
+"अस्थि का शल्य",
+"शृङ्ग और लोह",
+"काष्ठ, बाँस, तृण",
+"सुवर्ण, रजत, ताम्र"
+],
+"Ae": [
+"Bone fragment",
+"Horn and iron",
+"Wood, bamboo, grass",
+"Gold, silver, copper"
+],
+"B": [
+"टूट जाता या गल जाता",
+"पित्त के तेज से पिघलते",
+"प्रायः मुड़ जाते",
+"रक्त-मांस को शीघ्र पकाते"
+],
+"Be": [
+"Breaks or dissolves",
+"Melt by pitta's heat",
+"Usually bend",
+"Quickly suppurate flesh"
+],
+"o": [
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+]
+],
+"a": 0,
+"xh": "अस्थि शल्य टूटता या गलता है; शृङ्ग और लोह मुड़ते हैं; काष्ठ, वेणु, तृण पकाते हैं; धातुएँ पित्त से पिघलती हैं।",
+"xe": "Bone breaks or dissolves; horn and iron bend; wood, bamboo, grass suppurate; metals melt by pitta.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "धातुओं में धीरे-धीरे फैला पुराना रोग उखाड़ा नहीं जा सकता।",
+"Ae": "A chronic disease that has spread slowly into the dhatus cannot be uprooted.",
+"R": "वह स्थिरता, महत्ता और धातुओं में फैलने से औषधियों के वीर्य को नष्ट कर देता है।",
+"Re": "By its stability, size and spread in the dhatus, it nullifies the potency of drugs.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या करता है: बड़े वृक्ष की तरह जमा रोग औषध वीर्य को नष्ट कर देता है, जैसे दुष्ट ग्रह मन्त्रों को।",
+"xe": "Both true and R explains A: like a big tree, the rooted disease defeats drug potency as evil planets defeat mantras.",
+"r": "सु.सू. 23 (कृत्याकृत्यविधि)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "लोह शल्यों में शर (बाण) सबसे मुख्य है।",
+"Ae": "Among iron foreign bodies the arrow is the most important.",
+"R": "शर को रोकना कठिन है, उसका मुख अणु है और वह दूर तक जाता है।",
+"Re": "The arrow is hard to stop, fine-pointed and travels far.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R ही A का कारण है।",
+"xe": "Both A and R are true and R explains A.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "आलेप-बन्ध से शान्त न होने पर सभी व्रणों को तुरन्त सिल देना चाहिए।",
+"Ae": "All wounds not settling with paste and bandage should be sutured at once.",
+"R": "सीवन से पहले धूल, रोम, नख और चल अस्थि निकालकर शोधन करना चाहिए, नहीं तो व्रण पकता है।",
+"Re": "Before suturing, dust, hair, nails and loose bone must be cleaned out, or the wound suppurates.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: सभी व्रण सीव्य नहीं हैं (क्षार, अग्नि, विष युक्त आदि नहीं सिले जाते)। R सही है।",
+"xe": "A is false: not all wounds are sutured (those with alkali, fire, poison etc. are not). R is true.",
+"r": "सु.सू. 25 (अष्टविधशस्त्रकर्मीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "जो शल्य के 2 प्रकार, 5 गतियाँ और व्रणवस्तु में फँसने को जानता है, वह राजा की चिकित्सा के योग्य है।",
+"Ae": "One who knows the 2 types, 5 courses and seats of foreign bodies is fit to treat a king.",
+"R": "शल्य शरीर में देर तक रहने पर कभी कोई हानि नहीं करते।",
+"Re": "Foreign bodies never cause harm even if they stay long in the body.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 2,
+"xh": "A सही है। R गलत है: काष्ठ, बाँस, तृण शल्य शीघ्र पकाते हैं और अन्य शल्य भी वेदना व उपद्रव करते हैं।",
+"xe": "A is true. R is false: wood, bamboo and grass suppurate quickly and others cause pain and complications.",
+"r": "सु.सू. 26 (प्रनष्टशल्यविज्ञानीय)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मुमूर्षु के व्रण से मद्य, अगुरु, चन्दन, चम्पक जैसी सुगन्ध आना अशुभ है।",
+"Ae": "A wound of a dying person smelling of wine, agaru, sandal or champaka is ominous.",
+"R": "व्रण की प्राकृत गन्ध लाजा, अतसी, तैल जैसी होती है; इसके अतिरिक्त गन्ध विकृत है।",
+"Re": "The natural smell of a wound is like parched grain, linseed or oil; any other smell is abnormal.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या करता है: प्राकृत गन्ध से भिन्न, विशेषकर दिव्य सुगन्ध, विकृति और अरिष्ट है।",
+"xe": "Both true and R explains A: any smell other than the natural one, even a divine fragrance, is abnormal and ominous.",
+"r": "सु.सू. 28 (विपरीताविपरीतव्रणविज्ञानीय)"
+}
+]
+}
