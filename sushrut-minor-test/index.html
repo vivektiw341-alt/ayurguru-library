@@ -273,7 +273,6 @@ body.cbt{overflow:hidden}
 <div class="sec"><h2>सभी उत्तर और व्याख्या · Answers &amp; explanations</h2>
 <div class="tabs" id="r-tabs"><button class="on" data-f="all">सभी</button><button data-f="no">गलत</button><button data-f="sk">छोड़े गए</button><button data-f="ok">सही</button></div>
 <div id="r-list"></div>
-<div style="text-align:center;margin-top:10px"><button id="r-again">दोबारा अभ्यास करें · Practice again</button></div>
 </div>
 </main></div>
 
@@ -319,14 +318,23 @@ async function start(id){
  if(!LIVE.includes(id)){$('s-body').innerHTML=`<p>यह टेस्ट जल्द आ रहा है। This test is coming soon.</p><a class="back" href="#sutra-1">सूत्र स्थान Minor Test 1 दें →</a>`;return}
  $('s-body').innerHTML='<p class="note">लोड हो रहा है…</p>';
  try{T=await load(id)}catch(e){$('s-body').innerHTML='<p>टेस्ट लोड नहीं हुआ, इंटरनेट जाँचें और पेज रीफ्रेश करें।</p>';return}
- const prof=store.get('sm-prof',{}),done=store.get('sm-done-'+id,null);
+ const prof=store.get('sm-prof',{}),done=store.get('sm-done-'+id,null),run=store.get('sm-run-'+id,null);
+ if(run&&!done){me=run.me;mode='ranked';begin(id,run);return}
+ if(done){$('s-body').innerHTML=`<div class="mix"><span>${T.questions.length} प्रश्न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span></div>
+ <p class="note"><b>आप यह टेस्ट दे चुके हैं।</b> हर टेस्ट केवल एक बार दिया जा सकता है। You have already taken this test (score ${esc(done.score)}/${esc(done.total)}). Each test can be taken only once.</p>
+ ${done.order?'<button id="s-view">अपना परिणाम और उत्तर देखें · View your result</button>':''}`;
+ if(done.order)$('s-view').onclick=()=>viewDone(done);return}
  $('s-body').innerHTML=`<div class="mix"><span>${T.questions.length} प्रश्न</span><span>सही उत्तर +${T.marks}</span><span>गलत उत्तर −${T.neg}</span><span>छोड़ा गया 0</span><span>कुल ${T.questions.length*T.marks} अंक</span></div>
- ${done?`<p class="note">You have already taken this test (score ${done.score}/${done.total}). Only your first attempt counts on the leaderboard; this attempt will be for practice.</p>`:''}
+ <p class="note"><b>यह टेस्ट केवल एक बार दिया जा सकता है।</b> This test can be taken only once. Once started, it cannot be restarted.</p>
  <form id="sf"><label class="f" for="nm">Your name · आपका नाम</label><input class="t" id="nm" required maxlength="40" autocomplete="name" value="${esc(prof.name||'')}">
  <label class="f" for="mb">Mobile number · मोबाइल नंबर</label><input class="t" id="mb" required type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel" value="${esc(prof.mobile||'')}">
  <p class="note">Your name will appear on the leaderboard. Your mobile number is kept private and is never shown. Time is recorded; on equal scores, the faster attempt ranks higher.</p>
  <button type="submit">Start test · टेस्ट शुरू करें</button></form>`;
- $('sf').onsubmit=e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,mobile:$('mb').value.trim()};store.set('sm-prof',me);mode=done?'practice':'ranked';ins(id)};
+ $('sf').onsubmit=async e=>{e.preventDefault();const name=$('nm').value.trim();if(!name)return;me={name,mobile:$('mb').value.trim()};store.set('sm-prof',me);
+ const btn=$('sf').querySelector('button');btn.disabled=true;btn.textContent='जाँच हो रही है… Checking…';
+ if(LB_URL){try{const r=await fetch(LB_URL,{method:'POST',body:JSON.stringify({action:'check',test:id,mobile:me.mobile})});const d=await r.json();
+  if(d.taken){btn.remove();$('sf').insertAdjacentHTML('beforeend','<p class="note" style="color:#b42318"><b>इस मोबाइल नंबर से यह टेस्ट पहले ही दिया जा चुका है।</b> हर टेस्ट केवल एक बार दिया जा सकता है। This mobile number has already taken this test.</p>');return}}catch(err){}}
+ mode='ranked';ins(id)};
 }
 let lang=store.get('sm-lang','both'),vis=[],mark=[],sel=null,left=0;
 function dur(){return Math.round(QS.length*1.5)*60}
@@ -350,15 +358,18 @@ function ins(id){
  $('ilang').value=lang;$('iok').onchange=e=>$('igo').disabled=!e.target.checked;
  $('igo').onclick=()=>{lang=$('ilang').value;store.set('sm-lang',lang);begin(id)};scrollTo(0,0);
 }
-function begin(id){
- QS=T.questions.slice();for(let i=QS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[QS[i],QS[j]]=[QS[j],QS[i]]}
- ans=Array(QS.length).fill(null);vis=Array(QS.length).fill(false);mark=Array(QS.length).fill(false);cur=0;t0=Date.now();
+function persist(){if(T&&QS.length)store.set('sm-run-'+T.id,{me,t0,order:QS.map(q=>T.questions.indexOf(q)),ans,vis,mark})}
+function begin(id,run){
+ if(run){QS=run.order.map(i=>T.questions[i]);ans=run.ans;vis=run.vis;mark=run.mark;t0=run.t0;cur=Math.max(0,vis.lastIndexOf(true))}
+ else{QS=T.questions.slice();for(let i=QS.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[QS[i],QS[j]]=[QS[j],QS[i]]}
+ ans=Array(QS.length).fill(null);vis=Array(QS.length).fill(false);mark=Array(QS.length).fill(false);cur=0;t0=Date.now()}
+ persist();
  $('e-title').innerHTML=`${esc(T.sthana)} · Minor Test ${T.test}<small>Sushrut Samhita Minor Test 2027 · Ayurveda Library</small>`;
  $('e-nm').textContent=me.name;$('e-av').textContent=(me.name.trim()[0]||'A').toUpperCase();
  $('e-secn').textContent=`${T.en} · अध्याय ${T.chapters[0]}–${T.chapters[1]}`;$('e-mk').textContent=`Marks: +${T.marks} / −${T.neg}`;
  const D=dur();clearInterval(tick);const up=()=>{left=Math.max(0,D-Math.floor((Date.now()-t0)/1000));const h=Math.floor(left/3600);$('e-time').textContent=String(h).padStart(2,'0')+':'+mmss(left%3600);$('e-tmw').classList.toggle('low',left<300);if(left<=0){clearInterval(tick);$('mod').classList.remove('on');finish()}};
- up();tick=setInterval(up,1000);
- document.body.classList.add('cbt');show('exam');go(0);
+ fin=false;up();if(left<=0)return;tick=setInterval(up,1000);
+ document.body.classList.add('cbt');show('exam');go(cur);
 }
 function tx(h,e){return lang==='hi'?h:lang==='en'?e:h+(e&&e!==h?`<small>${e}</small>`:'')}
 function body(q,i,lg){
@@ -371,7 +382,7 @@ function body(q,i,lg){
  lang=keep;return h;
 }
 function st(k){return ans[k]!==null?(mark[k]?'am':'an'):mark[k]?'mr':vis[k]?'na':'nv'}
-function go(k){cur=k;vis[k]=true;sel=ans[k];draw();$('e-body').scrollTop=0}
+function go(k){cur=k;vis[k]=true;sel=ans[k];persist();draw();$('e-body').scrollTop=0}
 function draw(){
  const q=QS[cur];$('e-qno').textContent=`Question No. ${cur+1}`;
  $('e-q').innerHTML=body(q,cur)+q.o.map((o,j)=>`<label class="op"><input type="radio" name="o" value="${j}" ${sel===j?'checked':''}><span class="k">${L(65+j)}</span><span>${tx(o[0],o[1])}</span></label>`).join('');
@@ -383,11 +394,11 @@ function draw(){
 }
 $('e-q').addEventListener('click',e=>{const i=e.target.closest('input[name=o]');if(!i)return;const v=+i.value;if(sel===v){i.checked=false;sel=null}else sel=v});
 $('e-pal').addEventListener('click',e=>{const b=e.target.closest('button');if(b){go(+b.dataset.k);if(innerWidth<=820)pal(false)}});
-const nxt=()=>{if(cur<QS.length-1)go(cur+1);else draw()};
+const nxt=()=>{persist();if(cur<QS.length-1)go(cur+1);else draw()};
 $('b-sn').onclick=()=>{ans[cur]=sel;nxt()};
 $('b-sm').onclick=()=>{ans[cur]=sel;mark[cur]=true;nxt()};
 $('b-mr').onclick=()=>{ans[cur]=sel;mark[cur]=true;nxt()};
-$('b-cl').onclick=()=>{sel=null;ans[cur]=null;draw()};
+$('b-cl').onclick=()=>{sel=null;ans[cur]=null;persist();draw()};
 $('e-prev').onclick=()=>{if(cur>0)go(cur-1)};
 $('e-next').onclick=()=>{if(cur<QS.length-1)go(cur+1)};
 $('e-up').onclick=()=>$('e-body').scrollTo({top:0,behavior:'smooth'});
@@ -405,30 +416,39 @@ function ask(){const c={nv:0,na:0,an:0,mr:0,am:0};QS.forEach((_,k)=>c[st(k)]++);
 $('mod-n').onclick=()=>$('mod').classList.remove('on');
 $('mod-y').onclick=()=>{$('mod').classList.remove('on');finish()};
 
+let fin=false;
 async function finish(){
- clearInterval(tick);document.body.classList.remove('cbt');const sec=Math.floor((Date.now()-t0)/1000),qs=QS;
+ if(fin)return;fin=true;clearInterval(tick);document.body.classList.remove('cbt');const sec=Math.min(dur(),Math.floor((Date.now()-t0)/1000)),qs=QS;
  const ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
- const pct=Math.max(0,Math.round(score/(total*T.marks)*100)),uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
+ const uid=Math.random().toString(36).slice(2)+Date.now().toString(36);
  const res={id:uid,test:T.id,name:me.name,mobile:me.mobile,score,total:total*T.marks,sec,at:Date.now()};
- if(mode==='ranked')store.set('sm-done-'+T.id,res);
+ store.set('sm-done-'+T.id,{id:uid,test:T.id,name:me.name,score,total:total*T.marks,sec,at:res.at,order:qs.map(q=>T.questions.indexOf(q)),ans});
+ try{localStorage.removeItem('sm-run-'+T.id)}catch(e){}
+ showRes(sec,'रैंक निकाली जा रही है…');
+ await board(res,true);
+}
+function viewDone(d){QS=d.order.map(i=>T.questions[i]);ans=d.ans;me={name:d.name};showRes(d.sec,'');board(d,false)}
+function showRes(sec,rk){
+ const qs=QS,ok=qs.filter((q,i)=>ans[i]===q.a).length,sk=ans.filter(a=>a===null).length,total=qs.length,wr=total-ok-sk,score=ok*T.marks-wr*T.neg;
+ const pct=Math.max(0,Math.round(score/(total*T.marks)*100));
  $('r-top').innerHTML=`<div class="ring" style="--p:${pct}"><div><span><b>${score}</b>/ ${total*T.marks}</span></div></div><div><h2>${pct>=80?'शानदार! Excellent':pct>=50?'अच्छा प्रयास! Good effort':'और अभ्यास करें · Keep practising'}, ${esc(me.name)}</h2>
  <div class="rs"><span>सही ${ok} (+${ok*T.marks})</span><span>गलत ${wr} (−${wr*T.neg})</span><span>छोड़े ${sk}</span><span>समय ${mmss(sec)}</span><span>${pct}%</span></div>
- <div class="rank" id="r-rank">${mode==='ranked'?'रैंक निकाली जा रही है…':'This is a practice attempt and is not added to the leaderboard.'}</div></div>`;
+ <div class="rank" id="r-rank">${rk}</div></div>`;
  rv('all');document.querySelectorAll('#r-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.f==='all'));
  show('res');history.replaceState(null,'','#'+T.id+'-result');
- await board(mode==='ranked'?res:null);
 }
-async function board(res){
+async function board(res,post){
  let rows=[],rank=0,tot=0,shared=!!LB_URL;
  if(shared){try{
-   if(res){const r=await fetch(LB_URL,{method:'POST',body:JSON.stringify(res)});const d=await r.json();rows=d.top;rank=d.rank;tot=d.total}
+   if(res&&post){const r=await fetch(LB_URL,{method:'POST',body:JSON.stringify(res)});const d=await r.json();rows=d.top;rank=d.rank;tot=d.total;if(d.dup){$('r-rank').innerHTML='इस मोबाइल नंबर से यह टेस्ट पहले दिया जा चुका था, इसलिए यह प्रयास लीडरबोर्ड में नहीं जोड़ा गया। · Already taken with this mobile number; not added to the leaderboard.';res=null}}
+   else if(res){const r=await fetch(LB_URL+'?test='+encodeURIComponent(T.id));const d=await r.json();rows=d.top;tot=d.total;rank=rows.findIndex(x=>x.id===res.id)+1}
    else{const r=await fetch(LB_URL+'?test='+encodeURIComponent(T.id));const d=await r.json();rows=d.top;tot=d.total}
  }catch(e){shared=false}}
  if(!shared){
-  const k='sm-lb-'+T.id;let l=store.get(k,[]);if(res){l.push(res);store.set(k,l)}
+  const k='sm-lb-'+T.id;let l=store.get(k,[]);if(res&&post){l.push(res);store.set(k,l)}
   l.sort((a,b)=>b.score-a.score||a.sec-b.sec);rows=l.slice(0,100);tot=l.length;if(res)rank=l.findIndex(x=>x.id===res.id)+1;
  }
- if(res)$('r-rank').innerHTML=`आपकी रैंक · Your rank: <b>${rank}</b> / ${tot}`;
+ if(res&&rank)$('r-rank').innerHTML=`आपकी रैंक · Your rank: <b>${rank}</b> / ${tot}`;
  $('r-lbn').textContent=shared?`${tot} students attempted · showing top ${Math.min(rows.length,50)}`:'Live leaderboard is not available right now; showing attempts from this device only.';
  const md=['#d4a017','#9aa3ad','#b4693a'];
  $('r-lb').innerHTML='<tr><th>#</th><th>नाम · Name</th><th>अंक</th><th>समय</th></tr>'+rows.slice(0,50).map((r,i)=>`<tr class="${res&&r.id===res.id?'me':''}"><td>${i<3?`<span class="med" style="background:${md[i]}">${i+1}</span>`:i+1}</td><td>${esc(r.name)}</td><td>${esc(r.score)}/${esc(r.total)}</td><td>${mmss(+r.sec||0)}</td></tr>`).join('');
@@ -441,13 +461,14 @@ function rv(f){
   <div class="ex"><span class="lb2">व्याख्या (हिंदी)</span><p>${q.xh}</p><span class="lb2">Explanation (English)</span><p>${q.xe}</p><span class="ref">संदर्भ · Reference: ${q.r}</span></div></div>`}).join('')||'<p class="note">इस श्रेणी में कोई प्रश्न नहीं।</p>';
 }
 $('r-tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#r-tabs button').forEach(x=>x.classList.toggle('on',x===b));rv(b.dataset.f)});
-$('r-again').onclick=()=>{location.hash=T.id;start(T.id)};
+
 
 function route(){
  const h=location.hash.slice(1);
  if($('v-exam').classList.contains('on')&&T&&h===T.id)return;
  if(/^[a-z]+-\d+$/.test(h)){clearInterval(tick);start(h)}
  else if(/-result$/.test(h)&&T&&$('v-res').classList.contains('on'))return;
+ else if(/^[a-z]+-\d+-result$/.test(h)){clearInterval(tick);start(h.replace(/-result$/,''))}
  else{clearInterval(tick);show('home');const m=h.match(/^d-(\w+)$/);if(m&&$(h)){$(h).open=true;$(h).scrollIntoView()}}
 }
 addEventListener('hashchange',route);
