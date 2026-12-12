@@ -1,0 +1,1654 @@
+{
+"id": "sharira-3",
+"sthana": "शारीर स्थान",
+"en": "Sharira Sthana",
+"test": 3,
+"chapters": [
+7,
+10
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मूल सिराएँ कितनी हैं?",
+"e": "How many root (mula) siras are there per Sushruta?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"700",
+"700"
+],
+[
+"24",
+"24"
+],
+[
+"40",
+"40"
+]
+],
+"a": 3,
+"xh": "वात, पित्त, कफ और रक्त वाहिनी 10-10 = 40 मूल सिराएँ।",
+"xe": "10 each for vata, pitta, kapha and rakta = 40.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "सब सिराएँ किससे बँधी हैं?",
+"e": "All siras are bound to which structure?",
+"o": [
+[
+"नाभि",
+"Navel"
+],
+[
+"शिर",
+"Head"
+],
+[
+"यकृत्",
+"Liver"
+],
+[
+"हृदय",
+"Heart"
+]
+],
+"a": 0,
+"xh": "सब सिराएँ नाभि से बँधी हैं, जैसे अरों से चक्र की नाभि।",
+"xe": "All siras are tied to the navel, like spokes to a hub.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "वातस्थान में वातवाहिनी सिराएँ कितनी हैं?",
+"e": "How many vata-carrying siras are in the seat of vata?",
+"o": [
+[
+"175",
+"175"
+],
+[
+"40",
+"40"
+],
+[
+"100",
+"100"
+],
+[
+"136",
+"136"
+]
+],
+"a": 0,
+"xh": "वातस्थान में वातवाहिनी 175; इसी प्रकार अन्य भी 175-175।",
+"xe": "175 vata-carrying siras in the vata seat; likewise 175 for each.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "अवेध्य सिराएँ कुल कितनी हैं?",
+"e": "How many siras must not be punctured in total?",
+"o": [
+[
+"98",
+"98"
+],
+[
+"50",
+"50"
+],
+[
+"32",
+"32"
+],
+[
+"107",
+"107"
+]
+],
+"a": 0,
+"xh": "शाखाओं में 16, कोष्ठ में 32 और जत्रु से ऊपर 50: कुल 98 अवेध्य।",
+"xe": "16 in limbs, 32 in trunk, 50 above clavicle: 98.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "जत्रु से ऊपर (मूर्धा में) कितनी सिराएँ हैं?",
+"e": "How many siras are above the clavicle?",
+"o": [
+[
+"400",
+"400"
+],
+[
+"136",
+"136"
+],
+[
+"164",
+"164"
+],
+[
+"100",
+"100"
+]
+],
+"a": 2,
+"xh": "शाखाओं में 400, कोष्ठ में 136 और मूर्धा में 164 सिराएँ।",
+"xe": "400 in limbs, 136 in trunk, 164 above the clavicle.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "अपनी सिराओं में संचरित कफ क्या करता है?",
+"e": "What does kapha do while moving in its own siras?",
+"o": [
+[
+"अङ्गों में स्नेह, सन्धि स्थिरता",
+"Unctuousness and joint stability"
+],
+[
+"भ्राजिष्णुता, अग्नि दीप्ति",
+"Lustre and digestion"
+],
+[
+"क्रियाओं का अप्रतिघात",
+"Unhindered movement"
+],
+[
+"धातु पूरण, स्पर्शज्ञान",
+"Nourishment and touch"
+]
+],
+"a": 0,
+"xh": "कफ अङ्गों में स्नेह, सन्धि स्थिरता, बल और उत्साह देता है।",
+"xe": "Kapha gives unctuousness, joint stability, strength and vigour.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "सिराओं को 'सर्ववह' क्यों कहा गया है?",
+"e": "Why are siras called 'sarvavaha'?",
+"o": [
+[
+"सब 700 हैं",
+"There are 700"
+],
+[
+"सब नाभि से बँधी हैं",
+"All are tied to the navel"
+],
+[
+"कोई सिरा केवल एक दोष नहीं ढोती",
+"No sira carries only one dosha"
+],
+[
+"सब हृदय से निकलती हैं",
+"All arise from the heart"
+]
+],
+"a": 2,
+"xh": "कोई सिरा केवल वात, पित्त या कफ नहीं ढोती, इसलिए सर्ववह।",
+"xe": "No sira carries only one dosha, hence sarvavaha.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "one",
+"q": "शल्यतन्त्र में सिरावेध को क्या कहा गया है?",
+"e": "What is siravedha called in shalya tantra?",
+"o": [
+[
+"पूर्ण चिकित्सा",
+"Complete treatment"
+],
+[
+"अर्ध चिकित्सा",
+"Half of all treatment"
+],
+[
+"अन्तिम चिकित्सा",
+"Last resort"
+],
+[
+"उपक्रम",
+"An adjunct"
+]
+],
+"a": 1,
+"xh": "शल्यतन्त्र में सिरावेध अर्ध चिकित्सा है, जैसे कायचिकित्सा में बस्ति।",
+"xe": "Siravedha is half of treatment in surgery, like basti in medicine.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "हेमन्त में सिरावेध किस समय करना चाहिए?",
+"e": "At what time should siravedha be done in hemanta?",
+"o": [
+[
+"सायं",
+"Evening"
+],
+[
+"रात्रि",
+"Night"
+],
+[
+"प्रातः",
+"Early morning"
+],
+[
+"मध्याह्न",
+"Midday"
+]
+],
+"a": 3,
+"xh": "वर्षा में बादल रहित दिन, ग्रीष्म में शीतल समय और हेमन्त में मध्याह्न।",
+"xe": "Cloudless day in rains, cool time in summer, midday in winter.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "मांसल स्थानों में सिरावेध हेतु शस्त्र कितना गहरा गड़ाया जाए?",
+"e": "How deep should the instrument go in fleshy areas?",
+"o": [
+[
+"आधा यव",
+"Half yava"
+],
+[
+"दो यव",
+"Two yava"
+],
+[
+"एक अङ्गुल",
+"One finger"
+],
+[
+"एक यव",
+"One yava"
+]
+],
+"a": 3,
+"xh": "मांसल स्थानों में यव भर, अन्यत्र आधा यव या व्रीहि भर।",
+"xe": "One yava in fleshy areas; half yava or a grain elsewhere.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "अस्थियों के ऊपर सिरावेध के लिए कौन-सा शस्त्र प्रयोग होता है?",
+"e": "Which instrument is used for venesection over bones?",
+"o": [
+[
+"वृद्धिपत्र",
+"Vriddhipatra"
+],
+[
+"मण्डलाग्र",
+"Mandalagra"
+],
+[
+"व्रीहिमुख",
+"Vrihimukha"
+],
+[
+"कुठारिका",
+"Kutharika"
+]
+],
+"a": 3,
+"xh": "अस्थियों के ऊपर कुठारिका से आधा यव गहरा वेध।",
+"xe": "Kutharika is used over bones, half a yava deep.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "सिरावेध के दुष्ट व्यध कितने बताए गए हैं?",
+"e": "How many faulty venepunctures are described?",
+"o": [
+[
+"20",
+"20"
+],
+[
+"8",
+"8"
+],
+[
+"12",
+"12"
+],
+[
+"10",
+"10"
+]
+],
+"a": 0,
+"xh": "दुर्विद्धा, अतिविद्धा, कुञ्चिता आदि 20 दुष्ट व्यध हैं।",
+"xe": "Durviddha, atividdha, kunchita etc.: 20 faults.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "दुष्ट रक्त निकालने के उपायों में सबसे गहराई से रक्त कौन निकालता है?",
+"e": "Which bloodletting method draws blood from the deepest level?",
+"o": [
+[
+"तुम्बी",
+"Gourd"
+],
+[
+"सिरा",
+"Sira (venesection)"
+],
+[
+"जलौका",
+"Leech"
+],
+[
+"प्रच्छान",
+"Scarification"
+]
+],
+"a": 1,
+"xh": "सिरा, शृङ्ग, तुम्बी, जलौका, पद: यथापूर्व गहराई से रक्त निकालते हैं।",
+"xe": "Sira, horn, gourd, leech, scarification draw from deep to shallow.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "सिराएँ स्वभाव से कैसी कही गई हैं, जिससे वेध कठिन होता है?",
+"e": "Siras are by nature like what, making puncture difficult?",
+"o": [
+[
+"रस्सी जैसी",
+"Like ropes"
+],
+[
+"पत्थर जैसी कठोर",
+"Hard like stone"
+],
+[
+"मछली जैसी चल",
+"Slippery like fish"
+],
+[
+"कमल नाल जैसी",
+"Like lotus stalks"
+]
+],
+"a": 2,
+"xh": "सिराएँ स्वभाव से चल हैं, मछली की तरह फिसलती हैं।",
+"xe": "Siras are mobile and slip like fish.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "one",
+"q": "नाभि से उत्पन्न धमनियाँ कितनी हैं?",
+"e": "How many dhamanis arise from the navel?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"22",
+"22"
+],
+[
+"40",
+"40"
+],
+[
+"24",
+"24"
+]
+],
+"a": 3,
+"xh": "नाभि से 24 धमनियाँ: 10 ऊर्ध्वगा, 10 अधोगा, 4 तिर्यग्गा।",
+"xe": "24 dhamanis: 10 upward, 10 downward, 4 transverse.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "तिर्यग्गा धमनियाँ कितनी हैं?",
+"e": "How many transverse (tiryak) dhamanis are there?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"4",
+"4"
+],
+[
+"24",
+"24"
+],
+[
+"2",
+"2"
+]
+],
+"a": 1,
+"xh": "4 तिर्यग्गा धमनियाँ असंख्य शाखाओं में बँटकर रोमकूपों से जुड़ती हैं।",
+"xe": "4 transverse ones branch endlessly and open at hair pores.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कितने युग्म स्रोतस बताए गए हैं?",
+"e": "How many pairs of srotas does Sushruta describe?",
+"o": [
+[
+"11",
+"11"
+],
+[
+"9",
+"9"
+],
+[
+"12",
+"12"
+],
+[
+"13",
+"13"
+]
+],
+"a": 0,
+"xh": "प्राण से आर्तव तक 11 युग्म (22) स्रोतस।",
+"xe": "11 pairs (22) of srotas from pranavaha to artavavaha.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "उदकवह स्रोतस का मूल क्या है?",
+"e": "What is the root of udakavaha srotas?",
+"o": [
+[
+"हृदय और रसवाही धमनी",
+"Heart and rasa dhamanis"
+],
+[
+"तालु और क्लोम",
+"Palate and kloma"
+],
+[
+"बस्ति और मेढ्र",
+"Bladder and penis"
+],
+[
+"कटि और वृक्क",
+"Waist and kidneys"
+]
+],
+"a": 1,
+"xh": "उदकवह स्रोतस का मूल तालु और क्लोम है।",
+"xe": "The root of udakavaha is the palate and kloma.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "मेदोवह स्रोतस का मूल क्या है?",
+"e": "What is the root of medovaha srotas?",
+"o": [
+[
+"स्तन और वृषण",
+"Breasts and testes"
+],
+[
+"स्नायु और त्वक्",
+"Sinew and skin"
+],
+[
+"कटि और वृक्क",
+"Waist and kidneys"
+],
+[
+"यकृत् और प्लीहा",
+"Liver and spleen"
+]
+],
+"a": 2,
+"xh": "मेदोवह का मूल कटि और वृक्क है।",
+"xe": "Medovaha is rooted in the waist and kidneys.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शुक्रवह स्रोतस का मूल क्या है?",
+"e": "Per Sushruta, the root of shukravaha srotas is?",
+"o": [
+[
+"स्तन और वृषण",
+"Breasts and testes"
+],
+[
+"गर्भाशय",
+"Uterus"
+],
+[
+"बस्ति और मेढ्र",
+"Bladder and penis"
+],
+[
+"मज्जा",
+"Marrow"
+]
+],
+"a": 0,
+"xh": "सुश्रुत ने शुक्रवह का मूल स्तन और वृषण कहा है।",
+"xe": "Sushruta names breasts and testes as roots of shukravaha.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "जन्म के बाद नाभिनाडी कितने अङ्गुल पर बाँधी जाती है?",
+"e": "At how many fingers' distance is the umbilical cord tied after birth?",
+"o": [
+[
+"12 अङ्गुल",
+"12 fingers"
+],
+[
+"2 अङ्गुल",
+"2 fingers"
+],
+[
+"8 अङ्गुल",
+"8 fingers"
+],
+[
+"4 अङ्गुल",
+"4 fingers"
+]
+],
+"a": 2,
+"xh": "नाभिनाडी 8 अङ्गुल पर सूत्र से बाँधकर काटी जाती है।",
+"xe": "The cord is tied with thread at 8 fingers and cut.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार स्तन्य कितने दिन बाद प्रवृत्त होता है?",
+"e": "Per Sushruta, after how many days does breast milk start?",
+"o": [
+[
+"1 दिन",
+"1 day"
+],
+[
+"10 दिन",
+"10 days"
+],
+[
+"7 दिन",
+"7 days"
+],
+[
+"3 या 4 रात्रि",
+"3 or 4 nights"
+]
+],
+"a": 3,
+"xh": "हृदयस्थ धमनियाँ खुलने से स्तन्य 3 या 4 रात्रि बाद आता है।",
+"xe": "Milk starts after 3 or 4 nights as the heart's channels open.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "नामकरण संस्कार किस दिन किया जाता है?",
+"e": "On which day is the naming ceremony done?",
+"o": [
+[
+"बारहवें दिन",
+"12th day"
+],
+[
+"दसवें दिन",
+"10th day"
+],
+[
+"पहले मास",
+"First month"
+],
+[
+"छठे दिन",
+"6th day"
+]
+],
+"a": 1,
+"xh": "दसवें दिन मङ्गल-स्वस्तिवाचन कर नामकरण।",
+"xe": "Naming is done on the 10th day.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "बालक को अन्नप्राशन किस मास में कराना चाहिए?",
+"e": "In which month should a child be given first solid food?",
+"o": [
+[
+"बारहवें",
+"Twelfth"
+],
+[
+"आठवें",
+"Eighth"
+],
+[
+"छठे",
+"Sixth"
+],
+[
+"चौथे",
+"Fourth"
+]
+],
+"a": 2,
+"xh": "छठे मास में लघु, हितकर अन्नप्राशन।",
+"xe": "Light wholesome food is started in the 6th month.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "वायु से फूली, पीड़ायुक्त नाभि को क्या कहते हैं?",
+"e": "A swollen, painful navel due to vayu is called?",
+"o": [
+[
+"अहिपूतन",
+"Ahiputana"
+],
+[
+"तुण्डि",
+"Tundi"
+],
+[
+"गुदपाक",
+"Gudapaka"
+],
+[
+"नाभिपाक",
+"Nabhipaka"
+]
+],
+"a": 1,
+"xh": "वायु से फूली, पीड़ायुक्त नाभि तुण्डि है; वातघ्न स्नेह-स्वेद-उपनाह से शान्त होती है।",
+"xe": "Tundi is a vayu-swollen painful navel, treated with oil, heat and poultice.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "सिराओं के वर्ण पर कौन-से कथन सही हैं?",
+"e": "Which statements about colours of siras are correct?",
+"s": [
+"वातवह सिराएँ अरुण",
+"पित्तवह सिराएँ नील",
+"कफवह सिराएँ रोहिणी"
+],
+"se": [
+"Vata-carrying are reddish (aruna)",
+"Pitta-carrying are blue",
+"Kapha-carrying are rohini"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। कफवह गौर (श्वेत) होती हैं; रक्तवह रोहिणी।",
+"xe": "Statements 1 and 2 are correct. Kapha-carrying are white (gauri); rakta-carrying are rohini.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "अपनी सिराओं में संचरित दोषों के कार्य पर कौन-से कथन सही हैं?",
+"e": "Which statements about normal functions in siras are correct?",
+"s": [
+"वायु बुद्धि कर्मों का अमोह करता है",
+"पित्त अन्नरुचि और अग्नि दीप्ति करता है",
+"रक्त सन्धि स्थिरता करता है"
+],
+"se": [
+"Vayu keeps mental functions clear",
+"Pitta gives appetite and digestion",
+"Rakta gives joint stability"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। रक्त धातु पूरण और स्पर्शज्ञान करता है; सन्धि स्थिरता कफ का कार्य है।",
+"xe": "Statements 1 and 2 are correct. Rakta nourishes and gives touch; joint stability is kapha's role.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "एक सक्थि की अवेध्य सिराओं पर कौन-से कथन सही हैं?",
+"e": "Which statements about non-punctured siras of one leg are correct?",
+"s": [
+"एक सक्थि में 100 सिराएँ हैं",
+"जालधरा 1 अवेध्य है",
+"ऊर्वी 4 अवेध्य हैं"
+],
+"se": [
+"One leg has 100 siras",
+"One jaladhara is not to be cut",
+"Four urvi are not to be cut"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। ऊर्वी 2 और लोहिताक्ष 1 अवेध्य हैं।",
+"xe": "Statements 1 and 2 are correct. Urvi 2 and lohitaksha 1 are avedhya.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "सिरावेध के निषेध पर कौन-से कथन सही हैं?",
+"e": "Which statements about contraindications of siravedha are correct?",
+"s": [
+"बाल और वृद्ध में निषिद्ध",
+"विष और आपात स्थिति में निषेध लागू नहीं",
+"निरोग व्यक्ति में भी करना चाहिए"
+],
+"se": [
+"Prohibited in children and elderly",
+"Not prohibited in poisoning and emergencies",
+"Should be done in healthy persons too"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। निरोग में कभी सिरावेध नहीं करना चाहिए।",
+"xe": "Statements 1 and 2 are correct. Venesection is never done in a healthy person.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "stmt",
+"q": "सम्यक् सिरावेध पर कौन-से कथन सही हैं?",
+"e": "Which statements about proper venesection are correct?",
+"s": [
+"रक्त धारा से बहकर मुहूर्त भर में रुक जाए",
+"पहले दुष्ट रक्त निकलता है, जैसे कुसुम्भ से पीला रस",
+"सारा दुष्ट रक्त एक बार में निकाल देना चाहिए"
+],
+"se": [
+"Blood flows in a stream and stops within a muhurta",
+"Bad blood comes first, like yellow juice from kusumbha",
+"All bad blood should be removed at once"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। शेष दोष सहित रक्त छोड़ दें; अति प्रवृत्ति न करें, शेष को संशमन से जीतें।",
+"xe": "Statements 1 and 2 are correct. Leave some; do not overdo; treat the rest with pacifying therapy.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "stmt",
+"q": "सिरावेध के बाद किन बातों से बचना चाहिए?",
+"e": "What should be avoided after siravedha?",
+"s": [
+"क्रोध और आयास",
+"मैथुन और दिवास्वप्न",
+"हल्का भोजन"
+],
+"se": [
+"Anger and exertion",
+"Sex and day sleep",
+"Light food"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। क्रोध, आयास, मैथुन, दिवास्वप्न, अधिक बोलना आदि वर्जित; हल्का भोजन हितकर है।",
+"xe": "Statements 1 and 2 are correct. Anger, exertion, sex, day sleep are avoided; light food is fine.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "stmt",
+"q": "सिरावेध न बहने के कारणों पर कौन-से कथन सही हैं?",
+"e": "Why might punctured siras not bleed?",
+"s": [
+"रोगी मूर्च्छित या अति भयभीत हो",
+"रोगी थका या प्यासा हो",
+"सिरा यन्त्रित (बँधी) हो"
+],
+"se": [
+"Patient is fainting or very afraid",
+"Patient is tired or thirsty",
+"The sira is tied with a tourniquet"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। यन्त्रित न की गई सिरा नहीं बहती; यन्त्रण तो बहाने के लिए किया जाता है।",
+"xe": "Statements 1 and 2 are correct. Siras not tied up fail to bleed; tying helps bleeding.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "stmt",
+"q": "धमनियों पर कौन-से कथन सही हैं?",
+"e": "Which statements about dhamanis are correct?",
+"s": [
+"ऊर्ध्वगा शब्द, स्पर्श, रूप आदि वहन करती हैं",
+"अधोगा वात, मूत्र, पुरीष, शुक्र, आर्तव नीचे ले जाती हैं",
+"धमनियाँ सिराओं से भिन्न नहीं हैं"
+],
+"se": [
+"Upward ones carry sound, touch, sight etc.",
+"Downward ones carry flatus, urine, stool, semen, menses",
+"Dhamanis are not different from siras"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। सुश्रुत धमनियों को सिराओं से भिन्न मानते हैं, क्योंकि लक्षण भिन्न हैं।",
+"xe": "Statements 1 and 2 are correct. Sushruta holds dhamanis distinct from siras.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "स्रोतों के मूल पर कौन-से कथन सही हैं?",
+"e": "Which statements about roots of srotas are correct?",
+"s": [
+"अन्नवह: आमाशय और अन्नवाही धमनी",
+"रक्तवह: यकृत्, प्लीहा और रक्तवाही धमनी",
+"मूत्रवह: पक्वाशय और गुद"
+],
+"se": [
+"Annavaha: stomach and food dhamanis",
+"Raktavaha: liver, spleen and blood dhamanis",
+"Mutravaha: colon and anus"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। मूत्रवह का मूल बस्ति और मेढ्र है; पक्वाशय-गुद पुरीषवह का।",
+"xe": "Statements 1 and 2 are correct. Mutravaha is rooted in bladder and penis; colon-anus is purishavaha.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "स्रोतों के मूल पर और कौन-से कथन सही हैं?",
+"e": "Which more statements about roots of srotas are correct?",
+"s": [
+"प्राणवह: हृदय और रसवाही धमनी",
+"मांसवह: स्नायु, त्वक् और रक्तवाही धमनी",
+"आर्तववह: गर्भाशय और आर्तववाही धमनी"
+],
+"se": [
+"Pranavaha: heart and rasa dhamanis",
+"Mamsavaha: sinew, skin and blood dhamanis",
+"Artavavaha: uterus and artava dhamanis"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 0,
+"xh": "तीनों कथन सही हैं। तीनों कथन सुश्रुत शारीर 9 के अनुसार सही हैं।",
+"xe": "All three statements are correct. All three are correct per Sharira 9.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "उपस्थित प्रसव के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of imminent labour?",
+"s": [
+"कटि-पृष्ठ के चारों ओर वेदना",
+"बार-बार मल प्रवृत्ति, मूत्र बहना",
+"योनिमुख से श्लेष्मा"
+],
+"se": [
+"Pain around waist and back",
+"Frequent stools, passing urine",
+"Mucus from the vaginal opening"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। तीनों उपस्थित प्रसव के लक्षण हैं।",
+"xe": "All three statements are correct. All three are signs of labour.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "जातकर्म पर कौन-से कथन सही हैं?",
+"e": "Which statements about jatakarma are correct?",
+"s": [
+"मधु, सर्पि, अनन्ता चूर्ण चटाया जाता है",
+"अनामिका अङ्गुली से चटाया जाता है",
+"पहले दिन से ही धात्री का स्तन्य दिया जाता है"
+],
+"se": [
+"Honey, ghee and ananta powder are licked",
+"Given with the ring finger",
+"Wet-nurse milk is given from day one"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। पहले दिन मधु-सर्पि-अनन्ता, दूसरे-तीसरे दिन लक्ष्मणा सिद्ध घृत, फिर स्तन्य।",
+"xe": "Statements 1 and 2 are correct. Day 1 honey-ghee-ananta, days 2–3 lakshmana ghee, then milk.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "शुद्ध स्तन्य की परीक्षा पर कौन-से कथन सही हैं?",
+"e": "Which statements about the test of pure milk are correct?",
+"s": [
+"जल में डालने पर एक हो जाता है",
+"शङ्ख जैसा और पतला",
+"जल में डूब जाता है"
+],
+"se": [
+"It mixes evenly in water",
+"Conch-white and thin",
+"It sinks in water"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। शुद्ध स्तन्य न तैरता है न डूबता है।",
+"xe": "Statements 1 and 2 are correct. Pure milk neither floats nor sinks.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "बालक की औषध मात्रा पर कौन-से कथन सही हैं?",
+"e": "Which statements about drug dose for children are correct?",
+"s": [
+"क्षीरप: अङ्गुली के दो पर्व से पकड़ी जितनी",
+"क्षीरान्नाद: कोलास्थि जितना कल्क",
+"अन्नाद: एक कर्ष"
+],
+"se": [
+"Milk-fed: what two finger joints hold",
+"Milk-and-food fed: a jujube seed of paste",
+"Food-fed: one karsha"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। अन्नाद को कोल (बेर) जितनी मात्रा दी जाती है।",
+"xe": "Statements 1 and 2 are correct. Food-fed children get a jujube-sized dose.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "बालक की देखभाल पर कौन-से कथन सही हैं?",
+"e": "Which statements about child care are correct?",
+"s": [
+"सहसा न जगाएँ, त्रास भय से",
+"सहसा न उछालें, वात व्याधि भय से",
+"स्तन्य कम हो तो कुछ न दें"
+],
+"se": [
+"Do not wake suddenly, for fear of fright",
+"Do not toss suddenly, for fear of vata disease",
+"If milk is short, give nothing"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। स्तन्य कम हो तो बकरी या गाय का दूध मात्रा देखकर दें।",
+"xe": "Statements 1 and 2 are correct. If milk is short, give goat or cow milk in measure.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "match",
+"q": "सिरावेध के लिए ऋतु और समय का मिलान करें:",
+"e": "Match the season with the time for venesection:",
+"A": [
+"वर्षा",
+"ग्रीष्म",
+"हेमन्त",
+"निरोग"
+],
+"Ae": [
+"Varsha",
+"Grishma",
+"Hemanta",
+"Healthy person"
+],
+"B": [
+"कभी नहीं",
+"बादल रहित दिन",
+"शीतल समय",
+"मध्याह्न"
+],
+"Be": [
+"Never",
+"Cloudless day",
+"Cool hours",
+"Midday"
+],
+"o": [
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+]
+],
+"a": 3,
+"xh": "वर्षा में बादल रहित दिन, ग्रीष्म में शीतल समय, हेमन्त में मध्याह्न; निरोग में कभी नहीं।",
+"xe": "Cloudless day, cool hours, midday; never in a healthy person.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "match",
+"q": "स्रोतस और उसके मूल का मिलान करें:",
+"e": "Match the srotas with its root:",
+"A": [
+"पुरीषवह",
+"मूत्रवह",
+"उदकवह",
+"शुक्रवह"
+],
+"Ae": [
+"Purishavaha",
+"Mutravaha",
+"Udakavaha",
+"Shukravaha"
+],
+"B": [
+"तालु, क्लोम",
+"बस्ति, मेढ्र",
+"पक्वाशय, गुद",
+"स्तन, वृषण"
+],
+"Be": [
+"Palate, kloma",
+"Bladder, penis",
+"Colon, anus",
+"Breasts, testes"
+],
+"o": [
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-2, b-3, c-4, d-1",
+"a-2, b-3, c-4, d-1"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+]
+],
+"a": 1,
+"xh": "पुरीषवह पक्वाशय-गुद, मूत्रवह बस्ति-मेढ्र, उदकवह तालु-क्लोम, शुक्रवह स्तन-वृषण।",
+"xe": "Colon-anus, bladder-penis, palate-kloma, breasts-testes.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "match",
+"q": "सिरा के प्रकार और वर्ण का मिलान करें:",
+"e": "Match the type of sira with its colour:",
+"A": [
+"वातवह",
+"पित्तवह",
+"कफवह",
+"रक्तवह"
+],
+"Ae": [
+"Vata-carrying",
+"Pitta-carrying",
+"Kapha-carrying",
+"Rakta-carrying"
+],
+"B": [
+"अरुण",
+"गौर",
+"नील",
+"रोहिणी"
+],
+"Be": [
+"Reddish",
+"White",
+"Blue",
+"Red (rohini)"
+],
+"o": [
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+]
+],
+"a": 1,
+"xh": "वातवह अरुण, पित्तवह नील, कफवह गौर और रक्तवह रोहिणी।",
+"xe": "Aruna, nila, gauri and rohini respectively.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "match",
+"q": "गर्भस्राव में मास और औषध योग का मिलान करें:",
+"e": "Match the month with the herbal formula for threatened abortion:",
+"A": [
+"पहला मास",
+"दूसरा मास",
+"आठवाँ मास",
+"दसवाँ मास"
+],
+"Ae": [
+"1st month",
+"2nd month",
+"8th month",
+"10th month"
+],
+"B": [
+"अश्मन्तक, कृष्ण तिल, ताम्रवल्ली, शतावरी",
+"मधुक, शाकबीज, पयस्या, सुरदारु",
+"कपित्थ, बृहती, बिल्व, पटोल",
+"शुण्ठी-पयस्या सिद्ध दूध"
+],
+"Be": [
+"Ashmantaka, black sesame, tamravalli, shatavari",
+"Madhuka, shakabija, payasya, suradaru",
+"Kapittha, brihati, bilva, patola",
+"Milk with shunthi and payasya"
+],
+"o": [
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+],
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+]
+],
+"a": 3,
+"xh": "मासानुसार योग सुश्रुत शारीर 10 में बताए गए हैं।",
+"xe": "Month-wise formulas are given in Sharira 10.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "match",
+"q": "धमनी वर्ग और संख्या का मिलान करें:",
+"e": "Match the dhamani group with its number:",
+"A": [
+"ऊर्ध्वगा",
+"तिर्यग्गा",
+"कुल धमनियाँ",
+"स्रोतस युग्म"
+],
+"Ae": [
+"Upward",
+"Transverse",
+"All dhamanis",
+"Pairs of srotas"
+],
+"B": [
+"10",
+"4",
+"11",
+"24"
+],
+"Be": [
+"10",
+"4",
+"11",
+"24"
+],
+"o": [
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+]
+],
+"a": 0,
+"xh": "ऊर्ध्वगा 10, तिर्यग्गा 4, कुल धमनी 24 और स्रोतस युग्म 11।",
+"xe": "10 upward, 4 transverse, 24 total, 11 srotas pairs.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अवेध्य सिराओं का वेध नहीं करना चाहिए।",
+"Ae": "Avedhya siras should not be punctured.",
+"R": "इनके वेध से निश्चित वैकल्य या मरण होता है।",
+"Re": "Puncturing them surely causes deformity or death.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 7 (सिरावर्णविभक्तिशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "स्नेहादि क्रियाओं से रोग उतने शीघ्र शान्त नहीं होते जितने सम्यक् सिरावेध से।",
+"Ae": "Diseases do not subside as fast with oleation etc. as with proper venesection.",
+"R": "शल्यतन्त्र में सिरावेध को अर्ध चिकित्सा कहा गया है।",
+"Re": "Venesection is called half of treatment in surgery.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं, पर R एक उपाधि है, A का कारण नहीं बताता।",
+"xe": "Both true, but R is a description, not the reason for A.",
+"r": "सु.शा. 8 (सिराव्यधविधिशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अभ्यङ्ग और परिषेक के द्रव्य शरीर में प्रवेश करते हैं।",
+"Ae": "Substances of massage and affusion enter the body.",
+"R": "तिर्यग्गा धमनियों के मुख रोमकूपों से जुड़े होते हैं।",
+"Re": "Openings of transverse dhamanis are joined to hair pores.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 9 (धमनीव्याकरणशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अति बाला (16 वर्ष से कम) में गर्भाधान नहीं करना चाहिए।",
+"Ae": "Conception should not be done in a girl below 16.",
+"R": "ऐसा गर्भ कुक्षि में नष्ट हो सकता है या दुर्बल इन्द्रिय वाला होता है।",
+"Re": "Such a fetus may die in the womb or be born with weak senses.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "अपरा न गिरे तो कोई हानि नहीं होती।",
+"Ae": "Retained placenta causes no harm.",
+"R": "अपरा रुकने पर आनाह और आध्मान होता है।",
+"Re": "Retained placenta causes distension and bloating.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है, इसलिए अपरा निकालने के उपाय किए जाते हैं।",
+"xe": "A is false; R is true.",
+"r": "सु.शा. 10 (गर्भिणीव्याकरणशारीर)"
+}
+]
+}

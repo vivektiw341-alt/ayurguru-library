@@ -1,0 +1,1654 @@
+{
+"id": "sharira-2",
+"sthana": "शारीर स्थान",
+"en": "Sharira Sthana",
+"test": 2,
+"chapters": [
+4,
+6
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार कलाएँ कितनी हैं?",
+"e": "How many kalas does Sushruta describe?",
+"o": [
+[
+"9",
+"9"
+],
+[
+"10",
+"10"
+],
+[
+"5",
+"5"
+],
+[
+"7",
+"7"
+]
+],
+"a": 3,
+"xh": "धातु और आशय के बीच की मर्यादा रूप 7 कलाएँ हैं।",
+"xe": "There are 7 kalas, the boundaries between dhatus and ashayas.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सब सन्धियों में स्थित कला कौन-सी है?",
+"e": "Which kala is located in all the joints?",
+"o": [
+[
+"श्लेष्मधरा",
+"Shleshmadhara"
+],
+[
+"मेदोधरा",
+"Medodhara"
+],
+[
+"पित्तधरा",
+"Pittadhara"
+],
+[
+"मांसधरा",
+"Mamsadhara"
+]
+],
+"a": 0,
+"xh": "चौथी श्लेष्मधरा कला सन्धियों में है; जैसे स्नेह लगी धुरी पर चक्र घूमता है।",
+"xe": "The 4th, shleshmadhara, lines the joints like grease on an axle.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "आमाशय और पक्वाशय के बीच चतुर्विध अन्न को धारण करने वाली कला कौन-सी है?",
+"e": "Which kala holds the four kinds of food between amashaya and pakvashaya?",
+"o": [
+[
+"पित्तधरा",
+"Pittadhara"
+],
+[
+"रक्तधरा",
+"Raktadhara"
+],
+[
+"पुरीषधरा",
+"Purishadhara"
+],
+[
+"शुक्रधरा",
+"Shukradhara"
+]
+],
+"a": 0,
+"xh": "छठी पित्तधरा कला ग्रहणी रूप में अन्नपान को धारण करती है।",
+"xe": "The 6th, pittadhara, holds food and drink (grahani).",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सम्पूर्ण शरीर में व्याप्त कला कौन-सी है?",
+"e": "Which kala pervades the whole body?",
+"o": [
+[
+"शुक्रधरा",
+"Shukradhara"
+],
+[
+"रक्तधरा",
+"Raktadhara"
+],
+[
+"श्लेष्मधरा",
+"Shleshmadhara"
+],
+[
+"मेदोधरा",
+"Medodhara"
+]
+],
+"a": 0,
+"xh": "सातवीं शुक्रधरा सम्पूर्ण शरीर में, जैसे दूध में घी और इक्षु में रस।",
+"xe": "The 7th, shukradhara, pervades the body like ghee in milk.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "गर्भ में फुफ्फुस किससे बनता है?",
+"e": "From what does the fetal lung form?",
+"o": [
+[
+"शोणित से",
+"Blood"
+],
+[
+"शोणित के किट्ट से",
+"Waste of blood"
+],
+[
+"शोणित के फेन से",
+"Froth of blood"
+],
+[
+"मेद के प्रसाद से",
+"Essence of fat"
+]
+],
+"a": 2,
+"xh": "यकृत्-प्लीहा शोणित से, फुफ्फुस शोणित फेन से और उण्डुक शोणित किट्ट से।",
+"xe": "Liver and spleen from blood, lungs from its froth, unduka from its waste.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "गर्भ में वृक्क किसके प्रसाद से बनते हैं?",
+"e": "Fetal kidneys form from the essence of what?",
+"o": [
+[
+"रक्त और मेद",
+"Rakta and meda"
+],
+[
+"शोणित और कफ",
+"Shonita and kapha"
+],
+[
+"कफ और मेद",
+"Kapha and meda"
+],
+[
+"मांस और कफ",
+"Mamsa and kapha"
+]
+],
+"a": 0,
+"xh": "रक्त-मेद प्रसाद से वृक्क; शोणित-कफ प्रसाद से हृदय।",
+"xe": "Kidneys from rakta-meda; heart from shonita-kapha.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार देहधारियों का चेतना स्थान क्या है?",
+"e": "Per Sushruta, the seat of consciousness in embodied beings is?",
+"o": [
+[
+"नाभि",
+"Navel"
+],
+[
+"शिर",
+"Head"
+],
+[
+"हृदय",
+"Heart"
+],
+[
+"मस्तुलुङ्ग",
+"Brain"
+]
+],
+"a": 2,
+"xh": "हृदय चेतना स्थान है; उसके तम से अभिभूत होने पर निद्रा आती है।",
+"xe": "The heart is the seat of consciousness; sleep comes when tamas covers it.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "किस ऋतु में दिवास्वाप निषिद्ध नहीं है?",
+"e": "In which season is day sleep not prohibited?",
+"o": [
+[
+"वर्षा",
+"Varsha"
+],
+[
+"ग्रीष्म",
+"Grishma"
+],
+[
+"हेमन्त",
+"Hemanta"
+],
+[
+"वसन्त",
+"Vasanta"
+]
+],
+"a": 1,
+"xh": "ग्रीष्म को छोड़ सब ऋतुओं में दिवास्वाप निषिद्ध है।",
+"xe": "Day sleep is prohibited in all seasons except summer.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "मुख खोलकर, शरीर ऐंठते हुए वायु लेकर छोड़ना क्या कहलाता है?",
+"e": "Taking in air with an open mouth and stretching, then releasing it, is called?",
+"o": [
+[
+"तन्द्रा",
+"Tandra"
+],
+[
+"उत्क्लेश",
+"Utklesha"
+],
+[
+"क्लम",
+"Klama"
+],
+[
+"जृम्भा",
+"Jrimbha"
+]
+],
+"a": 3,
+"xh": "एक वायु पीकर, मुख खोलकर, आँसू सहित छोड़ना जृम्भा है।",
+"xe": "Yawning with tears after drawing in air is jrimbha.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "बिना परिश्रम के देह में बढ़ा हुआ श्रम क्या कहलाता है?",
+"e": "Fatigue without exertion is called?",
+"o": [
+[
+"आलस्य",
+"Alasya"
+],
+[
+"गौरव",
+"Gaurava"
+],
+[
+"ग्लानि",
+"Glani"
+],
+[
+"क्लम",
+"Klama"
+]
+],
+"a": 3,
+"xh": "बिना परिश्रम श्रम, जो इन्द्रियार्थ में बाधक हो, क्लम है।",
+"xe": "Fatigue without exertion obstructing the senses is klama.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार देह प्रकृतियाँ कितनी हैं?",
+"e": "How many body constitutions (prakriti) does Sushruta describe?",
+"o": [
+[
+"16",
+"16"
+],
+[
+"5",
+"5"
+],
+[
+"3",
+"3"
+],
+[
+"7",
+"7"
+]
+],
+"a": 3,
+"xh": "एकदोषज 3, द्विदोषज 3 और सन्निपातज 1: कुल 7 प्रकृतियाँ।",
+"xe": "3 single, 3 dual and 1 combined: 7 prakritis.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सात्त्विक काय कितने बताए गए हैं?",
+"e": "How many sattvika kayas are described?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"16",
+"16"
+],
+[
+"3",
+"3"
+],
+[
+"6",
+"6"
+]
+],
+"a": 0,
+"xh": "सात्त्विक 7, राजस 6 और तामस 3 काय।",
+"xe": "7 sattvika, 6 rajasa and 3 tamasa kayas.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शरीर में अस्थियाँ कितनी हैं?",
+"e": "According to Sushruta, how many bones are in the body?",
+"o": [
+[
+"206",
+"206"
+],
+[
+"300",
+"300"
+],
+[
+"360",
+"360"
+],
+[
+"210",
+"210"
+]
+],
+"a": 1,
+"xh": "सुश्रुत के अनुसार अस्थि 300; सन्धि 210।",
+"xe": "Sushruta counts 300 bones and 210 joints.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार स्नायु कितनी हैं?",
+"e": "How many snayus are there per Sushruta?",
+"o": [
+[
+"400",
+"400"
+],
+[
+"700",
+"700"
+],
+[
+"900",
+"900"
+],
+[
+"500",
+"500"
+]
+],
+"a": 2,
+"xh": "सिरा 700, पेशी 500 और स्नायु 900।",
+"xe": "700 siras, 500 peshis and 900 snayus.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "स्त्रियों में पुरुष से कितनी अधिक पेशियाँ होती हैं?",
+"e": "How many extra muscles do women have compared to men?",
+"o": [
+[
+"24",
+"24"
+],
+[
+"16",
+"16"
+],
+[
+"10",
+"10"
+],
+[
+"20",
+"20"
+]
+],
+"a": 3,
+"xh": "स्त्रियों में 20 पेशियाँ अधिक (स्तन, योनि, गर्भ मार्ग आदि में)।",
+"xe": "Women have 20 extra muscles (breasts, genital tract etc.).",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "शाखाओं में कुल अस्थियाँ कितनी हैं?",
+"e": "How many bones are in the four limbs together?",
+"o": [
+[
+"117",
+"117"
+],
+[
+"120",
+"120"
+],
+[
+"100",
+"100"
+],
+[
+"63",
+"63"
+]
+],
+"a": 1,
+"xh": "शाखाओं में 120, श्रोणि-पार्श्व-पृष्ठ-उर में 117 और ग्रीवा से ऊपर 63।",
+"xe": "Limbs 120, trunk 117, above the neck 63.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "दाँत किस प्रकार की अस्थि हैं?",
+"e": "Teeth belong to which type of bone?",
+"o": [
+[
+"रुचक",
+"Ruchaka"
+],
+[
+"तरुण",
+"Taruna"
+],
+[
+"नलक",
+"Nalaka"
+],
+[
+"कपाल",
+"Kapala"
+]
+],
+"a": 0,
+"xh": "दन्त रुचक अस्थि हैं।",
+"xe": "Teeth are ruchaka bones.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "हनु की सन्धि किस प्रकार की है?",
+"e": "The jaw joint is which type of sandhi?",
+"o": [
+[
+"उलूखल",
+"Ulukhala"
+],
+[
+"वायसतुण्ड",
+"Vayasatunda"
+],
+[
+"प्रतर",
+"Pratara"
+],
+[
+"कोर",
+"Kora"
+]
+],
+"a": 1,
+"xh": "हनु के दोनों ओर वायसतुण्ड सन्धि है।",
+"xe": "The jaw joint on both sides is vayasatunda.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "शव परीक्षा हेतु शरीर को बहते जल में कितने दिन रखा जाता है?",
+"e": "For dissection, how many days is the body kept in flowing water?",
+"o": [
+[
+"10",
+"10"
+],
+[
+"3",
+"3"
+],
+[
+"7",
+"7"
+],
+[
+"15",
+"15"
+]
+],
+"a": 2,
+"xh": "मुञ्ज आदि से लपेटकर बहते जल में 7 दिन रखकर कूर्च से धीरे-धीरे घिसते हैं।",
+"xe": "Wrapped in grass, kept 7 days in flowing water, then gently brushed.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मर्म कितने हैं?",
+"e": "According to Sushruta, how many marmas are there?",
+"o": [
+[
+"107",
+"107"
+],
+[
+"108",
+"108"
+],
+[
+"100",
+"100"
+],
+[
+"120",
+"120"
+]
+],
+"a": 0,
+"xh": "मर्म 107 हैं।",
+"xe": "There are 107 marmas.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "one",
+"q": "सद्यःप्राणहर मर्म कितने हैं?",
+"e": "How many sadyopranahara marmas are there?",
+"o": [
+[
+"44",
+"44"
+],
+[
+"8",
+"8"
+],
+[
+"19",
+"19"
+],
+[
+"33",
+"33"
+]
+],
+"a": 2,
+"xh": "सद्यःप्राणहर 19, कालान्तरप्राणहर 33, विशल्यघ्न 3, वैकल्यकर 44, रुजाकर 8।",
+"xe": "19 sadyopranahara, 33 kalantara, 3 vishalyaghna, 44 vaikalyakara, 8 rujakara.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "one",
+"q": "विशल्यघ्न मर्म कौन-से हैं?",
+"e": "Which marmas are vishalyaghna?",
+"o": [
+[
+"शङ्ख और अधिपति",
+"Shankha and adhipati"
+],
+[
+"क्षिप्र और तलहृदय",
+"Kshipra and talahridaya"
+],
+[
+"गुल्फ और मणिबन्ध",
+"Gulpha and manibandha"
+],
+[
+"उत्क्षेप और स्थपनी",
+"Utkshepa and sthapani"
+]
+],
+"a": 3,
+"xh": "उत्क्षेप (2) और स्थपनी (1) विशल्यघ्न हैं।",
+"xe": "Utkshepa (2) and sthapani (1) are vishalyaghna.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "one",
+"q": "सिरा मर्म कितने हैं?",
+"e": "How many sira marmas are there?",
+"o": [
+[
+"27",
+"27"
+],
+[
+"41",
+"41"
+],
+[
+"20",
+"20"
+],
+[
+"11",
+"11"
+]
+],
+"a": 1,
+"xh": "मांस 11, सिरा 41, स्नायु 27, अस्थि 8 और सन्धि 20 मर्म।",
+"xe": "11 mamsa, 41 sira, 27 snayu, 8 asthi, 20 sandhi marmas.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "one",
+"q": "सद्यःप्राणहर मर्म किस गुण के होते हैं?",
+"e": "Sadyopranahara marmas are of what nature?",
+"o": [
+[
+"सौम्य-वायव्य",
+"Saumya-vayavya"
+],
+[
+"वायव्य",
+"Vayavya"
+],
+[
+"आग्नेय",
+"Agneya"
+],
+[
+"सौम्य",
+"Saumya"
+]
+],
+"a": 2,
+"xh": "सद्यःप्राणहर आग्नेय, कालान्तर सौम्य-आग्नेय, विशल्यघ्न वायव्य, वैकल्यकर सौम्य।",
+"xe": "Sadyopranahara agneya, kalantara saumya-agneya, vishalyaghna vayavya, vaikalyakara saumya.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "one",
+"q": "शाखाओं (चारों) में कुल कितने मर्म हैं?",
+"e": "How many marmas are in the four limbs together?",
+"o": [
+[
+"26",
+"26"
+],
+[
+"44",
+"44"
+],
+[
+"12",
+"12"
+],
+[
+"37",
+"37"
+]
+],
+"a": 1,
+"xh": "शाखाओं में 44, उदर-उर में 12, पृष्ठ में 14 और जत्रु से ऊपर 37।",
+"xe": "Limbs 44, abdomen-chest 12, back 14, above clavicle 37.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "stmt",
+"q": "कलाओं पर कौन-से कथन सही हैं?",
+"e": "Which statements about kalas are correct?",
+"s": [
+"पहली मांसधरा कला है",
+"दूसरी रक्तधरा कला है",
+"पाँचवीं शुक्रधरा कला है"
+],
+"se": [
+"The first is mamsadhara",
+"The second is raktadhara",
+"The fifth is shukradhara"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। पाँचवीं पुरीषधरा है; शुक्रधरा सातवीं।",
+"xe": "Statements 1 and 2 are correct. The 5th is purishadhara; shukradhara is the 7th.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "मेदोधरा कला पर कौन-से कथन सही हैं?",
+"e": "Which statements about medodhara kala are correct?",
+"s": [
+"मेद उदर और छोटी अस्थियों में",
+"स्थूल अस्थियों में मज्जा",
+"यह तीसरी कला है"
+],
+"se": [
+"Fat is in the abdomen and small bones",
+"Marrow is in large bones",
+"It is the third kala"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 2,
+"xh": "तीनों कथन सही हैं। तीनों कथन सही हैं।",
+"xe": "All three statements are correct. All three are correct.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "गर्भ में अंग निर्माण पर कौन-से कथन सही हैं?",
+"e": "Which statements about fetal organ formation are correct?",
+"s": [
+"उण्डुक शोणित किट्ट से",
+"जिह्वा कफ, शोणित, मांस के सार से",
+"हृदय मांस-मेद के प्रसाद से"
+],
+"se": [
+"Unduka from the waste of blood",
+"Tongue from essence of kapha, blood, flesh",
+"Heart from essence of flesh and fat"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। हृदय शोणित-कफ के प्रसाद से बनता है।",
+"xe": "Statements 1 and 2 are correct. The heart forms from the essence of blood and kapha.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "निद्रा पर कौन-से कथन सही हैं?",
+"e": "Which statements about sleep are correct?",
+"s": [
+"निद्रा को वैष्णवी कहा गया है",
+"निद्रा का हेतु तम है",
+"जागरण का हेतु रज है"
+],
+"se": [
+"Sleep is called vaishnavi",
+"Tamas causes sleep",
+"Rajas causes waking"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। जागरण का हेतु सत्त्व है।",
+"xe": "Statements 1 and 2 are correct. Sattva causes waking.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "निद्रानाश की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which are remedies for insomnia?",
+"s": [
+"अभ्यङ्ग और शिरस्तैल",
+"दूध व मांसरस",
+"वमन और लङ्घन"
+],
+"se": [
+"Massage and head oil",
+"Milk and meat soup",
+"Emesis and fasting"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। वमन, लङ्घन अतिनिद्रा में हितकर हैं, निद्रानाश में नहीं।",
+"xe": "Statements 1 and 2 are correct. Emesis and fasting are for excess sleep, not insomnia.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "काय भेदों पर कौन-से कथन सही हैं?",
+"e": "Which statements about kaya types are correct?",
+"s": [
+"राजस काय 6 हैं",
+"तामस काय 3 हैं",
+"पाशव राजस काय है"
+],
+"se": [
+"Rajasa kayas are 6",
+"Tamasa kayas are 3",
+"Pashava is a rajasa kaya"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। पाशव तामस काय है (पाशव, मात्स्य, वानस्पत्य)।",
+"xe": "Statements 1 and 2 are correct. Pashava is tamasa (pashava, matsya, vanaspatya).",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "शरीर संख्या पर कौन-से कथन सही हैं?",
+"e": "Which statements about body counts are correct?",
+"s": [
+"सन्धि 210",
+"धमनी 24",
+"मर्म 108"
+],
+"se": [
+"210 joints",
+"24 dhamanis",
+"108 marmas"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मर्म 107 हैं।",
+"xe": "Statements 1 and 2 are correct. There are 107 marmas.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "गर्भ पर महाभूतों के कर्म पर कौन-से कथन सही हैं?",
+"e": "Which statements about actions of mahabhutas on the fetus are correct?",
+"s": [
+"वायु विभाजित करता है",
+"तेज पकाता है",
+"आकाश संहत करता है"
+],
+"se": [
+"Vayu divides",
+"Tejas cooks",
+"Akasha compacts"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। पृथ्वी संहत करती है; आकाश बढ़ाता है।",
+"xe": "Statements 1 and 2 are correct. Prithvi compacts; akasha enlarges.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "अस्थि प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of bones are correct?",
+"s": [
+"अस्थि 5 प्रकार की हैं",
+"नासा, कर्ण, ग्रीवा में तरुण अस्थि",
+"पार्श्व, पृष्ठ, उर में वलय अस्थि"
+],
+"se": [
+"Bones are of 5 types",
+"Taruna bones in nose, ear, neck",
+"Valaya bones in sides, back, chest"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। कपाल, रुचक, तरुण, वलय और नलक: तीनों कथन सही।",
+"xe": "All three statements are correct. Kapala, ruchaka, taruna, valaya, nalaka; all three correct.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "स्नायु प्रकारों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of snayu are correct?",
+"s": [
+"प्रतानवती शाखा और सन्धियों में",
+"वृत्त स्नायु कण्डरा हैं",
+"सुषिर स्नायु शिर में"
+],
+"se": [
+"Pratanavati in limbs and joints",
+"Round snayus are kandaras",
+"Hollow snayus in the head"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। सुषिर स्नायु आमाशय, पक्वाशय और बस्ति में हैं; पृथु शिर आदि में।",
+"xe": "Statements 1 and 2 are correct. Hollow ones are in stomach, colon, bladder; broad ones in the head etc.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "शव परीक्षा पर कौन-से कथन सही हैं?",
+"e": "Which statements about dissection are correct?",
+"s": [
+"विष से मरा शरीर नहीं लेना चाहिए",
+"सौ वर्ष से कम आयु का शरीर लें",
+"शव को सूखे स्थान पर रखते हैं"
+],
+"se": [
+"A poisoned body should not be used",
+"Use a body below 100 years",
+"The body is kept in a dry place"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। शव को बहते जल में पिंजरे में रखते हैं।",
+"xe": "Statements 1 and 2 are correct. The body is kept in a cage in flowing water.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "stmt",
+"q": "सद्यःप्राणहर मर्मों पर कौन-से कथन सही हैं?",
+"e": "Which are sadyopranahara marmas?",
+"s": [
+"शृङ्गाटक और अधिपति",
+"हृदय, बस्ति, नाभि",
+"क्षिप्र और तलहृदय"
+],
+"se": [
+"Shringataka and adhipati",
+"Hridaya, basti, nabhi",
+"Kshipra and talahridaya"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। क्षिप्र और तलहृदय कालान्तरप्राणहर हैं।",
+"xe": "Statements 1 and 2 are correct. Kshipra and talahridaya are kalantara pranahara.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "stmt",
+"q": "मर्म के संरचनात्मक भेदों पर कौन-से कथन सही हैं?",
+"e": "Which statements about structural types of marma are correct?",
+"s": [
+"मांस मर्म 11",
+"स्नायु मर्म 27",
+"अस्थि मर्म 20"
+],
+"se": [
+"11 mamsa marmas",
+"27 snayu marmas",
+"20 asthi marmas"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। अस्थि मर्म 8 हैं; 20 सन्धि मर्म हैं।",
+"xe": "Statements 1 and 2 are correct. Asthi marmas are 8; sandhi marmas are 20.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "stmt",
+"q": "मर्मों के वितरण पर कौन-से कथन सही हैं?",
+"e": "Which statements about distribution of marmas are correct?",
+"s": [
+"उदर-उर में 12",
+"पृष्ठ में 14",
+"जत्रु से ऊपर 44"
+],
+"se": [
+"12 in abdomen and chest",
+"14 in the back",
+"44 above the clavicle"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 0,
+"xh": "कथन 1 और 2 सही हैं। जत्रु से ऊपर 37; 44 शाखाओं में।",
+"xe": "Statements 1 and 2 are correct. 37 above the clavicle; 44 in the limbs.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "stmt",
+"q": "कालान्तरप्राणहर मर्मों पर कौन-से कथन सही हैं?",
+"e": "Which are kalantara pranahara marmas?",
+"s": [
+"स्तनमूल और स्तनरोहित",
+"इन्द्रबस्ति और बृहती",
+"उत्क्षेप और स्थपनी"
+],
+"se": [
+"Stanamula and stanarohita",
+"Indrabasti and brihati",
+"Utkshepa and sthapani"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। उत्क्षेप और स्थपनी विशल्यघ्न हैं।",
+"xe": "Statements 1 and 2 are correct. Utkshepa and sthapani are vishalyaghna.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "match",
+"q": "कला और उसके स्थान/कार्य का मिलान करें:",
+"e": "Match the kala with its site or role:",
+"A": [
+"रक्तधरा",
+"पुरीषधरा",
+"श्लेष्मधरा",
+"मांसधरा"
+],
+"Ae": [
+"Raktadhara",
+"Purishadhara",
+"Shleshmadhara",
+"Mamsadhara"
+],
+"B": [
+"सन्धियाँ",
+"पक्वाशय में मल विभाजन",
+"सिरा-स्नायु-धमनी के प्रतान",
+"यकृत्-प्लीहा, सिराएँ"
+],
+"Be": [
+"Joints",
+"Separates feces in colon",
+"Networks of vessels and sinews",
+"Liver, spleen, vessels"
+],
+"o": [
+[
+"a-3, b-2, c-1, d-4",
+"a-3, b-2, c-1, d-4"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+]
+],
+"a": 1,
+"xh": "रक्तधरा यकृत्-प्लीहा में, पुरीषधरा पक्वाशय में, श्लेष्मधरा सन्धियों में, मांसधरा में सिरादि के प्रतान।",
+"xe": "Raktadhara liver-spleen, purishadhara colon, shleshmadhara joints, mamsadhara vessel networks.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "match",
+"q": "काय और उसके वर्ग का मिलान करें:",
+"e": "Match the kaya with its group:",
+"A": [
+"ब्राह्म",
+"आसुर",
+"मात्स्य",
+"प्रेत"
+],
+"Ae": [
+"Brahma",
+"Asura",
+"Matsya",
+"Preta"
+],
+"B": [
+"सात्त्विक",
+"राजस (लोभी, अदाता)",
+"तामस",
+"राजस"
+],
+"Be": [
+"Sattvika",
+"Rajasa (greedy, miserly)",
+"Tamasa",
+"Rajasa"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-1, b-4, c-3, d-2",
+"a-1, b-4, c-3, d-2"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+]
+],
+"a": 2,
+"xh": "ब्राह्म सात्त्विक, आसुर राजस, मात्स्य तामस और प्रेत राजस काय है।",
+"xe": "Brahma sattvika, asura rajasa, matsya tamasa, preta rajasa.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "match",
+"q": "सन्धि प्रकार और उदाहरण का मिलान करें:",
+"e": "Match the type of joint with its example:",
+"A": [
+"कोर",
+"उलूखल",
+"प्रतर",
+"तुन्नसेवनी"
+],
+"Ae": [
+"Kora",
+"Ulukhala",
+"Pratara",
+"Tunnasevani"
+],
+"B": [
+"ग्रीवा, पृष्ठवंश",
+"शिर, कटि, कपाल",
+"कक्षा, वङ्क्षण, दन्त",
+"अङ्गुली, मणिबन्ध, जानु"
+],
+"Be": [
+"Neck, spine",
+"Skull, sacrum, cranial plates",
+"Axilla, groin, teeth",
+"Fingers, wrist, knee"
+],
+"o": [
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-2, b-4, c-1, d-3",
+"a-2, b-4, c-1, d-3"
+],
+[
+"a-3, b-1, c-2, d-4",
+"a-3, b-1, c-2, d-4"
+],
+[
+"a-4, b-3, c-1, d-2",
+"a-4, b-3, c-1, d-2"
+]
+],
+"a": 3,
+"xh": "कोर अङ्गुली आदि, उलूखल कक्षा आदि, प्रतर ग्रीवा-पृष्ठवंश और तुन्नसेवनी शिर-कपाल।",
+"xe": "Kora fingers etc., ulukhala axilla etc., pratara spine, tunnasevani skull sutures.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "match",
+"q": "मर्म के परिणाम भेद और संख्या का मिलान करें:",
+"e": "Match the marma category with its number:",
+"A": [
+"कालान्तरप्राणहर",
+"वैकल्यकर",
+"रुजाकर",
+"विशल्यघ्न"
+],
+"Ae": [
+"Kalantara pranahara",
+"Vaikalyakara",
+"Rujakara",
+"Vishalyaghna"
+],
+"B": [
+"44",
+"33",
+"3",
+"8"
+],
+"Be": [
+"44",
+"33",
+"3",
+"8"
+],
+"o": [
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+],
+[
+"a-4, b-1, c-2, d-3",
+"a-4, b-1, c-2, d-3"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+]
+],
+"a": 2,
+"xh": "कालान्तर 33, वैकल्यकर 44, रुजाकर 8 और विशल्यघ्न 3।",
+"xe": "Kalantara 33, vaikalyakara 44, rujakara 8, vishalyaghna 3.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "match",
+"q": "मर्म वर्ग और उसके गुण का मिलान करें:",
+"e": "Match the marma category with its nature:",
+"A": [
+"सद्यःप्राणहर",
+"कालान्तरप्राणहर",
+"विशल्यघ्न",
+"वैकल्यकर"
+],
+"Ae": [
+"Sadyopranahara",
+"Kalantara pranahara",
+"Vishalyaghna",
+"Vaikalyakara"
+],
+"B": [
+"वायव्य",
+"सौम्य",
+"आग्नेय",
+"सौम्य-आग्नेय"
+],
+"Be": [
+"Vayavya",
+"Saumya",
+"Agneya",
+"Saumya-agneya"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-4, c-1, d-2",
+"a-3, b-4, c-1, d-2"
+]
+],
+"a": 3,
+"xh": "सद्यःप्राणहर आग्नेय, कालान्तर सौम्य-आग्नेय, विशल्यघ्न वायव्य और वैकल्यकर सौम्य।",
+"xe": "Agneya, saumya-agneya, vayavya and saumya respectively.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मांस कटने पर शीघ्र रक्त बहता है।",
+"Ae": "Blood flows quickly when flesh is cut.",
+"R": "मांस के भीतर रक्तधरा कला है, जैसे क्षीरी वृक्ष में दूध।",
+"Re": "Raktadhara kala lies within flesh, like latex in a milky tree.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "ग्रीष्म में दिवास्वाप किया जा सकता है।",
+"Ae": "Day sleep may be taken in summer.",
+"R": "ग्रीष्म में रात्रि छोटी और वायु का संचय होता है।",
+"Re": "In summer nights are short and vata accumulates.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं; छोटी रात्रि और रूक्षता के कारण ग्रीष्म में दिवास्वाप हितकर है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 4 (गर्भव्याकरणशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "शव परीक्षा के लिए शरीर को 7 दिन बहते जल में रखते हैं।",
+"Ae": "For dissection the body is kept 7 days in flowing water.",
+"R": "शरीर की संरचना प्रत्यक्ष देखे बिना शल्य ज्ञान अधूरा है।",
+"Re": "Surgical knowledge is incomplete without seeing the body directly.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं; पर R शव परीक्षा का उद्देश्य बताता है, 7 दिन जल में रखने का कारण (त्वचा आदि का शिथिल होना) नहीं।",
+"xe": "Both true; R gives the purpose of dissection, not the reason for soaking.",
+"r": "सु.शा. 5 (शरीरसंख्याव्याकरणशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "विशल्यघ्न मर्म में शल्य निकालने पर मृत्यु होती है।",
+"Ae": "In vishalyaghna marma, removing the foreign body causes death.",
+"R": "शल्य के रहते वायु रुका रहता है; निकालने पर वायु निकलकर प्राण हरता है।",
+"Re": "While the object stays, vayu is held; on removal it escapes and kills.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मर्म केवल मांस और सिरा से बने होते हैं।",
+"Ae": "Marmas are made only of flesh and vessels.",
+"R": "मर्म में मांस, सिरा, स्नायु, अस्थि और सन्धि का सन्निपात होता है।",
+"Re": "A marma is the meeting point of flesh, vessels, sinews, bones and joints.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है; R सही है।",
+"xe": "A is false; R is true.",
+"r": "सु.शा. 6 (प्रत्येकमर्मनिर्देशशारीर)"
+}
+]
+}

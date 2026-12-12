@@ -1,0 +1,1654 @@
+{
+"id": "sharira-1",
+"sthana": "शारीर स्थान",
+"en": "Sharira Sthana",
+"test": 1,
+"chapters": [
+1,
+3
+],
+"marks": 4,
+"neg": 1,
+"questions": [
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार सब भूतों का कारण, स्वयं अकारण तत्त्व कौन-सा है?",
+"e": "Per Sushruta, which principle is the cause of all beings yet itself uncaused?",
+"o": [
+[
+"अहङ्कार",
+"Ahankara"
+],
+[
+"पुरुष",
+"Purusha"
+],
+[
+"महत्",
+"Mahat"
+],
+[
+"अव्यक्त",
+"Avyakta"
+]
+],
+"a": 3,
+"xh": "सत्त्व-रज-तम लक्षण वाला, अष्टरूप अव्यक्त सम्पूर्ण जगत् का कारण है।",
+"xe": "Avyakta, with sattva, rajas and tamas, is the cause of the whole world.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "अव्यक्त से सबसे पहले क्या उत्पन्न होता है?",
+"e": "What arises first from avyakta?",
+"o": [
+[
+"महत्",
+"Mahat"
+],
+[
+"मन",
+"Manas"
+],
+[
+"तन्मात्रा",
+"Tanmatra"
+],
+[
+"अहङ्कार",
+"Ahankara"
+]
+],
+"a": 0,
+"xh": "अव्यक्त से महत्, और महत् से अहङ्कार उत्पन्न होता है।",
+"xe": "Mahat arises from avyakta, and ahankara from mahat.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार प्रकृतियाँ कितनी हैं?",
+"e": "How many prakritis does Sushruta count?",
+"o": [
+[
+"8",
+"8"
+],
+[
+"5",
+"5"
+],
+[
+"16",
+"16"
+],
+[
+"24",
+"24"
+]
+],
+"a": 0,
+"xh": "अव्यक्त, महत्, अहङ्कार और 5 तन्मात्राएँ: ये 8 प्रकृतियाँ; शेष 16 विकार।",
+"xe": "Avyakta, mahat, ahankara and 5 tanmatras are the 8 prakritis; 16 are vikaras.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के मत में चेतयिता पुरुष कौन-सा तत्त्व है?",
+"e": "In Sushruta's view, the conscious purusha is which tattva?",
+"o": [
+[
+"25वाँ",
+"The 25th"
+],
+[
+"24वाँ",
+"The 24th"
+],
+[
+"8वाँ",
+"The 8th"
+],
+[
+"16वाँ",
+"The 16th"
+]
+],
+"a": 0,
+"xh": "24 तत्त्वों का वर्ग अचेतन है; 25वाँ पुरुष चेतयिता है।",
+"xe": "The group of 24 is non-conscious; the 25th, purusha, is conscious.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "तामस अहङ्कार को सुश्रुत ने किस नाम से कहा है?",
+"e": "What name does Sushruta give to the tamasika ahankara?",
+"o": [
+[
+"तैजस",
+"Taijasa"
+],
+[
+"वैकारिक",
+"Vaikarika"
+],
+[
+"भूतादि",
+"Bhutadi"
+],
+[
+"महान्",
+"Mahan"
+]
+],
+"a": 2,
+"xh": "अहङ्कार त्रिविध है: वैकारिक (सात्त्विक), तैजस (राजस) और भूतादि (तामस)।",
+"xe": "Ahankara is threefold: vaikarika (sattvika), taijasa (rajasa) and bhutadi (tamasa).",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार मन का अधिदैवत कौन है?",
+"e": "Per Sushruta, who is the presiding deity of the mind?",
+"o": [
+[
+"चन्द्रमा",
+"Chandra (moon)"
+],
+[
+"ब्रह्मा",
+"Brahma"
+],
+[
+"सूर्य",
+"Surya"
+],
+[
+"ईश्वर",
+"Ishvara"
+]
+],
+"a": 0,
+"xh": "बुद्धि का ब्रह्मा, अहङ्कार का ईश्वर और मन का चन्द्रमा अधिदैवत है।",
+"xe": "Brahma for buddhi, Ishvara for ahankara and the moon for manas.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "पञ्चमहाभूतों में कौन-सा रजोबहुल माना गया है?",
+"e": "Which mahabhuta is said to be predominant in rajas?",
+"o": [
+[
+"पृथ्वी",
+"Prithvi"
+],
+[
+"आकाश",
+"Akasha"
+],
+[
+"वायु",
+"Vayu"
+],
+[
+"जल",
+"Jala"
+]
+],
+"a": 2,
+"xh": "आकाश सत्त्वबहुल, वायु रजोबहुल, अग्नि सत्त्व-रज, जल सत्त्व-तम और पृथ्वी तमोबहुल।",
+"xe": "Akasha sattva, vayu rajas, agni sattva-rajas, jala sattva-tamas, prithvi tamas.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "कर्मेन्द्रियों के विषयों में 'विहरण' किस इन्द्रिय का कर्म है?",
+"e": "Among motor organs, 'viharana' (locomotion) is the function of?",
+"o": [
+[
+"हस्त",
+"Hands"
+],
+[
+"पाद",
+"Feet"
+],
+[
+"वाक्",
+"Speech"
+],
+[
+"पायु",
+"Anus"
+]
+],
+"a": 1,
+"xh": "वचन (वाक्), आदान (हस्त), आनन्द (उपस्थ), विसर्ग (पायु) और विहरण (पाद)।",
+"xe": "Speech, grasping, pleasure, excretion and locomotion (feet).",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "one",
+"q": "दुष्ट शुक्र के कितने प्रकार बताए गए हैं?",
+"e": "How many types of vitiated shukra are described?",
+"o": [
+[
+"5",
+"5"
+],
+[
+"4",
+"4"
+],
+[
+"6",
+"6"
+],
+[
+"8",
+"8"
+]
+],
+"a": 3,
+"xh": "वात, पित्त, कफ, कुणप, ग्रन्थि, पूतिपूय, क्षीण और मूत्र-पुरीष गन्धी: 8 शुक्रदोष।",
+"xe": "Vata, pitta, kapha, kunapa, granthi, putipuya, kshina and fecal-smelling: 8 defects.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "शुक्रदोषों में असाध्य कौन-सा कहा गया है?",
+"e": "Which shukra defect is said to be incurable?",
+"o": [
+[
+"वातज",
+"Vataja"
+],
+[
+"क्षीण",
+"Kshina"
+],
+[
+"ग्रन्थिभूत",
+"Granthibhuta"
+],
+[
+"मूत्र-पुरीष गन्धी",
+"Smelling of urine/feces"
+]
+],
+"a": 3,
+"xh": "मल-मूत्र गन्धी शुक्र असाध्य है; कुणप, ग्रन्थि, पूतिपूय, क्षीण कृच्छ्रसाध्य।",
+"xe": "Fecal-smelling shukra is incurable; kunapa, granthi, putipuya, kshina are difficult.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "शुद्ध शुक्र किसके जैसा बताया गया है?",
+"e": "Pure shukra is compared to what?",
+"o": [
+[
+"घृतमण्ड",
+"Ghee scum"
+],
+[
+"लाक्षारस",
+"Lac juice"
+],
+[
+"शशरक्त",
+"Rabbit blood"
+],
+[
+"स्फटिक",
+"Crystal"
+]
+],
+"a": 3,
+"xh": "शुद्ध शुक्र स्फटिक जैसा, द्रव, स्निग्ध, मधुर और मधुगन्धी होता है।",
+"xe": "Pure shukra is crystal-like, fluid, unctuous, sweet and honey-scented.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "शुद्ध आर्तव किसके रंग जैसा होता है?",
+"e": "Pure artava has the colour of what?",
+"o": [
+[
+"शशरक्त या लाक्षारस",
+"Rabbit blood or lac juice"
+],
+[
+"मधु",
+"Honey"
+],
+[
+"गोमूत्र",
+"Cow urine"
+],
+[
+"स्फटिक",
+"Crystal"
+]
+],
+"a": 0,
+"xh": "शशरक्त या लाक्षारस जैसा, वस्त्र पर दाग न छोड़ने वाला आर्तव शुद्ध है।",
+"xe": "Artava like rabbit blood or lac that leaves no stain is pure.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "ग्रन्थिभूत शुक्र में किससे सिद्ध घृत दिया जाता है?",
+"e": "For granthibhuta shukra, ghee prepared with what is given?",
+"o": [
+[
+"परूषक",
+"Parushaka"
+],
+[
+"शटी",
+"Shati"
+],
+[
+"चित्रक",
+"Chitraka"
+],
+[
+"धातकी",
+"Dhataki"
+]
+],
+"a": 1,
+"xh": "ग्रन्थिभूत शुक्र में शटी से या पलाश भस्म से साधित घृत दिया जाता है।",
+"xe": "Ghee with shati or palasha ash is given for granthibhuta shukra.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "पुत्र की इच्छा वाले को ऋतुकाल की किन रात्रियों में समागम करना चाहिए?",
+"e": "For a son, on which nights of the ritu should coitus be done?",
+"o": [
+[
+"13वीं के बाद",
+"After the 13th"
+],
+[
+"अयुग्म (विषम) रात्रियाँ",
+"Odd nights"
+],
+[
+"युग्म (सम) रात्रियाँ",
+"Even nights"
+],
+[
+"केवल पहली रात्रि",
+"Only the first night"
+]
+],
+"a": 2,
+"xh": "पुत्र के लिए युग्म रात्रियाँ; कन्या के लिए 5, 7, 9, 11वीं रात्रि।",
+"xe": "Even nights for a son; 5th, 7th, 9th, 11th for a daughter.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "गर्भ के लिए आवश्यक चार भावों में 'क्षेत्र' किसे कहा गया है?",
+"e": "Among the four essentials of conception, 'kshetra' refers to?",
+"o": [
+[
+"आहार रस",
+"Nutrient fluid"
+],
+[
+"ऋतुकाल",
+"Fertile period"
+],
+[
+"शुक्र-शोणित",
+"Sperm and ovum"
+],
+[
+"गर्भाशय",
+"The uterus"
+]
+],
+"a": 3,
+"xh": "ऋतु, क्षेत्र (गर्भाशय), अम्बु (आहार रस) और बीज (शुक्र-आर्तव) से गर्भ होता है।",
+"xe": "Ritu, kshetra (uterus), ambu (nutrition) and bija (gametes) produce conception.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "जो दूसरे का व्यवाय देखकर ही व्यवाय में प्रवृत्त हो, वह कौन-सा नपुंसक है?",
+"e": "One who becomes potent only after watching others' intercourse is called?",
+"o": [
+[
+"आसेक्य",
+"Asekya"
+],
+[
+"ईर्ष्यक",
+"Irshyaka"
+],
+[
+"कुम्भीक",
+"Kumbhika"
+],
+[
+"सौगन्धिक",
+"Saugandhika"
+]
+],
+"a": 1,
+"xh": "दूसरों का व्यवाय देखकर प्रवृत्त होने वाला ईर्ष्यक कहलाता है।",
+"xe": "One aroused by watching others is irshyaka.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "अत्यधिक और ऋतु के बाहर भी होने वाले रक्तस्राव को क्या कहते हैं?",
+"e": "Excessive bleeding even outside the menstrual period is called?",
+"o": [
+[
+"असृग्दर",
+"Asrigdara"
+],
+[
+"योनिकन्द",
+"Yonikanda"
+],
+[
+"रक्तगुल्म",
+"Raktagulma"
+],
+[
+"अनार्तव",
+"Anartava"
+]
+],
+"a": 0,
+"xh": "अति प्रसङ्ग से और ऋतु के बाहर भी आर्तव की प्रवृत्ति असृग्दर है।",
+"xe": "Excess flow, even outside the period, is asrigdara.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार शुक्र किस स्वरूप का है?",
+"e": "Per Sushruta, shukra is of what nature?",
+"o": [
+[
+"आग्नेय",
+"Agneya (fiery)"
+],
+[
+"सौम्य",
+"Saumya (cool)"
+],
+[
+"वायव्य",
+"Vayavya"
+],
+[
+"पार्थिव",
+"Parthiva"
+]
+],
+"a": 1,
+"xh": "शुक्र सौम्य और आर्तव आग्नेय है।",
+"xe": "Shukra is saumya and artava is agneya.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "सुश्रुत के अनुसार ऋतुकाल कितनी रात्रियों का होता है?",
+"e": "According to Sushruta, the ritu (fertile period) lasts how many nights?",
+"o": [
+[
+"7",
+"7"
+],
+[
+"16",
+"16"
+],
+[
+"12",
+"12"
+],
+[
+"3",
+"3"
+]
+],
+"a": 2,
+"xh": "ऋतु 12 रात्रि का होता है।",
+"xe": "Ritu lasts 12 nights.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "आर्तव किस आयु में क्षय हो जाता है?",
+"e": "At what age does artava cease?",
+"o": [
+[
+"50 वर्ष",
+"50 years"
+],
+[
+"40 वर्ष",
+"40 years"
+],
+[
+"60 वर्ष",
+"60 years"
+],
+[
+"45 वर्ष",
+"45 years"
+]
+],
+"a": 0,
+"xh": "आर्तव 12 वर्ष से प्रवृत्त होकर 50 वर्ष में क्षय होता है।",
+"xe": "Artava begins at 12 and ends at 50.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "गर्भ के पहले मास में उसकी अवस्था क्या कही गई है?",
+"e": "What is the state of the embryo in the first month?",
+"o": [
+[
+"पेशी",
+"Peshi"
+],
+[
+"अर्बुद",
+"Arbuda"
+],
+[
+"कलल",
+"Kalala"
+],
+[
+"पिण्ड",
+"Pinda"
+]
+],
+"a": 2,
+"xh": "पहले मास में कलल; दूसरे मास में घन (पिण्ड, पेशी या अर्बुद)।",
+"xe": "Kalala in month one; a solid mass in month two.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "दूसरे मास में 'पेशी' आकार का घन किसका सूचक है?",
+"e": "In the second month, a peshi-shaped mass indicates?",
+"o": [
+[
+"पुरुष",
+"Male"
+],
+[
+"यमल",
+"Twins"
+],
+[
+"नपुंसक",
+"Neuter"
+],
+[
+"स्त्री",
+"Female"
+]
+],
+"a": 3,
+"xh": "पिण्ड से पुरुष, पेशी से स्त्री और अर्बुद से नपुंसक।",
+"xe": "Pinda male, peshi female, arbuda neuter.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "किस मास में ओज अस्थिर रहता है?",
+"e": "In which month is ojas unstable?",
+"o": [
+[
+"छठे",
+"Sixth"
+],
+[
+"आठवें",
+"Eighth"
+],
+[
+"नौवें",
+"Ninth"
+],
+[
+"सातवें",
+"Seventh"
+]
+],
+"a": 1,
+"xh": "आठवें मास में ओज अस्थिर रहता है; इसलिए उस समय जन्मा बच्चा प्रायः नहीं जीता।",
+"xe": "Ojas is unstable in the 8th month, so a child born then rarely survives.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "शौनक के अनुसार गर्भ में सबसे पहले कौन-सा अंग बनता है?",
+"e": "According to Shaunaka, which part forms first in the fetus?",
+"o": [
+[
+"हाथ-पैर",
+"Hands and feet"
+],
+[
+"नाभि",
+"Navel"
+],
+[
+"शिर",
+"Head"
+],
+[
+"हृदय",
+"Heart"
+]
+],
+"a": 2,
+"xh": "शौनक शिर, कृतवीर्य हृदय मानते हैं; धन्वन्तरि सब एक साथ बनना मानते हैं।",
+"xe": "Shaunaka says head, Kritavirya says heart; Dhanvantari says all form together.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "one",
+"q": "दौहृद में गोधा मांस की इच्छा पूरी होने पर कैसा पुत्र होता है?",
+"e": "If the craving for godha meat is fulfilled, what kind of son is born?",
+"o": [
+[
+"शूर, रक्ताक्ष",
+"Brave and red-eyed"
+],
+[
+"निद्राशील, धारणाशील",
+"Sleepy and retentive"
+],
+[
+"नित्य भयभीत",
+"Always fearful"
+],
+[
+"बलवान, क्लेशसह",
+"Strong and enduring"
+]
+],
+"a": 1,
+"xh": "गोधा मांस से निद्राशील व धारणाशील; गोमांस से बलवान पुत्र।",
+"xe": "Godha meat gives a sleepy, retentive son; beef a strong one.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "अहङ्कार से उत्पत्ति पर कौन-से कथन सही हैं?",
+"e": "Which statements about products of ahankara are correct?",
+"s": [
+"वैकारिक और तैजस से 11 इन्द्रियाँ बनती हैं",
+"भूतादि और तैजस से तन्मात्राएँ बनती हैं",
+"तैजस से केवल महाभूत बनते हैं"
+],
+"se": [
+"Vaikarika with taijasa produces 11 indriyas",
+"Bhutadi with taijasa produces tanmatras",
+"Taijasa alone produces mahabhutas"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। तैजस दोनों का सहायक है; अकेले महाभूत नहीं बनाता।",
+"xe": "Statements 1 and 2 are correct. Taijasa assists both groups; it does not produce mahabhutas alone.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "stmt",
+"q": "अधिदैवत पर कौन-से कथन सही हैं?",
+"e": "Which statements about presiding deities are correct?",
+"s": [
+"बुद्धि का ब्रह्मा",
+"अहङ्कार का ईश्वर",
+"मन का सूर्य"
+],
+"se": [
+"Brahma for buddhi",
+"Ishvara for ahankara",
+"Sun for manas"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। मन का अधिदैवत चन्द्रमा है, सूर्य नहीं।",
+"xe": "Statements 1 and 2 are correct. The moon, not the sun, presides over manas.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "stmt",
+"q": "प्रकृति-पुरुष के साधर्म्य पर कौन-से कथन सही हैं?",
+"e": "Which are common features of prakriti and purusha?",
+"s": [
+"दोनों अनादि हैं",
+"दोनों अनन्त हैं",
+"दोनों चेतन हैं"
+],
+"se": [
+"Both are beginningless",
+"Both are endless",
+"Both are conscious"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। प्रकृति अचेतन है, पुरुष चेतन; अतः तीसरा कथन गलत।",
+"xe": "Statements 1 and 2 are correct. Prakriti is non-conscious; the third is wrong.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "stmt",
+"q": "वैद्यक मत में कारण के रूप में किन्हें माना गया है?",
+"e": "In the medical view, which are regarded as causes?",
+"s": [
+"स्वभाव और ईश्वर",
+"काल और यदृच्छा",
+"नियति और परिणाम"
+],
+"se": [
+"Svabhava and Ishvara",
+"Kala and yadriccha",
+"Niyati and parinama"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 1,
+"xh": "तीनों कथन सही हैं। स्वभाव, ईश्वर, काल, यदृच्छा, नियति और परिणाम: छहों को प्रकृति (कारण) माना गया।",
+"xe": "All three statements are correct. All six are accepted as causes.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "stmt",
+"q": "महाभूतों के गुण-प्राधान्य पर कौन-से कथन सही हैं?",
+"e": "Which statements about guna predominance of mahabhutas are correct?",
+"s": [
+"आकाश सत्त्वबहुल",
+"पृथ्वी तमोबहुल",
+"जल रजोबहुल"
+],
+"se": [
+"Akasha sattva-predominant",
+"Prithvi tamas-predominant",
+"Jala rajas-predominant"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। जल सत्त्व-तमोबहुल है; रजोबहुल वायु है।",
+"xe": "Statements 1 and 2 are correct. Jala is sattva-tamas; vayu is rajas-predominant.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "stmt",
+"q": "शुक्रदोषों की चिकित्सा पर कौन-से कथन सही हैं?",
+"e": "Which statements about treating shukra defects are correct?",
+"s": [
+"कुणप रेतस में धातकी, खदिर, दाडिम, अर्जुन घृत",
+"पूयप्रख्य में परूषक व वटादि घृत",
+"विट्प्रभ में चित्रक, उशीर, हिङ्गु घृत"
+],
+"se": [
+"Kunapa: ghee with dhataki, khadira, dadima, arjuna",
+"Puya-like: ghee with parushaka and vatadi",
+"Fecal-smelling: ghee with chitraka, ushira, hingu"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। तीनों योग सुश्रुत शारीर 2 में बताए गए हैं।",
+"xe": "All three statements are correct. All three are given in Sharira 2.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "stmt",
+"q": "ऋतुमती की परिचर्या पर कौन-से कथन सही हैं?",
+"e": "Which statements about conduct during menstruation are correct?",
+"s": [
+"ऋतु के पहले दिन से ब्रह्मचर्य",
+"दिवास्वप्न और अञ्जन वर्जित",
+"अभ्यङ्ग करना चाहिए"
+],
+"se": [
+"Celibacy from day one",
+"Day sleep and collyrium avoided",
+"Oil massage should be done"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। रजस्वला के लिए अभ्यङ्ग, स्नान, अनुलेपन वर्जित हैं।",
+"xe": "Statements 1 and 2 are correct. Massage, bathing and unguents are prohibited.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "stmt",
+"q": "ऋतु के पहले दिनों में समागम पर कौन-से कथन सही हैं?",
+"e": "Which statements about coitus on early days of menses are correct?",
+"s": [
+"पहले दिन से पुरुष की आयु घटती है",
+"पहले दिन का गर्भ प्रसव में मर जाता है",
+"13वीं रात्रि के बाद समागम श्रेष्ठ है"
+],
+"se": [
+"Coitus on day one reduces the man's life",
+"A fetus of day one dies at birth",
+"Coitus after the 13th night is best"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। 13वीं रात्रि से आगे समागम निन्दित कहा गया है।",
+"xe": "Statements 1 and 2 are correct. Coitus after the 13th night is condemned.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "stmt",
+"q": "नपुंसक भेदों पर कौन-से कथन सही हैं?",
+"e": "Which statements about types of impotence are correct?",
+"s": [
+"आसेक्य माता-पिता के अल्प बीज से",
+"सौगन्धिक पूति योनि में जन्म से",
+"ईर्ष्यक गुदा मैथुन से"
+],
+"se": [
+"Asekya from scanty parental seed",
+"Saugandhika from birth in a foul yoni",
+"Irshyaka from anal intercourse"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। गुदा से सम्बन्धित कुम्भीक है; ईर्ष्यक दूसरों का व्यवाय देखकर प्रवृत्त होता है।",
+"xe": "Statements 1 and 2 are correct. The anal type is kumbhika; irshyaka is aroused by watching.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "stmt",
+"q": "पुंसवन के लिए कौन-सी औषधियाँ बताई गई हैं?",
+"e": "Which herbs are given for pumsavana?",
+"s": [
+"लक्ष्मणा",
+"वटशुङ्ग",
+"शटी"
+],
+"se": [
+"Lakshmana",
+"Vatashunga",
+"Shati"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। लक्ष्मणा, वटशुङ्ग, सहदेवा, विश्वदेवा में से कोई दूध से दी जाती है; शटी नहीं।",
+"xe": "Statements 1 and 2 are correct. Lakshmana, vatashunga, sahadeva or vishvadeva with milk; not shati.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "stmt",
+"q": "लिङ्ग निर्धारण पर कौन-से कथन सही हैं?",
+"e": "Which statements about sex determination are correct?",
+"s": [
+"शुक्र अधिक हो तो पुत्र",
+"आर्तव अधिक हो तो कन्या",
+"दोनों समान हों तो यमल"
+],
+"se": [
+"More shukra gives a son",
+"More artava gives a daughter",
+"Equal amounts give twins"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। दोनों समान हों तो नपुंसक होता है; यमल बीज के वायु द्वारा विभाजन से होता है।",
+"xe": "Statements 1 and 2 are correct. Equal amounts give a neuter; twins come from division of the seed by vayu.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "सद्योगृहीत गर्भा के लक्षणों पर कौन-से कथन सही हैं?",
+"e": "Which are signs of recent conception?",
+"s": [
+"श्रम और ग्लानि",
+"पिपासा और सक्थिसदन",
+"योनि स्फुरण"
+],
+"se": [
+"Fatigue and malaise",
+"Thirst and heaviness of thighs",
+"Throbbing of the yoni"
+],
+"o": [
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+]
+],
+"a": 3,
+"xh": "तीनों कथन सही हैं। तीनों सद्योगृहीत गर्भ के लक्षण हैं।",
+"xe": "All three statements are correct. All three are signs of fresh conception.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "पितृज भावों पर कौन-से कथन सही हैं?",
+"e": "Which are paternal (pitrija) parts?",
+"s": [
+"केश, श्मश्रु, नख",
+"अस्थि, दन्त, सिरा",
+"मांस, रक्त, हृदय"
+],
+"se": [
+"Hair, beard, nails",
+"Bone, teeth, veins",
+"Muscle, blood, heart"
+],
+"o": [
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+]
+],
+"a": 1,
+"xh": "कथन 1 और 2 सही हैं। मांस, रक्त, मेद, हृदय, नाभि आदि मृदु भाव मातृज हैं।",
+"xe": "Statements 1 and 2 are correct. Muscle, blood, fat, heart, navel etc. are maternal.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "गर्भ के मासानुमासिक विकास पर कौन-से कथन सही हैं?",
+"e": "Which statements about monthly fetal growth are correct?",
+"s": [
+"चौथे मास में हृदय व्यक्त होने से दौहृद",
+"पाँचवें मास में मन अधिक प्रतिबुद्ध",
+"छठे मास में ओज अस्थिर"
+],
+"se": [
+"4th month: heart manifests, hence dauhrida",
+"5th month: mind more awake",
+"6th month: ojas unstable"
+],
+"o": [
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+],
+[
+"केवल 2 और 3",
+"2 and 3 only"
+]
+],
+"a": 2,
+"xh": "कथन 1 और 2 सही हैं। छठे मास में बुद्धि; ओज आठवें मास में अस्थिर होता है।",
+"xe": "Statements 1 and 2 are correct. 6th month is buddhi; ojas is unstable in the 8th.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "stmt",
+"q": "दौहृद के फल पर कौन-से कथन सही हैं?",
+"e": "Which statements about results of cravings are correct?",
+"s": [
+"राजदर्शन से धनवान, महाभाग पुत्र",
+"माहिष मांस से शूर, रक्ताक्ष, लोमयुक्त",
+"तित्तिर मांस से पराक्रमी, वनचर"
+],
+"se": [
+"Seeing a king gives a rich, fortunate son",
+"Buffalo meat gives a brave, red-eyed, hairy son",
+"Partridge meat gives a valiant forest-roamer"
+],
+"o": [
+[
+"केवल 2 और 3",
+"2 and 3 only"
+],
+[
+"केवल 1 और 3",
+"1 and 3 only"
+],
+[
+"1, 2 और 3 सभी",
+"All of 1, 2 and 3"
+],
+[
+"केवल 1 और 2",
+"1 and 2 only"
+]
+],
+"a": 3,
+"xh": "कथन 1 और 2 सही हैं। तित्तिर से नित्य भयभीत; पराक्रमी वनचर मृग मांस से।",
+"xe": "Statements 1 and 2 are correct. Partridge gives a fearful child; deer meat a valiant one.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "match",
+"q": "अहङ्कार के प्रकार और गुण का मिलान करें:",
+"e": "Match the type of ahankara with its guna:",
+"A": [
+"वैकारिक",
+"तैजस",
+"भूतादि",
+"महत्"
+],
+"Ae": [
+"Vaikarika",
+"Taijasa",
+"Bhutadi",
+"Mahat"
+],
+"B": [
+"सात्त्विक",
+"तामस",
+"अव्यक्त से उत्पन्न",
+"राजस"
+],
+"Be": [
+"Sattvika",
+"Tamasa",
+"Born of avyakta",
+"Rajasa"
+],
+"o": [
+[
+"a-2, b-1, c-3, d-4",
+"a-2, b-1, c-3, d-4"
+],
+[
+"a-1, b-3, c-4, d-2",
+"a-1, b-3, c-4, d-2"
+],
+[
+"a-1, b-4, c-2, d-3",
+"a-1, b-4, c-2, d-3"
+],
+[
+"a-4, b-1, c-3, d-2",
+"a-4, b-1, c-3, d-2"
+]
+],
+"a": 2,
+"xh": "वैकारिक सात्त्विक, तैजस राजस, भूतादि तामस; महत् अव्यक्त से उत्पन्न।",
+"xe": "Vaikarika sattvika, taijasa rajasa, bhutadi tamasa; mahat from avyakta.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "match",
+"q": "कर्मेन्द्रिय और उसके कर्म का मिलान करें:",
+"e": "Match the motor organ with its function:",
+"A": [
+"वाक्",
+"हस्त",
+"उपस्थ",
+"पायु"
+],
+"Ae": [
+"Speech",
+"Hands",
+"Genitals",
+"Anus"
+],
+"B": [
+"आनन्द",
+"वचन",
+"आदान",
+"विसर्ग"
+],
+"Be": [
+"Pleasure",
+"Speaking",
+"Grasping",
+"Excretion"
+],
+"o": [
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+],
+[
+"a-1, b-3, c-2, d-4",
+"a-1, b-3, c-2, d-4"
+],
+[
+"a-4, b-2, c-1, d-3",
+"a-4, b-2, c-1, d-3"
+]
+],
+"a": 0,
+"xh": "वाक्-वचन, हस्त-आदान, उपस्थ-आनन्द, पायु-विसर्ग।",
+"xe": "Speech-speaking, hands-grasping, genitals-pleasure, anus-excretion.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "match",
+"q": "गर्भ में पहले बनने वाले अंग के बारे में आचार्य और मत का मिलान करें:",
+"e": "Match the teacher with the part said to form first:",
+"A": [
+"शौनक",
+"कृतवीर्य",
+"पाराशर्य",
+"धन्वन्तरि"
+],
+"Ae": [
+"Shaunaka",
+"Kritavirya",
+"Parasharya",
+"Dhanvantari"
+],
+"B": [
+"सब एक साथ",
+"हृदय",
+"नाभि",
+"शिर"
+],
+"Be": [
+"All together",
+"Heart",
+"Navel",
+"Head"
+],
+"o": [
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+],
+[
+"a-3, b-4, c-2, d-1",
+"a-3, b-4, c-2, d-1"
+]
+],
+"a": 0,
+"xh": "शौनक शिर, कृतवीर्य हृदय, पाराशर्य नाभि; धन्वन्तरि के मत में सब अंग एक साथ।",
+"xe": "Shaunaka head, Kritavirya heart, Parasharya navel, Dhanvantari all at once.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "match",
+"q": "दौहृद (मांस) और सन्तान के गुण का मिलान करें:",
+"e": "Match the craved meat with the child's trait:",
+"A": [
+"गोमांस",
+"वराह",
+"मृग",
+"सृमर"
+],
+"Ae": [
+"Beef",
+"Boar",
+"Deer",
+"Srimara"
+],
+"B": [
+"उद्विग्न मन",
+"बलवान, सर्वक्लेशसह",
+"पराक्रमी, जङ्घाल",
+"निद्रालु, शूर"
+],
+"Be": [
+"Anxious mind",
+"Strong, enduring",
+"Valiant, swift",
+"Sleepy, brave"
+],
+"o": [
+[
+"a-2, b-4, c-3, d-1",
+"a-2, b-4, c-3, d-1"
+],
+[
+"a-4, b-2, c-3, d-1",
+"a-4, b-2, c-3, d-1"
+],
+[
+"a-2, b-1, c-4, d-3",
+"a-2, b-1, c-4, d-3"
+],
+[
+"a-3, b-2, c-4, d-1",
+"a-3, b-2, c-4, d-1"
+]
+],
+"a": 0,
+"xh": "गोमांस बलवान, वराह निद्रालु-शूर, मृग पराक्रमी और सृमर से उद्विग्न मन।",
+"xe": "Beef strong, boar sleepy-brave, deer valiant, srimara anxious.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "match",
+"q": "दूसरे मास के घन और सन्तान का मिलान करें:",
+"e": "Match the second-month mass with the outcome:",
+"A": [
+"पिण्ड",
+"पेशी",
+"अर्बुद",
+"कलल"
+],
+"Ae": [
+"Pinda",
+"Peshi",
+"Arbuda",
+"Kalala"
+],
+"B": [
+"स्त्री",
+"पहले मास की अवस्था",
+"पुरुष",
+"नपुंसक"
+],
+"Be": [
+"Female",
+"First-month stage",
+"Male",
+"Neuter"
+],
+"o": [
+[
+"a-3, b-1, c-4, d-2",
+"a-3, b-1, c-4, d-2"
+],
+[
+"a-1, b-2, c-4, d-3",
+"a-1, b-2, c-4, d-3"
+],
+[
+"a-2, b-3, c-1, d-4",
+"a-2, b-3, c-1, d-4"
+],
+[
+"a-4, b-3, c-2, d-1",
+"a-4, b-3, c-2, d-1"
+]
+],
+"a": 0,
+"xh": "पिण्ड पुरुष, पेशी स्त्री, अर्बुद नपुंसक; कलल प्रथम मास की अवस्था।",
+"xe": "Pinda male, peshi female, arbuda neuter; kalala is month one.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "चिकित्सा में पञ्चमहाभूतों का विचार आवश्यक है।",
+"Ae": "Consideration of the five mahabhutas is essential in treatment.",
+"R": "आयुर्वेद में इन्द्रियाँ और इन्द्रियार्थ भौतिक माने गए हैं।",
+"Re": "In Ayurveda, the senses and their objects are regarded as bhautika.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 1 (सर्वभूतचिन्ताशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "मल-मूत्र गन्धी शुक्र साध्य है।",
+"Ae": "Fecal-smelling shukra is curable.",
+"R": "कुणप, ग्रन्थि, पूतिपूय और क्षीण शुक्र कृच्छ्रसाध्य हैं।",
+"Re": "Kunapa, granthi, putipuya and kshina are difficult to cure.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 3,
+"xh": "A गलत है: मल-मूत्र गन्धी शुक्र असाध्य है। R सही है।",
+"xe": "A is false: it is incurable. R is true.",
+"r": "सु.शा. 2 (शुक्रशोणितशुद्धिशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "ऋतु बीतने पर गर्भधारण नहीं होता।",
+"Ae": "Conception does not occur after the ritu ends.",
+"R": "जैसे दिन बीतने पर कमल सिकुड़ता है, वैसे योनि बन्द हो जाती है।",
+"Re": "Just as a lotus closes at day's end, the yoni closes after ritu.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "आठवें मास में जन्मा बालक प्रायः नहीं जीता।",
+"Ae": "A child born in the eighth month usually does not survive.",
+"R": "चौथे मास में हृदय व्यक्त होने से दौहृद होता है।",
+"Re": "In the 4th month the heart manifests, causing dauhrida.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 1,
+"xh": "दोनों सही हैं पर R, A की व्याख्या नहीं करता; कारण आठवें मास में ओज की अस्थिरता है।",
+"xe": "Both true but R does not explain A; the reason is unstable ojas.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+},
+{
+"t": "ar",
+"q": "कथन (A) और कारण (R) पढ़कर सही विकल्प चुनें:",
+"e": "Read the Assertion (A) and Reason (R) and choose the correct option:",
+"A": "दौहृद पूरा न करने पर गर्भ को हानि हो सकती है।",
+"Ae": "Not fulfilling dauhrida may harm the fetus.",
+"R": "जिस इन्द्रियार्थ में दौहृद का अपमान हो, पुत्र की उसी इन्द्रिय में पीड़ा होती है।",
+"Re": "The sense whose craving is denied is impaired in the child.",
+"o": [
+[
+"A और R दोनों सही हैं, और R, A की सही व्याख्या है",
+"Both A and R are true, and R correctly explains A"
+],
+[
+"A और R दोनों सही हैं, पर R, A की सही व्याख्या नहीं है",
+"Both A and R are true, but R does not explain A"
+],
+[
+"A सही है, R गलत है",
+"A is true, R is false"
+],
+[
+"A गलत है, R सही है",
+"A is false, R is true"
+]
+],
+"a": 0,
+"xh": "A और R दोनों सही हैं और R, A की व्याख्या है।",
+"xe": "Both true and R explains A.",
+"r": "सु.शा. 3 (गर्भावक्रान्तिशारीर)"
+}
+]
+}
